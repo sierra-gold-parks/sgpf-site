@@ -259,6 +259,9 @@ def write_page_list(out):
             continue
         m = re.search(r'<title>(.*?)</title>', t, re.S)
         title = re.sub(r'\s+[-\u2013|]\s+' + NAME + r'.*', '', html.unescape(m[1])).strip() if m else path
+        h1 = re.search(r'<h1\b[^>]*>(.*?)</h1>', t, re.S)
+        if path.startswith('new/') and h1:  # the new pages' <title> is written for Google; the heading is what editors know
+            title = html.unescape(re.sub(r'<[^>]*>', '', h1[1])).strip()
         name = title if path not in ('', 'new/') else 'Home page'
         listed.append({'path': path, 'title': 'New design: ' + name if path.startswith('new/') else name})
         main = re.sub(r'<!--.*?-->|<(script|style|nav|header|footer|noscript|svg)\b.*?</\1>', ' ', t[t.find('<body'):], flags=re.S)

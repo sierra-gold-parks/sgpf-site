@@ -4,6 +4,8 @@ is added to all public pages once an ID is set in site/data/settings.json."""
 import datetime as dt, glob, hashlib, html, json, os, re, urllib.parse as U
 
 NAME = 'Sierra Gold Parks Foundation'
+# goes on the privacy page together with the measuring itself
+PRIVACY = '<h3>Visitor statistics</h3><p>We use Google Analytics to see how many people visit and which pages they read. It sets cookies and sends Google technical details such as your browser and approximate location. It stays off if your browser sends a “Global Privacy Control” or “Do Not Track” signal.</p>'
 SHELL = 'site/new/page/hiking/index.html'  # an ordinary page, two folders deep like the event pages
 
 
@@ -29,8 +31,7 @@ def shell():
 def fill(top, title, desc):
     top = re.sub(r'<title>.*?</title>', lambda m: f'<title>{esc(title)} - {NAME}</title>', top, flags=re.S)
     top = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m[1] + esc(desc), top)
-    top = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m[1] + esc(title), top)
-    return re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m[1] + esc(desc), top)
+    return top
 
 
 def description(h):
@@ -41,6 +42,7 @@ def description(h):
     h = re.sub(r'(\b(?:href|src)=")(?:/|\.\./\.\./)(?!/)', r'\1../../../', h)
     h = re.sub(r'href="\.\./\.\./\.\./((?:about|support|parks|events|activities|programs)/|")', r'href="../../\1', h)
     h = re.sub(r'</?span>', '', h)
+    h = re.sub(r'(?:&nbsp;|\xa0)+', ' ', h)  # unbreakable spaces pushed text off small screens
     h = re.sub(r'<(/?)h1>', r'<\1h2>', h)
     return re.sub(r'<(p|h\d)>(\s|&nbsp;|<br ?/?>)*</\1>', '', h)
 
@@ -91,8 +93,9 @@ def write(out, events):
     top, bottom = shell()
     for e in events:
         os.makedirs(f"{out}/new/event/{e['slug']}", exist_ok=True)
+        named = e['title'] if e['start'][:4] in e['title'] else f"{e['title']} {e['start'][:4]}"  # yearly events: one title each in Google
         excerpt = re.sub(r'\s*\[(…|&hellip;)\]\s*$', '…', e['excerpt'])
-        open(f"{out}/new/event/{e['slug']}/index.html", 'w', encoding='utf-8').write(fill(top, e['title'], excerpt) + event_page(e) + bottom)
+        open(f"{out}/new/event/{e['slug']}/index.html", 'w', encoding='utf-8').write(fill(top, named, excerpt) + event_page(e) + bottom)
 
     p = f'{out}/new/about/index.html'
     t, n = re.subn(r'<!-- board meetings:.*?-->', lambda m: meetings_list(), open(p, encoding='utf-8').read())
@@ -121,7 +124,7 @@ def write(out, events):
         if path != 'search/':
             main = re.sub(r'<(script|style|svg|nav)\b.*?</\1>|<!--.*?-->', ' ', t[t.index('<main'):t.index('</main>')], flags=re.S)
             words = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]*>', ' ', main))).strip()
-            title = html.unescape(re.search(r'<title>(.*?)</title>', t, re.S)[1]).replace(f' - {NAME}', '')
+            title = NAME if not path else html.unescape(re.sub(r'<[^>]*>', '', re.search(r'<h1\b[^>]*>(.*?)</h1>', t, re.S)[1])).strip()
             found.append({'path': path, 'title': title, 'text': words})
         t = re.sub(r'(redesign\.(?:css|js))"', lambda m: f'{m[1]}?v={tag[m[1]]}"', t)
         # not for search engines while the current pages are still the real ones
@@ -144,8 +147,9 @@ def analytics(out, preview):
     if preview:
         print('Google Analytics is set, and starts when the site is on its real address')
         return
-    code = f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{gid}")</script>'
     for p in glob.glob(f'{out}/**/*.html', recursive=True):
         if not p.startswith(f'{out}/admin/'):
             t = open(p, encoding='utf-8').read()
-            open(p, 'w', encoding='utf-8').write(t.replace('</head>', code + '</head>', 1))
+            up = '../' * os.path.relpath(p, out).count(os.sep)
+            t = t.replace('</head>', f'<script defer src="{up}assets/analytics.js" data-id="{gid}"></script></head>', 1)
+            open(p, 'w', encoding='utf-8').write(t.replace('<!-- analytics -->', PRIVACY))

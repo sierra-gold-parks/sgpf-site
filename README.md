@@ -54,8 +54,11 @@ A redesign waiting for approval, shown at `new/` on the preview. The current pag
 - `tools/redesign.py` makes the event pages, the board meeting list and the search list from the same data as the current site. The search engines are told to skip `new/`.
 - Instagram and Facebook posts are shown with their own free embeds, with no plugin and no key.
 - Photos marked "Kial James" in the footer come from the foundation's collection.
-- **Google Analytics:** put the ID (it looks like `G-XXXXXXXXXX`) in `site/data/settings.json`. It is added to every page except the update page, and only once the site is on its real address.
-- **To make it the real site:** move the pages from `site/new/` over the current ones, correct the `../` in links that point to `wp-content` and `data`, and remove the `new/` exceptions in `tools/pages.py`, `tools/build.py` and `tools/redesign.py`.
+- **Google Analytics:** put the ID (it looks like `G-XXXXXXXXXX`) in `site/data/settings.json`. It is added to every page except the update page, and only once the site is on its real address. It stays off in browsers signed in to the update page and for visitors who ask not to be tracked (`site/assets/analytics.js`). The privacy page mentions it by itself once it is on.
+- **Google Search Console:** choose "HTML tag" there and put only the code from `content="..."` in `site/data/settings.json` as `googleSearchConsole`.
+- **Head of the pages:** `tools/seo.py` adds share previews, structured data, each page's own address, and a content security policy. A new outside script, frame host or data source must be added to `POLICY` in that file, or browsers will block it. `<title>` and the description are written for Google; the update page and the site search use the `<h1>`.
+- **Accessibility rules to keep:** one `<h1>`, then `<h2>`, then `<h3>` with none skipped (`class="sr"` hides a heading visually, `<h3 class="h4">` makes it small); `alt` on every photo that carries information; captions for films with speech (`assets/video/foundation-film.en.vtt`).
+- **To make it the real site:** move the pages from `site/new/` over the current ones, correct the `../` in links that point to `wp-content` and `data`, and remove the `new/` exceptions in `tools/pages.py`, `tools/build.py` and `tools/redesign.py`, and set `FOLDER = ''` in `tools/seo.py`. Until then search engines are told to skip the new pages.
 
 ## Services the site still uses
 - Donations and memberships: Square

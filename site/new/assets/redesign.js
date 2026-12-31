@@ -83,6 +83,20 @@
   if (burger) burger.addEventListener('click', function () {
     burger.setAttribute('aria-expanded', String(nav.classList.toggle('open')));
   });
+  // Escape closes the phone menu, or a drop-down opened by mouse or keyboard
+  if (nav) document.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Escape') return;
+    if (nav.classList.contains('open')) { nav.classList.toggle('open', false); burger.setAttribute('aria-expanded', 'false'); return burger.focus(); }
+    $$('.menu > li', nav).forEach(function (li) {
+      var sub = $('.sub', li); if (!sub || !(li.matches(':hover') || li.contains(document.activeElement))) return;
+      if (sub.contains(document.activeElement)) $('a', li).focus();
+      li.classList.add('shut');
+    });
+  });
+  if (nav) $$('.menu > li', nav).forEach(function (li) {
+    li.addEventListener('mouseleave', function () { li.classList.toggle('shut', false); });
+    li.addEventListener('focusout', function (ev) { if (!li.contains(ev.relatedTarget)) li.classList.toggle('shut', false); });
+  });
 
   // ---------- header video ----------
   var video = $('.hero video'), button = $('.vbtn');
@@ -163,6 +177,7 @@
     if (map) { var b = L.latLngBounds([]); $$('[data-tags]', list).forEach(function (c) { if (!c.hidden && pins[c.id]) b.extend(pins[c.id].getLatLng()); }); if (b.isValid()) map.fitBounds(b, { padding: [46, 46], maxZoom: 14 }); }
   }
   if (list) {
+    $('#count').setAttribute('role', 'status');  // read aloud when the filters change it
     press.forEach(function (b) { b.addEventListener('click', function () { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); applyFilters(); }); });
     sort.addEventListener('change', function () {
       var k = sort.value;
@@ -177,6 +192,7 @@
   // ---------- map (trails, or places to reach the river) ----------
   var box = $('.map');
   if (box) {
+    box.setAttribute('role', 'region');
     var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = NEW + 'assets/leaflet/leaflet.css'; document.head.appendChild(css);
     var js = document.createElement('script'); js.src = NEW + 'assets/leaflet/leaflet.js'; js.onload = draw; document.head.appendChild(js);
   }
@@ -210,6 +226,7 @@
   // ---------- search ----------
   var results = $('#results');
   if (results) {
+    results.setAttribute('role', 'status');
     var q = (new URLSearchParams(location.search).get('s') || '').trim(); $('#q').value = q;
     if (q) fetch(NEW + 'data/search.json').then(function (r) { return r.json(); }).then(function (pages) {
       var words = q.toLowerCase().split(/\s+/), hits = [];

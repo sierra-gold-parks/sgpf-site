@@ -11,6 +11,7 @@ import argparse, datetime as dt, hashlib, html, json, os, re, shutil
 import urllib.parse as U
 import pages as made
 import redesign
+import seo
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--out', default='_site')
@@ -92,6 +93,7 @@ made.write_events(OUT, events, url)
 made.write_meetings(OUT)
 made.write_page_list(OUT)
 redesign.write(OUT, events)
+seo.write(OUT, events, url, preview)
 # the update page watches this to know when a change is online
 json.dump({'version': os.environ.get('GITHUB_SHA', 'local')}, open(f'{OUT}/data/version.json', 'w'))
 

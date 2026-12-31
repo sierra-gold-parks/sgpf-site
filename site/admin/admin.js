@@ -119,6 +119,7 @@
   function openKey(s) { return JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g, '+').replace(/_/g, '/'))))); }
 
   function start() {
+    if (window.top !== window.self) return;  // never inside another website's frame, where clicks could be tricked
     var q = new URLSearchParams(location.search), m = location.hash.match(/^#signin=([\w-]+)/), who = null;
     if (m) {
       try { who = openKey(m[1]); localStorage.setItem(STORE, JSON.stringify(who)); } catch (e) { status('That sign-in link looks incomplete. Open it straight from the email, or copy all of it.', 'bad'); }

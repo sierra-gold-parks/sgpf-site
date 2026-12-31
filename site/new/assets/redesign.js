@@ -9,13 +9,12 @@
   // whole cards are links on the site, but not in the update page, which leaves this script out so words and photos can be clicked
   document.documentElement.classList.add('js');
 
-  // ---------- header photo or video: shown once it is loaded, in one soft fade ----------
+  // ---------- header video: shown once its first picture is loaded, in one soft fade (header photos: early.js) ----------
   (function () {
-    var photo = $('.head .pic img'), film = $('.hero video'), el = photo || film, pic = photo;
-    if (!el) return;
-    if (film && !photo) { pic = new Image(); pic.src = film.poster; }
-    var on = function (now) { if (now) el.classList.add('now'); el.classList.add('on'); };
-    if (pic.complete && pic.naturalWidth) on(true); // already here, for example from the browser's memory: no second fade
+    var film = $('.hero video'), pic = new Image(); if (!film) return;
+    pic.src = film.poster;
+    var on = function (now) { if (now) film.classList.add('now'); film.classList.add('on'); };
+    if (pic.complete && pic.naturalWidth) on(true);
     else pic.decode().then(function () { on(); }, function () { on(); });
   })();
 
@@ -104,6 +103,27 @@
     li.addEventListener('mouseleave', function () { li.classList.toggle('shut', false); });
     li.addEventListener('focusout', function (ev) { if (!li.contains(ev.relatedTarget)) li.classList.toggle('shut', false); });
   });
+
+  // Choosing from the menu closes the drop-down once. It opens again only after the pointer has left it.
+  if (nav) nav.addEventListener('click', function (ev) {
+    var a = ev.target.closest('.menu a[href]'), li = a && a.closest('.menu > li');
+    if (!a || !$('.sub', li) || a.target || ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    li.classList.add('shut');
+    if (a.href.split('#')[0] !== location.href.split('#')[0]) try { sessionStorage.setItem('menu-shut', '1'); } catch (e) {}
+  });
+  (function () {
+    var root = document.documentElement, first = null, kinds = ['pointerover', 'touchstart', 'keydown'];
+    if (!root.classList.contains('menu-shut')) return;
+    function free(ev) {
+      var li = ev.type === 'pointerover' && ev.target.closest('.menu > li');
+      if (li && (!first || li === first)) { first = li; return; } // still resting on the item just used
+      root.classList.toggle('menu-shut', false);
+      kinds.forEach(function (k) { document.removeEventListener(k, free, true); });
+    }
+    kinds.forEach(function (k) { document.addEventListener(k, free, true); });
+  })();
+  // The Back button can show a page exactly as it was left, so undo the closing.
+  window.addEventListener('pageshow', function (ev) { if (ev.persisted) $$('.menu > li.shut', nav).forEach(function (li) { li.classList.toggle('shut', false); }); });
 
   // ---------- header video ----------
   var video = $('.hero video'), button = $('.vbtn');

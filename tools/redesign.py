@@ -162,7 +162,7 @@ def write(out, events):
         open(p, 'w', encoding='utf-8').write(t)
 
     # search list, and a new address for styles and scripts whenever they change
-    tag = {f: hashlib.sha1(open(f'{out}/new/assets/{f}', 'rb').read()).hexdigest()[:8] for f in ('redesign.css', 'redesign.js')}
+    tag = {f: hashlib.sha1(open(f'{out}/new/assets/{f}', 'rb').read()).hexdigest()[:8] for f in ('redesign.css', 'redesign.js', 'early.js')}
     found = []
     for p in sorted(glob.glob(f'{out}/new/**/index.html', recursive=True)):
         t = open(p, encoding='utf-8').read()
@@ -176,7 +176,7 @@ def write(out, events):
         # the first row of photos is on the first screen, so it should not wait
         i = t.index('<main')
         t = t[:i] + re.sub(r'(<div class="ph[^"]*"><img[^>]*?) loading="lazy"', r'\1', t[i:], count=4)
-        t = re.sub(r'(redesign\.(?:css|js))"', lambda m: f'{m[1]}?v={tag[m[1]]}"', t)
+        t = re.sub(r'(redesign\.css|redesign\.js|early\.js)"', lambda m: f'{m[1]}?v={tag[m[1]]}"', t)
         # not for search engines while the current pages are still the real ones
         if 'name="robots"' not in t:
             t = t.replace('<meta charset', '<meta name="robots" content="noindex"><meta charset', 1)

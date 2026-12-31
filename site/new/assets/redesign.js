@@ -12,13 +12,23 @@
   // ---------- sections and cards fade in as they come into view ----------
   // Only parts below the first screen are ever hidden, and only here: without this script everything simply shows.
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // A photo is only faded in once it is loaded and decoded, so it never pops in or paints in strips halfway through.
+  function ready(el) {
+    var pics = $$('img', el).concat(el.tagName === 'IMG' ? [el] : []);
+    return Promise.race([
+      Promise.all(pics.map(function (im) { im.loading = 'eager'; return im.decode ? im.decode().catch(function () {}) : null; })),
+      new Promise(function (go) { setTimeout(go, 2500); })
+    ]);
+  }
   var seen = !calm && 'IntersectionObserver' in window && new IntersectionObserver(function (list) {
-    list.filter(function (x) { return x.isIntersecting; }).forEach(function (x, n) {
-      var el = x.target;
-      seen.unobserve(el);
-      el.style.setProperty('--rd', Math.min(n, 5) * 0.08 + 's');
-      el.classList.add('rv-in');
-      setTimeout(function () { el.classList.remove('rv', 'rv-in'); el.style.removeProperty('--rd'); }, 1400);
+    var now = list.filter(function (x) { return x.isIntersecting; }).map(function (x) { seen.unobserve(x.target); return x.target; });
+    // neighbours that arrive together wait for each other, then follow in order
+    Promise.all(now.map(ready)).then(function () {
+      now.forEach(function (el, n) {
+        el.style.setProperty('--rd', Math.min(n, 4) * 0.09 + 's');
+        el.classList.add('rv-in');
+        setTimeout(function () { el.classList.remove('rv', 'rv-in', 'rv-text'); el.style.removeProperty('--rd'); }, 1500);
+      });
     });
   }, { rootMargin: '0px 0px -6% 0px' });
   function reveal(root) {
@@ -29,6 +39,7 @@
     }).forEach(function (el) {
       if (el.closest('.rv')) return;
       el.classList.add('rv');
+      if (!$('img, iframe, video', el)) el.classList.add('rv-text');
       seen.observe(el);
     });
   }

@@ -36,6 +36,8 @@
           n.srcset = (im.getAttribute('srcset') || '').split(',').map(function (s) { var q = s.trim().split(/\s+/); return q[0] ? abs(q[0]) + ' ' + (q[1] || '') : ''; }).join(', ');
           n.src = abs(im.getAttribute('src'));
         } else if (film) n.src = abs(film.getAttribute('poster'));
+        // and the first row of photos
+        $$('main .card .ph img', d).slice(0, 4).forEach(function (c) { if (c.getAttribute('srcset')) return; (new Image()).src = abs(c.getAttribute('src')); });
       }).catch(function () {});
     }
     ['pointerover', 'touchstart', 'focusin'].forEach(function (k) { document.addEventListener(k, warm, { passive: true }); });
@@ -66,6 +68,12 @@
   function reveal(root) {
     if (!seen) return;
     var fold = window.innerHeight;
+    // photos on the first screen that are not here yet fade in once loaded, instead of popping in
+    $$('.card .ph img', root).forEach(function (im) {
+      if ((im.complete && im.naturalWidth) || im.closest('[data-trails]') || im.getBoundingClientRect().top >= fold) return;
+      im.classList.add('wait');
+      ready(im).then(function () { im.classList.add('here'); im.classList.remove('wait'); setTimeout(function () { im.classList.remove('here'); }, 700); });
+    });
     $$('.sec-h, .split > *, .cols > *, .grid > *, .parks > a, .board > *, .spot, .gallery > *, .feed, .note, .news, .banner .wrap', root).filter(function (el) {
       return el.getBoundingClientRect().top >= fold && !el.closest('.acc') && !el.closest('[data-trails]');
     }).forEach(function (el) {
@@ -152,8 +160,12 @@
         if (kind === 'next-or-past') list = past.filter(mine);
       }
       var html = list.slice(0, n).map(card).join('');
+      // the site was built with this same list in place: only draw it again when an event has passed since
+      var key = kind + ':' + list.slice(0, n).map(function (e) { return e.slug; }).join(' ') + (note ? ':none' : '');
+      if (box.getAttribute('data-built') !== key) {
       box.innerHTML = note + (html ? '<div class="grid" ' + (note ? 'style="margin-top:28px"' : '') + '>' + html + '</div>' : '');
       reveal(box);
+      }
       if (kind === 'past' && list.length > n) {
         var b = document.createElement('button'); b.className = 'pill ghost'; b.style.marginTop = '34px'; b.textContent = 'Show all past events';
         b.onclick = function () { $('.grid', box).innerHTML = list.map(card).join(''); b.remove(); };

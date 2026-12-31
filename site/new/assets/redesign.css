@@ -127,7 +127,7 @@ p{margin:0 0 1em}p:last-child{margin-bottom:0}
 .grid{display:grid;gap:34px 26px;grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr))}
 .grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}
 .card{display:flex;flex-direction:column;position:relative;color:var(--bark)}
-.card .ph{overflow:hidden;border-radius:4px;background:var(--sage-2)}
+.card .ph{overflow:hidden;border-radius:4px;background:var(--sand)}
 .card .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
 .card:hover .ph img{transform:scale(1.04)}
 .card h3{margin:16px 0 8px}.card p{margin-bottom:12px}
@@ -285,11 +285,19 @@ select,input[type=text],input[type=email],input[type=search]{font:400 1.08rem/1.
 @view-transition{navigation:auto}
 ::view-transition-group(*){animation-duration:.35s;animation-timing-function:var(--ease)}
 /* The new page fades in over the old one, which stays solid underneath. Fading both at once makes Safari flash lighter. */
-::view-transition-old(root){animation:none;mix-blend-mode:normal}
+/* The page below the header: the old one leaves at once and the new one fades in, so their words and photos never mix. */
+::view-transition{background:var(--cream)}
+::view-transition-old(root){display:none}
 ::view-transition-new(root){animation:soft .3s ease-out both;mix-blend-mode:normal}
 /* the logo and menu do not fade at all */
 ::view-transition-old(nav),::view-transition-old(mast){display:none}
 ::view-transition-new(nav),::view-transition-new(mast){animation:none;mix-blend-mode:normal}
+/* the header photo melts from the old one into the new one */
+.head,.hero{view-transition-name:head}
+::view-transition-group(head){animation:none;overflow:clip}
+::view-transition-old(head){animation:none;mix-blend-mode:normal}
+::view-transition-old(head):only-child{display:none}
+::view-transition-new(head){animation:soft .35s ease-out both;mix-blend-mode:normal}
 .nav{view-transition-name:nav}
 .mast{view-transition-name:mast}
 /* the words in the header: the old ones go at once and the new ones fade in, so two titles never overlap */
@@ -303,6 +311,9 @@ select,input[type=text],input[type=email],input[type=search]{font:400 1.08rem/1.
 .js:not(.late) .head .pic img:not(.on),.js:not(.late) .hero video:not(.on){opacity:0}
 .head .pic img,.hero video{transition:opacity .6s ease-out}
 .head .pic img.now,.hero video.now{transition:none}
+/* photos on the first screen that are still on their way */
+.card .ph img.wait{opacity:0;transition:none}
+.card .ph img.here{transition:opacity .5s ease-out}
 .rv{opacity:0;will-change:opacity}
 .rv.rv-in{opacity:1;transition:opacity .9s ease-out var(--rd,0s)}
 /* photos hold still while they fade: no hover zoom until the fade is over */

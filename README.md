@@ -51,7 +51,7 @@ A redesign waiting for approval, shown at `new/` on the preview. The current pag
 
 - The pages are ordinary HTML files with the same addresses as the current ones (`new/about/` will replace `about/`). Their words and photos can be changed on the update page, where they are listed as "New design: ...". New pages: `trails/`, `water-access/`, `families/`.
 - Styles and script: `site/new/assets/redesign.css` and `redesign.js`. Trail lines on the map: `site/new/data/trails.geojson` (OpenStreetMap, ODbL). Map pictures come from the U.S. Geological Survey.
-- `tools/redesign.py` makes the event pages, the board meeting list and the search list from the same data as the current site. The search engines are told to skip `new/`.
+- `tools/redesign.py` makes the event pages, the event lists, the board meeting list and the search list from the same data as the current site. The search engines are told to skip `new/`.
 - Instagram and Facebook posts are shown with their own free embeds, with no plugin and no key.
 - Photos marked "Kial James" in the footer come from the foundation's collection.
 - **Google Analytics:** put the ID (it looks like `G-XXXXXXXXXX`) in `site/data/settings.json`. It is added to every page except the update page, and only once the site is on its real address. It stays off in browsers signed in to the update page and for visitors who ask not to be tracked (`site/assets/analytics.js`). The privacy page mentions it by itself once it is on.

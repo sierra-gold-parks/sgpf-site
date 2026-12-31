@@ -2,6 +2,7 @@
 Called by build.py. Nothing here changes the current pages, except that Google Analytics
 is added to all public pages once an ID is set in site/data/settings.json."""
 import datetime as dt, glob, hashlib, html, json, os, re, urllib.parse as U
+from zoneinfo import ZoneInfo
 
 NAME = 'Sierra Gold Parks Foundation'
 # goes on the privacy page together with the measuring itself
@@ -87,6 +88,51 @@ def meetings_list():
     return f'<div class="acc">{out}</div>'
 
 
+def event_card(e, up):
+    """The same card as card() in site/new/assets/redesign.js. Change both together."""
+    s, f = (dt.datetime.strptime(e[k], '%Y-%m-%d %H:%M') for k in ('start', 'end'))
+    day = lambda d: f'{d:%B} {d.day}, {d.year}'
+    clock = lambda d: f"{d.hour % 12 or 12}{'' if not d.minute else f':{d:%M}'} {'am' if d.hour < 12 else 'pm'}"
+    if s.date() != f.date():
+        text = f'{day(s)} to {day(f)}'
+    else:
+        text = day(s) + ('' if e['allDay'] else f', {clock(s)}' + ('' if s == f else f' to {clock(f)}'))
+    im, src = e.get('image'), 'new/assets/img/lawn-picnic-560.jpg'
+    if im:
+        src = ([x[0] for x in im.get('srcset') or [] if 600 <= int(re.match(r'\d+', str(x[1]))[0]) < 800] or [im['src']])[-1]
+    flyer = ' flyer' if im and (im.get('height') or 0) > (im.get('width') or 0) else ''
+    venue = (e.get('venue') or {}).get('name')
+    return (f'<div class="card evt{flyer}"><div class="ph"><img loading="lazy" alt="" src="{esc(up + src)}"></div>'
+            f'<p class="date">{esc(text)}</p><h3>{esc(e["title"])}</h3><p>{esc(venue)}</p>'
+            f'<a class="more" href="{up}new/event/{esc(e["slug"])}/">Event details</a></div>')
+
+
+def event_lists(t, events, up):
+    """Puts the event lists into the page, so they are there from the first moment. The script in the
+    browser draws a list again only when an event has passed since the site was built."""
+    now = dt.datetime.now(ZoneInfo('America/Los_Angeles')).strftime('%Y-%m-%d %H:%M')
+    coming = sorted((e for e in events if e['end'] >= now), key=lambda e: e['start'])
+    gone = sorted((e for e in events if e['end'] < now), key=lambda e: e['start'], reverse=True)
+
+    def put(m):
+        get = lambda k: (re.search(rf'{k}="([^"]*)"', m[1]) or [None, ''])[1]
+        kind, count, parks = get('data-events'), int(get('data-count') or 999), get('data-park').split()
+        mine = lambda es: [e for e in es if not parks or any(c['slug'] in parks for c in e.get('categories') or [])]
+        chosen, note = mine(gone if kind == 'past' else coming), ''
+        if kind != 'past' and not chosen:
+            again = kind == 'next-or-past'
+            note = ('<p class="empty">The next events are still being planned. New dates appear here as soon as they are set.'
+                    + (' Here is what you missed most recently.' if again else '') + '</p>')
+            chosen = mine(gone) if again else []
+        chosen = chosen[:count]
+        key = f"{kind}:{' '.join(e['slug'] for e in chosen)}" + (':none' if note else '')
+        cards = ''.join(event_card(e, up) for e in chosen)
+        grid = f'<div class="grid" {STYLE if note else ""}>{cards}</div>' if cards else ''
+        return f'<div {m[1]} data-built="{esc(key)}">{note}{grid}</div>'
+    STYLE = 'style="margin-top:28px"'
+    return re.sub(r'<div (data-events="[^>]*)>.*?</div>', put, t, flags=re.S)
+
+
 def write(out, events):
     if not os.path.exists(SHELL):
         return
@@ -126,6 +172,10 @@ def write(out, events):
             words = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]*>', ' ', main))).strip()
             title = NAME if not path else html.unescape(re.sub(r'<[^>]*>', '', re.search(r'<h1\b[^>]*>(.*?)</h1>', t, re.S)[1])).strip()
             found.append({'path': path, 'title': title, 'text': words})
+        t = event_lists(t, events, '../' * (path.count('/') + 1))
+        # the first row of photos is on the first screen, so it should not wait
+        i = t.index('<main')
+        t = t[:i] + re.sub(r'(<div class="ph[^"]*"><img[^>]*?) loading="lazy"', r'\1', t[i:], count=4)
         t = re.sub(r'(redesign\.(?:css|js))"', lambda m: f'{m[1]}?v={tag[m[1]]}"', t)
         # not for search engines while the current pages are still the real ones
         if 'name="robots"' not in t:

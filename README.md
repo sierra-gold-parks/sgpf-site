@@ -46,6 +46,17 @@ The Pages tab changes the words, links and photos on any page. It can only touch
 - **When the web address changes**, everyone needs to open a new link made at the new address.
 - **Undo a mistake:** removed events can be put back on the page itself. For anything else, revert the commit.
 
+## The new design (site/new/)
+A redesign waiting for approval, shown at `new/` on the preview. The current pages are untouched.
+
+- The pages are ordinary HTML files with the same addresses as the current ones (`new/about/` will replace `about/`). Their words and photos can be changed on the update page, where they are listed as "New design: ...". New pages: `trails/`, `water-access/`, `families/`.
+- Styles and script: `site/new/assets/redesign.css` and `redesign.js`. Trail lines on the map: `site/new/data/trails.geojson` (OpenStreetMap, ODbL). Map pictures come from the U.S. Geological Survey.
+- `tools/redesign.py` makes the event pages, the board meeting list and the search list from the same data as the current site. The search engines are told to skip `new/`.
+- Instagram and Facebook posts are shown with their own free embeds, with no plugin and no key.
+- Photos marked "Kial James" in the footer come from the foundation's collection.
+- **Google Analytics:** put the ID (it looks like `G-XXXXXXXXXX`) in `site/data/settings.json`. It is added to every page except the update page, and only once the site is on its real address.
+- **To make it the real site:** move the pages from `site/new/` over the current ones, correct the `../` in links that point to `wp-content` and `data`, and remove the `new/` exceptions in `tools/pages.py`, `tools/build.py` and `tools/redesign.py`.
+
 ## Services the site still uses
 - Donations and memberships: Square
 - Newsletter form: Mailchimp

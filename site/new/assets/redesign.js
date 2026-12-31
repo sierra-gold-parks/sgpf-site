@@ -1,0 +1,154 @@
+/* New design: menu, header video, events, trail map, search. */
+(function () {
+  'use strict';
+  var script = document.currentScript, NEW = script.getAttribute('data-new'), TOP = script.getAttribute('data-top');
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  // ---------- phone menu ----------
+  var nav = $('.nav'), burger = $('.burger');
+  if (burger) burger.addEventListener('click', function () {
+    burger.setAttribute('aria-expanded', String(nav.classList.toggle('open')));
+  });
+
+  // ---------- header video ----------
+  var video = $('.hero video'), button = $('.vbtn');
+  if (video && button) {
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
+    if (still) { video.removeAttribute('autoplay'); video.pause(); }
+    var show = function () {
+      button.classList.toggle('paused', video.paused);
+      button.setAttribute('aria-label', video.paused ? 'Play video' : 'Pause video');
+    };
+    button.addEventListener('click', function () { if (video.paused) video.play(); else video.pause(); });
+    video.addEventListener('play', show); video.addEventListener('pause', show); show();
+    // The caption names the park on screen. data-scenes is "start second:park" for each scene.
+    var caption = $('.showing a'), names = { e: ['Empire Mine', 'empire-mine-state-historic-park'], y: ['South Yuba River', 'south-yuba-river-state-park'], m: ['Malakoff Diggins', 'malakoff-diggins-state-historic-park'] };
+    var scenes = (video.getAttribute('data-scenes') || '').split(' ').filter(Boolean).map(function (x) { return x.split(':'); }), last = '';
+    if (caption && scenes.length) video.addEventListener('timeupdate', function () {
+      var now = scenes[0][1];
+      scenes.forEach(function (s) { if (video.currentTime >= +s[0]) now = s[1]; });
+      if (now !== last) { last = now; caption.textContent = names[now][0]; caption.href = NEW + 'page/' + names[now][1] + '/'; }
+    });
+  }
+
+  // ---------- events ----------
+  var MONTHS = 'January February March April May June July August September October November December'.split(' ');
+  function parkNow() {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    return p.year + '-' + p.month + '-' + p.day + ' ' + p.hour + ':' + p.minute;
+  }
+  function clock(t) { var h = +t.slice(11, 13); return (h % 12 || 12) + (t.slice(14, 16) === '00' ? '' : ':' + t.slice(14, 16)) + (h < 12 ? ' am' : ' pm'); }
+  function day(t) { return MONTHS[+t.slice(5, 7) - 1] + ' ' + (+t.slice(8, 10)) + ', ' + t.slice(0, 4); }
+  function card(e) {
+    var same = e.start.slice(0, 10) === e.end.slice(0, 10);
+    var when = day(e.start) + (same ? (e.allDay ? '' : ', ' + clock(e.start) + (e.start === e.end ? '' : ' to ' + clock(e.end))) : ' to ' + day(e.end));
+    var im = e.image, src = im ? im.src : 'new/assets/img/lawn-picnic-560.jpg';
+    if (im) (im.srcset || []).forEach(function (s) { if (parseInt(s[1], 10) >= 600 && parseInt(s[1], 10) < 800) src = s[0]; });
+    return '<div class="card evt' + (im && im.height > im.width ? ' flyer' : '') + '"><div class="ph"><img loading="lazy" alt="" src="' + esc(TOP + src) + '"></div>' +
+      '<p class="date">' + esc(when) + '</p><h3>' + esc(e.title) + '</h3><p>' + esc(e.venue ? e.venue.name : '') + '</p>' +
+      '<a class="more" href="' + NEW + 'event/' + esc(e.slug) + '/">Event details</a></div>';
+  }
+  var spots = $$('[data-events]');
+  if (spots.length) fetch(TOP + 'data/events.json').then(function (r) { return r.json(); }).then(function (all) {
+    var now = parkNow();
+    all = all.filter(function (e) { return !e.hidden; });
+    var next = all.filter(function (e) { return e.end >= now; }).sort(function (a, b) { return a.start < b.start ? -1 : 1; });
+    var past = all.filter(function (e) { return e.end < now; }).sort(function (a, b) { return a.start < b.start ? 1 : -1; });
+    spots.forEach(function (box) {
+      var kind = box.getAttribute('data-events'), n = +box.getAttribute('data-count') || 999, park = box.getAttribute('data-park');
+      var mine = function (e) { return !park || (e.categories || []).some(function (c) { return park.split(' ').indexOf(c.slug) >= 0; }); };
+      var list = (kind === 'past' ? past : next).filter(mine), note = '';
+      if (kind !== 'past' && !list.length) {
+        note = '<p class="empty">The next events are still being planned. New dates appear here as soon as they are set.' + (kind === 'next-or-past' ? ' Here is what you missed most recently.' : '') + '</p>';
+        if (kind === 'next-or-past') list = past.filter(mine);
+      }
+      var html = list.slice(0, n).map(card).join('');
+      box.innerHTML = note + (html ? '<div class="grid" ' + (note ? 'style="margin-top:28px"' : '') + '>' + html + '</div>' : '');
+      if (kind === 'past' && list.length > n) {
+        var b = document.createElement('button'); b.className = 'pill ghost'; b.style.marginTop = '34px'; b.textContent = 'Show all past events';
+        b.onclick = function () { $('.grid', box).innerHTML = list.map(card).join(''); b.remove(); };
+        box.appendChild(b);
+      }
+    });
+  });
+
+  // ---------- trail cards ----------
+  var list = $('[data-trails]'), press = $$('[data-filter]'), sort = $('#sort'), map, layers = {}, pins = {};
+  function applyFilters() {
+    var on = press.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; }).map(function (b) { return b.getAttribute('data-filter'); });
+    var parks = on.filter(function (f) { return f.indexOf('park-') === 0; }), rest = on.filter(function (f) { return f.indexOf('park-') !== 0; }), n = 0;
+    $$('[data-tags]', list).forEach(function (c) {
+      var t = c.getAttribute('data-tags').split(' '), has = function (f) { return t.indexOf(f) >= 0; };
+      c.hidden = !((!parks.length || parks.some(has)) && rest.every(has)); if (!c.hidden) n++;
+    });
+    $('#count').textContent = n + (n === 1 ? ' trail' : ' trails');
+    if (map) { var b = L.latLngBounds([]); $$('[data-tags]', list).forEach(function (c) { if (!c.hidden && pins[c.id]) b.extend(pins[c.id].getLatLng()); }); if (b.isValid()) map.fitBounds(b, { padding: [46, 46], maxZoom: 14 }); }
+  }
+  if (list) {
+    press.forEach(function (b) { b.addEventListener('click', function () { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); applyFilters(); }); });
+    sort.addEventListener('change', function () {
+      var k = sort.value;
+      $$('[data-tags]', list).sort(function (a, b) {
+        if (k === 'short') return a.getAttribute('data-miles') - b.getAttribute('data-miles');
+        if (k === 'name') return $('h3', a).textContent.localeCompare($('h3', b).textContent);
+        return a.getAttribute('data-n') - b.getAttribute('data-n');
+      }).forEach(function (c) { list.appendChild(c); });
+    });
+  }
+
+  // ---------- map (trails, or places to reach the river) ----------
+  var box = $('.map');
+  if (box) {
+    var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = NEW + 'assets/leaflet/leaflet.css'; document.head.appendChild(css);
+    var js = document.createElement('script'); js.src = NEW + 'assets/leaflet/leaflet.js'; js.onload = draw; document.head.appendChild(js);
+  }
+  function draw() {
+    box.innerHTML = '';
+    map = L.map(box, { scrollWheelZoom: false }).setView([39.29, -121.05], 10);
+    L.tileLayer('https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}', { maxZoom: 17, maxNativeZoom: 16, attribution: 'Map: USGS. Trail lines: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
+    var bounds = L.latLngBounds([]);
+    $$('[data-at]').forEach(function (c) {
+      var at = c.getAttribute('data-at').split(',').map(Number), n = c.getAttribute('data-n'), title = $('h3', c).textContent;
+      pins[c.id] = L.marker(at, { title: title, alt: title, icon: L.divIcon({ className: 'pin', html: '<b>' + n + '</b>' }) }).addTo(map)
+        .bindPopup('<b>' + esc(title) + '</b><br>' + esc(($('.meta', c) || { textContent: '' }).textContent) + '<br><a href="#' + c.id + '">Details</a> &nbsp; <a href="https://www.google.com/maps/dir/?api=1&destination=' + at.join(',') + '" target="_blank" rel="noopener">Directions</a>');
+      pins[c.id].on('click', function () { lit(c.id); });
+      bounds.extend(at);
+    });
+    map.fitBounds(bounds, { padding: [40, 40] });
+    if (list) fetch(NEW + 'data/trails.geojson').then(function (r) { return r.json(); }).then(function (g) {
+      L.geoJSON(g, { style: { color: '#8f3a1c', weight: 3, opacity: .85 }, onEachFeature: function (f, l) { layers[f.properties.id] = l; l.on('click', function () { if (pins[f.properties.id]) { pins[f.properties.id].openPopup(); lit(f.properties.id); } }); } }).addTo(map);
+    });
+    function lit(id) { for (var k in layers) layers[k].setStyle({ color: k === id ? '#26452f' : '#8f3a1c', weight: k === id ? 6 : 3 }); }
+    $$('[data-goto]').forEach(function (a) {
+      a.addEventListener('click', function (ev) {
+        var id = a.getAttribute('data-goto'); if (!pins[id]) return;
+        ev.preventDefault();
+        if (layers[id]) map.fitBounds(layers[id].getBounds(), { padding: [40, 40], maxZoom: 15 }); else map.setView(pins[id].getLatLng(), 14);
+        pins[id].openPopup(); lit(id); box.scrollIntoView({ block: 'nearest' });
+      });
+    });
+  }
+
+  // ---------- search ----------
+  var results = $('#results');
+  if (results) {
+    var q = (new URLSearchParams(location.search).get('s') || '').trim(); $('#q').value = q;
+    if (q) fetch(NEW + 'data/search.json').then(function (r) { return r.json(); }).then(function (pages) {
+      var words = q.toLowerCase().split(/\s+/), hits = [];
+      pages.forEach(function (p) {
+        var t = p.title.toLowerCase(), all = t + ' ' + p.text.toLowerCase();
+        if (!words.every(function (w) { return all.indexOf(w) >= 0; })) return;
+        var i = Math.max(0, p.text.toLowerCase().indexOf(words[0]) - 70);
+        hits.push([words.filter(function (w) { return t.indexOf(w) >= 0; }).length, p, (i ? '… ' : '') + p.text.slice(i, i + 210) + ' …']);
+      });
+      hits.sort(function (a, b) { return b[0] - a[0]; });
+      results.innerHTML = '<p>' + (hits.length ? hits.length + (hits.length === 1 ? ' page' : ' pages') + ' found for' : 'Nothing found for') + ' “' + esc(q) + '”</p>' + hits.map(function (h) {
+        return '<h3><a href="' + NEW + esc(h[1].path) + '">' + esc(h[1].title) + '</a></h3><p>' + esc(h[2]) + '</p>';
+      }).join('');
+    });
+  }
+})();

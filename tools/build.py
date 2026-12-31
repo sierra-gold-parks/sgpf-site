@@ -10,6 +10,7 @@ compete with the live site in Google. That stops once the real domain is set.
 import argparse, datetime as dt, hashlib, html, json, os, re, shutil
 import urllib.parse as U
 import pages as made
+import redesign
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--out', default='_site')
@@ -90,6 +91,7 @@ ics(f'{OUT}/events/events.ics', events)
 made.write_events(OUT, events, url)
 made.write_meetings(OUT)
 made.write_page_list(OUT)
+redesign.write(OUT, events)
 # the update page watches this to know when a change is online
 json.dump({'version': os.environ.get('GITHUB_SHA', 'local')}, open(f'{OUT}/data/version.json', 'w'))
 
@@ -111,11 +113,12 @@ for root, _, files in os.walk(OUT):
                 t = re.sub(r'<base href="[^"]*">', f'<base href="{url}/">', t)
             if t != t0:
                 open(p, 'w', encoding='utf-8').write(t)
-skip = re.compile(r'^(admin/|home/|search/|events/(list|month)/|tickets-|\d{4}/)')
+skip = re.compile(r'^(admin/|new/|home/|search/|events/(list|month)/|tickets-|\d{4}/)')
 with open(f'{OUT}/sitemap.xml', 'w') as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
     f.writelines(f'<url><loc>{url}/{p}</loc></url>\n' for p in sorted(pages) if not skip.match(p))
     f.write('</urlset>\n')
 open(f'{OUT}/robots.txt', 'w').write(f'User-agent: *\nDisallow:\n\nSitemap: {url}/sitemap.xml\n')
 open(f'{OUT}/.nojekyll', 'w').close()
+redesign.analytics(OUT, preview)
 print(len(pages), 'pages,', len(events), 'events,', 'preview (noindex)' if preview else 'live')

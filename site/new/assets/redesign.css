@@ -284,22 +284,27 @@ select,input[type=text],input[type=email],input[type=search]{font:400 1.08rem/1.
 @media(prefers-reduced-motion:no-preference){
 @view-transition{navigation:auto}
 ::view-transition-group(*){animation-duration:.35s;animation-timing-function:var(--ease)}
-::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}
+/* The new page fades in over the old one, which stays solid underneath. Fading both at once makes Safari flash lighter. */
+::view-transition-old(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){animation:soft .3s ease-out both;mix-blend-mode:normal}
+/* the logo and menu do not fade at all */
+::view-transition-old(nav),::view-transition-old(mast){display:none}
+::view-transition-new(nav),::view-transition-new(mast){animation:none;mix-blend-mode:normal}
 .nav{view-transition-name:nav}
 .mast{view-transition-name:mast}
-@keyframes rise{from{opacity:0;translate:0 16px}}
+/* the words in the header: the old ones go at once and the new ones fade in, so two titles never overlap */
+.head .txt,.head>.wrap,.hero .wrap{view-transition-name:title}
+::view-transition-group(title){animation:none}
+::view-transition-old(title){display:none}
+::view-transition-new(title){animation:soft .35s ease-out both;mix-blend-mode:normal}
+
 @keyframes soft{from{opacity:0}}
-.hero h1,.head h1{animation:rise .8s var(--ease) backwards}
-.hero .lead,.head .lead{animation:rise .8s .1s var(--ease) backwards}
-.hero .row{animation:rise .8s .2s var(--ease) backwards}
 /* header photos and videos appear in one piece: hidden until loaded (early.js, redesign.js), then one soft fade */
 .js:not(.late) .head .pic img:not(.on),.js:not(.late) .hero video:not(.on){opacity:0}
 .head .pic img,.hero video{transition:opacity .6s ease-out}
 .head .pic img.now,.hero video.now{transition:none}
 .rv{opacity:0;will-change:opacity}
 .rv.rv-in{opacity:1;transition:opacity .9s ease-out var(--rd,0s)}
-.rv.rv-text{translate:0 14px}
-.rv.rv-text.rv-in{translate:none;transition:opacity .8s ease-out var(--rd,0s),translate .8s var(--ease) var(--rd,0s)}
 /* photos hold still while they fade: no hover zoom until the fade is over */
 .rv img{transition:none!important;transform:none!important}
 .swap{animation:soft .45s backwards}

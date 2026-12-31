@@ -59,7 +59,7 @@
       now.forEach(function (el, n) {
         el.style.setProperty('--rd', Math.min(n, 4) * 0.09 + 's');
         el.classList.add('rv-in');
-        setTimeout(function () { el.classList.remove('rv', 'rv-in', 'rv-text'); el.style.removeProperty('--rd'); }, 1500);
+        setTimeout(function () { el.classList.remove('rv', 'rv-in'); el.style.removeProperty('--rd'); }, 1500);
       });
     });
   }, { rootMargin: '0px 0px -6% 0px' });
@@ -71,7 +71,6 @@
     }).forEach(function (el) {
       if (el.closest('.rv')) return;
       el.classList.add('rv');
-      if (!$('img, iframe, video', el)) el.classList.add('rv-text');
       seen.observe(el);
     });
   }

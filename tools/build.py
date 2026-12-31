@@ -6,7 +6,7 @@ calendar files (.ics), sitemap.xml, robots.txt, and the 404 page's base address.
 At a github.io test address every page is marked noindex, so the copy does not
 compete with the live site in Google. That stops once the real domain is set.
 """
-import argparse, datetime as dt, html, json, os, re, shutil
+import argparse, datetime as dt, hashlib, html, json, os, re, shutil
 import urllib.parse as U
 
 ap = argparse.ArgumentParser()
@@ -86,6 +86,7 @@ for e in events:
 ics(f'{OUT}/events/events.ics', events)
 
 # ---------- pages ----------
+VERSION = {f: hashlib.sha1(open(f'{OUT}/assets/{f}', 'rb').read()).hexdigest()[:8] for f in os.listdir(f'{OUT}/assets') if f.endswith('.js')}
 pages = []
 for root, _, files in os.walk(OUT):
     if 'index.html' in files:
@@ -93,6 +94,8 @@ for root, _, files in os.walk(OUT):
     for f in files:
         if f.endswith('.html'):
             p = os.path.join(root, f); t = open(p, encoding='utf-8').read(); t0 = t
+            # a new address whenever our own scripts change, so browsers never keep an old copy
+            t = re.sub(r'(src="[^"]*assets/([\w-]+\.js))"', lambda m: f'{m[1]}?v={VERSION[m[2]]}"' if m[2] in VERSION else m[0], t)
             if preview:
                 t = re.sub(r"<meta name=['\"]robots['\"][^>]*>", '', t)
                 t = re.sub(r'(<head[^>]*>|<!DOCTYPE html>(?=<meta))', r'\1<meta name="robots" content="noindex">', t, count=1)

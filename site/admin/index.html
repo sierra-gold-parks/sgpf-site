@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' data: blob:; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' https: data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; frame-src 'self' https:; media-src 'self' https:; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Update the website - Sierra Gold Parks Foundation</title>
 <link rel="stylesheet" href="admin.css">
 </head><body>
@@ -38,7 +38,7 @@
 <section id="v-app" hidden>
   <p class="note" id="practice" hidden><b>Practice mode.</b> Try anything you like. Nothing you do here changes the website.</p>
   <p class="note" id="expiring" hidden></p>
-  <div class="tabs" role="tablist"><button role="tab" id="tab-events" aria-controls="t-events" aria-selected="true">Events</button><button role="tab" id="tab-minutes" aria-controls="t-minutes" aria-selected="false">Board minutes</button></div>
+  <div class="tabs" role="tablist"><button role="tab" id="tab-events" aria-controls="t-events" aria-selected="true">Events</button><button role="tab" id="tab-minutes" aria-controls="t-minutes" aria-selected="false">Board minutes</button><button role="tab" id="tab-pages" aria-controls="t-pages" aria-selected="false">Pages</button></div>
 
   <div id="t-events" role="tabpanel" aria-labelledby="tab-events">
     <div id="ev-list">
@@ -80,10 +80,22 @@
     <p>Press “Add” beside a meeting and choose the PDF file. It appears in the board meeting list on the About page.</p>
     <div id="years"></div>
   </div>
+
+  <div id="t-pages" role="tabpanel" aria-labelledby="tab-pages" hidden>
+    <div id="pg-list"><p>Choose a page to change its words and photos.</p><div class="card" id="pg-names"></div></div>
+    <div id="pg-edit" hidden>
+      <div id="pg-bar">
+        <div class="row"><button class="plain" id="pg-back">‹ All pages</button><b id="pg-title"></b><span class="right row"><button class="btn sec small" id="pg-undo">Undo</button><button class="btn small" id="pg-save">Put the changes on the website</button></span></div>
+        <div class="row" id="pg-help">Click any words or photo with a dotted line around it to change it.</div>
+        <div class="tools" id="pg-tools" hidden><button type="button" data-do="bold"><b>Bold</b></button><button type="button" data-do="insertUnorderedList">List</button><button type="button" data-do="link">Link</button><button type="button" data-do="done">Done</button></div>
+      </div>
+      <iframe id="pg-frame" title="The page you are changing"></iframe>
+    </div>
+  </div>
 </section>
 </main>
 
 <dialog id="dlg" aria-labelledby="dlg-title"><form method="dialog"><h2 id="dlg-title"></h2><div id="dlg-body"></div><p class="error" id="dlg-error" role="alert" hidden></p><div class="row end" id="dlg-buttons"></div></form></dialog>
 <input type="file" id="pdf" accept="application/pdf,.pdf" hidden aria-label="Choose a PDF file">
-<script src="config.js"></script><script src="admin.js"></script>
+<script src="config.js"></script><script src="admin.js"></script><script src="pages.js"></script>
 </body></html>

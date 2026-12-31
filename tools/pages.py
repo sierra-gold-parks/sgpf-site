@@ -245,3 +245,33 @@ def write_meetings(out):
     if n != 1:
         raise SystemExit('site/about/index.html must contain the "board meetings" marker once')
     open(p, 'w', encoding='utf-8').write(t)
+
+
+# ---------- pages the update page can change ----------
+def write_page_list(out):
+    """data/pages.json lists every page carrying data-edit marks. Their search entries follow their current words."""
+    entries = json.load(open(f'{out}/data/search.json', encoding='utf-8'))
+    known, listed = {x['path']: x for x in entries}, []
+    for p in sorted(glob.glob('site/**/index.html', recursive=True)):
+        path = os.path.relpath(p, 'site')[:-len('index.html')].replace(os.sep, '/')
+        t = open(p, encoding='utf-8').read()
+        if path.startswith(('admin/', 'event/')) or ' data-edit=' not in t:
+            continue
+        m = re.search(r'<title>(.*?)</title>', t, re.S)
+        title = re.sub(r'\s+[-\u2013|]\s+' + NAME + r'.*', '', html.unescape(m[1])).strip() if m else path
+        name = title if path not in ('', 'new/') else 'Home page'
+        listed.append({'path': path, 'title': 'New design: ' + name if path.startswith('new/') else name})
+        main = re.sub(r'<!--.*?-->|<(script|style|nav|header|footer|noscript|svg)\b.*?</\1>', ' ', t[t.find('<body'):], flags=re.S)
+        i, j = re.search(r'id=[\'"]main[\'"]|<main\b', main), re.search(r'id=[\'"]footer[\'"]', main)
+        if not i or path.startswith('new/'):  # the redesign stays out of the search until it replaces the current pages
+            continue
+        words = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]*>', ' ', main[main.find('>', i.start()) + 1:main.rfind('<', 0, j.start()) if j else None]))).strip()
+        entry = known.get(path)
+        if not entry:
+            entry = {'path': path, 'title': title, 'date': ''}
+            entries.append(entry)
+        first = words.split(' ')
+        entry.update(excerpt=' '.join(first[:55]) + (' […]' if len(first) > 55 else ''), text=words)
+    listed.sort(key=lambda x: (x['path'].startswith('new/'), x['path'].count('/'), x['title'].lower()))
+    json.dump(listed, open(f'{out}/data/pages.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    json.dump(entries, open(f'{out}/data/search.json', 'w', encoding='utf-8'), ensure_ascii=False)

@@ -32,6 +32,13 @@ An event with `"generated": true` gets its page from the build. The update page 
 ## The update page
 `/admin/` is a form page for adding, changing and removing events and for adding board minutes and financials (PDF). Each save is one commit to `main`, and the page says when the change is online. There is no server or extra service.
 
+The Pages tab changes the words, links and photos on any page. It can only touch what is marked in the page's own HTML:
+
+- `data-edit="id"` on an element that holds text, on an `<img>` (real `src`, `width`, `height`, `alt`), on a button link (`avia-button` or `data-edit-button`) or on an accordion title (`toggler`).
+- `data-edit-list="id"` on the wrapper of things that repeat, with `data-edit-item` on each child, for adding, removing and moving them.
+- Ids are unique in a page and stay the same once published. Marked elements need well-formed tags, and must be visible without JavaScript.
+- Menus, the footer, videos and background pictures are not editable there. `data/pages.json`, the list of pages, is made by the build.
+
 - **Try it:** `/admin/?practice` works like the real thing and saves nothing.
 - **Give someone access:** open `/admin/?setup`, follow the steps to make a GitHub key that can only change this repository's files, and send the person the sign-in link it makes. They need no GitHub account. The link works for a year; the page warns 30 days before.
 - **The link is a password.** Whoever has it can change the website. Make one per person, and delete the key at GitHub (Settings, Developer settings, Fine-grained tokens) to switch it off.

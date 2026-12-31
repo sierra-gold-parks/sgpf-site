@@ -18,7 +18,7 @@
     { cats: [cat.br, cat.sy], v: { name: 'South Yuba River State Park', street: '17660 Pleasant Valley Road', city: 'Penn Valley', region: 'CA', postalCode: '95946', country: 'United States', phone: '(530) 432-2546' } },
     { cats: [cat.md], v: { name: 'Malakoff Diggins State Historic Park', street: '23579 North Bloomfield Road', city: 'Nevada City', region: 'CA', postalCode: '95959', country: 'United States', phone: '(530) 265-2740' } }
   ];
-  var S = { key: '', name: '', made: '', practice: false, events: [], meetings: [], editing: null, base: null, photo: null, dirty: false, local: {} };
+  var S = { key: '', name: '', made: '', practice: false, events: [], meetings: [], editing: null, base: null, photo: null, dirty: false, local: {}, pages: {} };
   var $ = function (id) { return document.getElementById(id); };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
@@ -52,21 +52,24 @@
 
   // ---------- GitHub ----------
   function fail(text, code) { var e = new Error(text); e.code = code; return e; }
-  function gh(path, method, body, raw) {
+  function gh(path, method, body, raw) { // raw: true for a data file, 'text' for a page
     return fetch(API + path, { method: method || 'GET', cache: 'no-store', body: body ? JSON.stringify(body) : undefined, headers: { Authorization: 'Bearer ' + S.key, Accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json' } })
       .catch(function () { throw fail('The internet connection dropped. Nothing was changed. Please try again.', 0); })
       .then(function (r) {
-        if (r.ok) return r.json();
+        if (r.ok) return raw === 'text' ? r.text() : r.json();
         if (r.status === 401) throw fail('Your sign-in link has stopped working. Ask the person who looks after the website for a new one.', 401);
         if (r.status === 403 || r.status === 404) throw fail('Your sign-in link is not allowed to change the website. Ask the person who looks after the website for a new one.', r.status);
         throw fail('GitHub, which holds the website, had a problem (' + r.status + '). Please try again in a few minutes.', r.status);
       });
   }
-  function readAt(path, ref) { return gh('/contents/' + path + '?ref=' + ref, 'GET', null, true); }
+  function readAt(path, ref) { return gh('/contents/' + path + '?ref=' + ref, 'GET', null, /\.html$/.test(path) ? 'text' : true); }
 
   // Take the newest copy of a data file, apply one change, and save it with any new files as a single commit.
   // If someone else saved in between, start again from their version.
+  // For a page (.html), change gets the page's text and returns the new text.
   function save(path, message, files, change) {
+    var page = /\.html$/.test(path);
+    if (S.practice && page) return Promise.resolve().then(function () { return { data: change(S.pages[path]) }; });
     if (S.practice) {
       var copy = JSON.parse(JSON.stringify(path === EVENTS ? S.events : S.meetings));
       return Promise.resolve().then(function () { change(copy); return { data: copy }; });
@@ -79,8 +82,8 @@
       var head, data;
       return gh('/git/ref/heads/' + CFG.branch).then(function (r) { head = r.object.sha; return Promise.all([gh('/git/commits/' + head), readAt(path, head)]); })
         .then(function (r) {
-          data = r[1]; change(data);
-          return gh('/git/trees', 'POST', { base_tree: r[0].tree.sha, tree: tree.concat([{ path: path, mode: '100644', type: 'blob', content: JSON.stringify(data, null, 1) + '\n' }]) });
+          data = page ? change(r[1]) : (change(r[1]), r[1]);
+          return gh('/git/trees', 'POST', { base_tree: r[0].tree.sha, tree: tree.concat([{ path: path, mode: '100644', type: 'blob', content: page ? data : JSON.stringify(data, null, 1) + '\n' }]) });
         }).then(function (t) { return gh('/git/commits', 'POST', { message: message + (S.name ? ' (' + S.name + ')' : ''), tree: t.sha, parents: [head] }); })
         .then(function (c) {
           return gh('/git/refs/heads/' + CFG.branch, 'PATCH', { sha: c.sha, force: false }).then(function () { return { data: data, version: c.sha }; }, function (e) {
@@ -166,9 +169,10 @@
   $('k-copy').onclick = function () { var b = this; $('k-link').select(); navigator.clipboard.writeText($('k-link').value).then(function () { b.textContent = 'Copied'; }, function () { document.execCommand('copy'); }); };
 
   // ---------- tabs ----------
-  function tab(name) { ['events', 'minutes'].forEach(function (t) { $('tab-' + t).setAttribute('aria-selected', t === name); $('t-' + t).hidden = t !== name; }); }
+  function tab(name) { ['events', 'minutes', 'pages'].forEach(function (t) { $('tab-' + t).setAttribute('aria-selected', t === name); $('t-' + t).hidden = t !== name; }); document.querySelector('main').classList.toggle('wide', name === 'pages'); }
   $('tab-events').onclick = function () { tab('events'); };
   $('tab-minutes').onclick = function () { tab('minutes'); };
+  $('tab-pages').onclick = function () { tab('pages'); window.UPDATE.pagesTab(); };
   window.addEventListener('beforeunload', function (ev) { if (S.dirty) ev.preventDefault(); });
 
   // ---------- list of events ----------
@@ -441,5 +445,7 @@
     }
   });
 
+  // shared with pages.js
+  window.UPDATE = { S: S, $: $, esc: esc, ask: ask, status: status, save: save, saved: saved, clean: clean, address: address, slug: slug, folder: folder, stamp: stamp, base64: base64, readPage: function (path) { return gh('/git/ref/heads/' + CFG.branch).then(function (r) { return readAt(path, r.object.sha); }); } };
   start();
 })();

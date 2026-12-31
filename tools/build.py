@@ -89,6 +89,7 @@ ics(f'{OUT}/events/events.ics', events)
 
 made.write_events(OUT, events, url)
 made.write_meetings(OUT)
+made.write_page_list(OUT)
 # the update page watches this to know when a change is online
 json.dump({'version': os.environ.get('GITHUB_SHA', 'local')}, open(f'{OUT}/data/version.json', 'w'))
 

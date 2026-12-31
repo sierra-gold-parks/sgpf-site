@@ -106,7 +106,7 @@ def write(out, events):
     for card in acts.split('data-edit-item>')[1:]:
         im, link = re.search(r'<img\b[^>]*>', card), re.search(r'href="\.\./page/([\w-]+)/"', card)
         if im and link:
-            pics[link[1]] = re.sub(r' data-edit="[^"]*"', '', im[0]).replace('../', '../../')
+            pics[link[1]] = re.sub(r'(?<![./])\.\./', '../../', re.sub(r' data-edit="[^"]*"', '', im[0]))
     for p in glob.glob(f'{out}/new/page/*/index.html'):
         t = open(p, encoding='utf-8').read()
         t = re.sub(r'<img\b[^>]*>(</div><h3>[^<]*</h3><a class="more" href="\.\./\.\./page/([\w-]+)/">)', lambda m: pics.get(m[2], '') + m[1] if m[2] in pics else m[0], t)

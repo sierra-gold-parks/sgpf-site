@@ -6,8 +6,37 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
+  // whole cards are links on the site, but not in the update page, which leaves this script out so words and photos can be clicked
+  document.documentElement.classList.add('js');
+
+  // ---------- sections and cards fade in as they come into view ----------
+  // Only parts below the first screen are ever hidden, and only here: without this script everything simply shows.
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var seen = !calm && 'IntersectionObserver' in window && new IntersectionObserver(function (list) {
+    list.filter(function (x) { return x.isIntersecting; }).forEach(function (x, n) {
+      var el = x.target;
+      seen.unobserve(el);
+      el.style.setProperty('--rd', Math.min(n, 5) * 0.08 + 's');
+      el.classList.add('rv-in');
+      setTimeout(function () { el.classList.remove('rv', 'rv-in'); el.style.removeProperty('--rd'); }, 1400);
+    });
+  }, { rootMargin: '0px 0px -6% 0px' });
+  function reveal(root) {
+    if (!seen) return;
+    var fold = window.innerHeight;
+    $$('.sec-h, .split > *, .cols > *, .grid > *, .parks > a, .board > *, .spot, .gallery > *, .feed, .note, .news, .banner .wrap', root).filter(function (el) {
+      return el.getBoundingClientRect().top >= fold && !el.closest('.acc') && !el.closest('[data-trails]');
+    }).forEach(function (el) {
+      if (el.closest('.rv')) return;
+      el.classList.add('rv');
+      seen.observe(el);
+    });
+  }
+  reveal(document);
+
   // ---------- phone menu ----------
   var nav = $('.nav'), burger = $('.burger');
+  if (burger) $('svg', burger).innerHTML = '<line x1="2" y1="5" x2="20" y2="5"/><line x1="2" y1="11" x2="20" y2="11"/><line x1="2" y1="17" x2="20" y2="17"/>';
   if (burger) burger.addEventListener('click', function () {
     burger.setAttribute('aria-expanded', String(nav.classList.toggle('open')));
   });
@@ -29,7 +58,7 @@
     if (caption && scenes.length) video.addEventListener('timeupdate', function () {
       var now = scenes[0][1];
       scenes.forEach(function (s) { if (video.currentTime >= +s[0]) now = s[1]; });
-      if (now !== last) { last = now; caption.textContent = names[now][0]; caption.href = NEW + 'page/' + names[now][1] + '/'; }
+      if (now !== last) { last = now; caption.textContent = names[now][0]; if (!calm && caption.animate) caption.animate([{ opacity: 0 }, { opacity: 1 }], 500); caption.href = NEW + 'page/' + names[now][1] + '/'; }
     });
   }
 
@@ -68,6 +97,7 @@
       }
       var html = list.slice(0, n).map(card).join('');
       box.innerHTML = note + (html ? '<div class="grid" ' + (note ? 'style="margin-top:28px"' : '') + '>' + html + '</div>' : '');
+      reveal(box);
       if (kind === 'past' && list.length > n) {
         var b = document.createElement('button'); b.className = 'pill ghost'; b.style.marginTop = '34px'; b.textContent = 'Show all past events';
         b.onclick = function () { $('.grid', box).innerHTML = list.map(card).join(''); b.remove(); };
@@ -85,6 +115,7 @@
       var t = c.getAttribute('data-tags').split(' '), has = function (f) { return t.indexOf(f) >= 0; };
       c.hidden = !((!parks.length || parks.some(has)) && rest.every(has)); if (!c.hidden) n++;
     });
+    if (list) { list.classList.remove('swap'); void list.offsetWidth; list.classList.add('swap'); }
     $('#count').textContent = n + (n === 1 ? ' trail' : ' trails');
     if (map) { var b = L.latLngBounds([]); $$('[data-tags]', list).forEach(function (c) { if (!c.hidden && pins[c.id]) b.extend(pins[c.id].getLatLng()); }); if (b.isValid()) map.fitBounds(b, { padding: [46, 46], maxZoom: 14 }); }
   }

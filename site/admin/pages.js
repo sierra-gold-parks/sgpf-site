@@ -175,6 +175,7 @@
   }
   function prepare(doc) {
     notes(doc.body, doc);
+    doc.querySelectorAll('details').forEach(function (d) { d.open = true; });  // fold-out sections, so their words can be clicked
     doc.querySelectorAll('[data-edit-list] [data-edit-item]').forEach(function (it) {
       var mark = it.matches('[data-edit]') ? it : it.querySelector('[data-edit]'); if (!mark || !it.querySelector('[data-edit]:not(img)')) return;
       var bar = only(doc.createElement('div')); bar.className = 'sgpf-bar';

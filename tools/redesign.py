@@ -100,6 +100,18 @@ def write(out, events):
         raise SystemExit('site/new/about/index.html must contain the "board meetings" marker once')
     open(p, 'w', encoding='utf-8').write(t)
 
+    # "More to do" on the activity pages shows the pictures chosen on the Activities page
+    acts = open(f'{out}/new/activities/index.html', encoding='utf-8').read()
+    pics = {}
+    for card in acts.split('data-edit-item>')[1:]:
+        im, link = re.search(r'<img\b[^>]*>', card), re.search(r'href="\.\./page/([\w-]+)/"', card)
+        if im and link:
+            pics[link[1]] = re.sub(r' data-edit="[^"]*"', '', im[0]).replace('../', '../../')
+    for p in glob.glob(f'{out}/new/page/*/index.html'):
+        t = open(p, encoding='utf-8').read()
+        t = re.sub(r'<img\b[^>]*>(</div><h3>[^<]*</h3><a class="more" href="\.\./\.\./page/([\w-]+)/">)', lambda m: pics.get(m[2], '') + m[1] if m[2] in pics else m[0], t)
+        open(p, 'w', encoding='utf-8').write(t)
+
     # search list, and a new address for styles and scripts whenever they change
     tag = {f: hashlib.sha1(open(f'{out}/new/assets/{f}', 'rb').read()).hexdigest()[:8] for f in ('redesign.css', 'redesign.js')}
     found = []

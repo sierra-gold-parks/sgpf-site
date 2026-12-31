@@ -1,0 +1,50 @@
+[
+ {
+  "@type": "WebSite",
+  "@id": "https://www.sierragoldparksfoundation.org/#website",
+  "url": "https://www.sierragoldparksfoundation.org/",
+  "name": "Sierra Gold Parks Foundation",
+  "description": "Nevada County",
+  "publisher": {
+   "@id": "https://www.sierragoldparksfoundation.org/#organization"
+  },
+  "potentialAction": [
+   {
+    "@type": "SearchAction",
+    "target": {
+     "@type": "EntryPoint",
+     "urlTemplate": "https://www.sierragoldparksfoundation.org/?s={search_term_string}"
+    },
+    "query-input": {
+     "@type": "PropertyValueSpecification",
+     "valueRequired": true,
+     "valueName": "search_term_string"
+    }
+   }
+  ],
+  "inLanguage": "en-US"
+ },
+ {
+  "@type": "Organization",
+  "@id": "https://www.sierragoldparksfoundation.org/#organization",
+  "name": "Sierra Gold Parks Foundation",
+  "url": "https://www.sierragoldparksfoundation.org/",
+  "logo": {
+   "@type": "ImageObject",
+   "inLanguage": "en-US",
+   "@id": "https://www.sierragoldparksfoundation.org/#/schema/logo/image/",
+   "url": "https://www.sierragoldparksfoundation.org/wp-content/uploads/2020/02/SGPF-Logo-Square-01.png",
+   "contentUrl": "https://www.sierragoldparksfoundation.org/wp-content/uploads/2020/02/SGPF-Logo-Square-01.png",
+   "width": 1024,
+   "height": 1024,
+   "caption": "Sierra Gold Parks Foundation"
+  },
+  "image": {
+   "@id": "https://www.sierragoldparksfoundation.org/#/schema/logo/image/"
+  },
+  "sameAs": [
+   "https://www.facebook.com/SierraGoldParksFoundation/",
+   "https://www.instagram.com/sierragoldparksfoundation/"
+  ]
+ }
+]

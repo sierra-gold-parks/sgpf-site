@@ -14,7 +14,11 @@ Every page keeps its old address: `site/about/index.html` is `/about/`, `site/ev
 | `site/assets/site.js` | Site search, park weather box, "Subscribe to calendar" menu |
 | `site/wp-content/uploads/` | Photos, board minutes, treasurer's reports and other documents |
 | `site/vendor/` | Fonts and scripts that used to load from other websites |
+| `site/data/meetings.json` | Board meetings, with their minutes and financials. The list on the About page is made from this |
+| `site/admin/` | The update page, for changing events and board minutes without any code |
 | `tools/build.py` | Runs on every publish: calendar files, sitemap, robots.txt, 404 page |
+| `tools/pages.py` | Used by the build: event pages, links between events, event search entries, board meeting list |
+| `tools/event-*` | The pieces an event page is made from, taken from the WordPress pages |
 
 ## Publishing
 Every change to `main` is published by `.github/workflows/deploy.yml`, usually within a few minutes. At a github.io address all pages are marked `noindex`, so the preview does not compete with the live site in Google. That stops by itself once the real domain is set in Settings → Pages.
@@ -22,8 +26,18 @@ Every change to `main` is published by `.github/workflows/deploy.yml`, usually w
 To try it locally: `python3 tools/build.py --out _site --url http://localhost:8000`, then `python3 -m http.server -d _site`.
 
 ## Events
-Past and upcoming sort themselves by date (Pacific time). `"hidden": true` hides an event from the list, calendar and calendar files, but not its own page.
-An event's own page is a separate file in `site/event/`. Adding an event to `events.json` alone does not make that page yet; that comes with the admin page.
+Past and upcoming sort themselves by date (Pacific time). `"hidden": true` (Remove on the update page) takes an event and its page off the website. The repository is public, so it is not secret.
+An event with `"generated": true` gets its page from the build. The update page sets this on everything it adds or changes. Events without it keep the page copied from WordPress, in `site/event/`.
+
+## The update page
+`/admin/` is a form page for adding, changing and removing events and for adding board minutes and financials (PDF). Each save is one commit to `main`, and the page says when the change is online. There is no server or extra service.
+
+- **Try it:** `/admin/?practice` works like the real thing and saves nothing.
+- **Give someone access:** open `/admin/?setup`, follow the steps to make a GitHub key that can only change this repository's files, and send the person the sign-in link it makes. They need no GitHub account. The link works for a year; the page warns 30 days before.
+- **The link is a password.** Whoever has it can change the website. Make one per person, and delete the key at GitHub (Settings, Developer settings, Fine-grained tokens) to switch it off.
+- Commits show the key owner's GitHub account, with the editor's first name at the end of the message.
+- **When the web address changes**, everyone needs to open a new link made at the new address.
+- **Undo a mistake:** removed events can be put back on the page itself. For anything else, revert the commit.
 
 ## Services the site still uses
 - Donations and memberships: Square
@@ -38,3 +52,4 @@ An event's own page is a separate file in `site/event/`. Adding an event to `eve
 - The home page headline "Open year round!" led to a missing page. It now leads to Parks.
 - The old Google Analytics tag (switched off by Google) and WordPress statistics were removed.
 - The ticket pages are copied as they looked, but nothing can be bought.
+- The board meeting list is made from a data file. An extra gap in the 2025 list and a misplaced bracket were tidied.

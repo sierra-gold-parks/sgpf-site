@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' data: blob:; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Update the website - Sierra Gold Parks Foundation</title>
+<link rel="stylesheet" href="admin.css">
+</head><body>
+<header><h1>Update the website</h1><nav><a href="../" target="_blank">View website</a><button class="plain" id="signout" hidden>Sign out</button></nav></header>
+<div id="status" role="status" aria-live="polite" hidden></div>
+<main>
+<noscript>This page needs JavaScript turned on.</noscript>
+
+<section id="v-login" class="card" hidden>
+  <h2>Please open your sign-in link</h2>
+  <p>You were sent an email with a private link to this page. Open that link and you will be signed in. You normally do this once on each computer or phone.</p>
+  <p>Can't find it? Ask the person who looks after the website to send you a new one.</p>
+  <p class="row"><a class="btn sec" href="?practice">Try it out in practice mode</a> <a href="?setup">I look after the website</a></p>
+</section>
+
+<section id="v-setup" class="card" hidden>
+  <h2>Make a sign-in link</h2>
+  <p>For the person who looks after the website. This takes about two minutes, and whoever gets the link needs no GitHub account. Make one link per person, so you can switch off one without the others.</p>
+  <ol class="steps">
+    <li><a class="btn sec" id="make-key" target="_blank" rel="noopener">Open GitHub to make a key</a>
+      <p>Most of the form is filled in. Under <b>Repository access</b>, choose <b>Only select repositories</b> and pick <b id="repo-name"></b>. Leave everything else, press <b>Generate token</b> and copy the key.</p></li>
+    <li><label for="k-key">Paste the key here</label><input type="password" id="k-key" autocomplete="off" placeholder="github_pat_…"></li>
+    <li><label for="k-name">First name of the person who will use it</label><input type="text" id="k-name" autocomplete="off"></li>
+  </ol>
+  <button class="btn" id="k-go">Make the link</button>
+  <div id="k-out" hidden>
+    <label for="k-link">Send this link to <span id="k-who"></span></label>
+    <textarea id="k-link" readonly rows="4"></textarea>
+    <p class="row"><button class="btn" id="k-copy">Copy the link</button></p>
+    <p class="note">Anyone who has this link can change the website, so send it only to that person. It works for one year. To switch it off sooner, delete the key on GitHub.</p>
+  </div>
+</section>
+
+<section id="v-app" hidden>
+  <p class="note" id="practice" hidden><b>Practice mode.</b> Try anything you like. Nothing you do here changes the website.</p>
+  <p class="note" id="expiring" hidden></p>
+  <div class="tabs" role="tablist"><button role="tab" id="tab-events" aria-controls="t-events" aria-selected="true">Events</button><button role="tab" id="tab-minutes" aria-controls="t-minutes" aria-selected="false">Board minutes</button></div>
+
+  <div id="t-events" role="tabpanel" aria-labelledby="tab-events">
+    <div id="ev-list">
+      <button class="btn big" id="ev-add">+ Add an event</button>
+      <div class="card"><h2>Coming up</h2><div id="ev-up"></div></div>
+      <details class="card"><summary>Past events (<span id="n-past"></span>)</summary><p class="hint">For a yearly event, press “Use again” to start next year's from this one.</p><div id="ev-past"></div></details>
+      <details class="card" id="box-removed" hidden><summary>Removed events (<span id="n-removed"></span>)</summary><p class="hint">These are not on the website. You can put them back.</p><div id="ev-removed"></div></details>
+    </div>
+
+    <form id="ev-form" class="card" hidden novalidate>
+      <h2 id="ev-heading"></h2>
+      <label for="f-title">Name of the event</label><input type="text" id="f-title" maxlength="120">
+      <div class="grid">
+        <div><label for="f-date">Date</label><input type="date" id="f-date"></div>
+        <div class="timed"><label for="f-start">Starts at</label><input type="time" id="f-start"></div>
+        <div class="timed"><label for="f-end">Ends at</label><input type="time" id="f-end"></div>
+      </div>
+      <p class="checks"><label><input type="checkbox" id="f-allday"> All day</label><label><input type="checkbox" id="f-multi"> Lasts more than one day</label></p>
+      <div id="last-day" hidden><label for="f-last">Last day</label><input type="date" id="f-last"></div>
+      <label for="f-venue">Where</label><select id="f-venue"></select>
+      <div id="other-place" hidden>
+        <label for="p-name">Name of the place</label><input type="text" id="p-name">
+        <label for="p-street">Street address <small>(optional)</small></label><input type="text" id="p-street">
+        <div class="grid"><div><label for="p-city">City <small>(optional)</small></label><input type="text" id="p-city"></div><div><label for="p-zip">ZIP <small>(optional)</small></label><input type="text" id="p-zip" inputmode="numeric" maxlength="10"></div></div>
+      </div>
+      <label id="l-desc">Description</label>
+      <p class="note" id="again-note" hidden>This is last time's description. Please check it for old dates, times and prices.</p>
+      <div class="editor"><div class="tools"><button type="button" data-do="bold" aria-label="Bold"><b>Bold</b></button><button type="button" data-do="insertUnorderedList">List</button><button type="button" data-do="link">Add a link</button></div><div id="f-desc" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="l-desc"></div></div>
+      <label for="f-photo">Picture or flyer <small>(optional)</small></label>
+      <img id="f-preview" alt="The picture for this event" hidden>
+      <input type="file" id="f-photo" accept="image/*"> <button type="button" class="plain" id="f-nophoto" hidden>Take the picture off</button>
+      <div class="grid"><div><label for="f-cost">Cost <small>(optional, such as $5)</small></label><input type="text" id="f-cost" maxlength="60"></div><div><label for="f-web">Website for more information <small>(optional)</small></label><input type="text" id="f-web" inputmode="url" placeholder="www.example.org"></div></div>
+      <p class="error" id="ev-error" role="alert" hidden></p>
+      <div class="row end"><button class="btn big" id="ev-save">Put it on the website</button><button type="button" class="btn sec" id="ev-cancel">Cancel</button><button type="button" class="btn danger" id="ev-remove" hidden>Remove this event</button></div>
+    </form>
+  </div>
+
+  <div id="t-minutes" role="tabpanel" aria-labelledby="tab-minutes" hidden>
+    <p>Press “Add” beside a meeting and choose the PDF file. It appears in the board meeting list on the About page.</p>
+    <div id="years"></div>
+  </div>
+</section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-title"><form method="dialog"><h2 id="dlg-title"></h2><div id="dlg-body"></div><p class="error" id="dlg-error" role="alert" hidden></p><div class="row end" id="dlg-buttons"></div></form></dialog>
+<input type="file" id="pdf" accept="application/pdf,.pdf" hidden aria-label="Choose a PDF file">
+<script src="config.js"></script><script src="admin.js"></script>
+</body></html>

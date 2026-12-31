@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Make the published copy of the site: python3 tools/build.py --out _site --url https://example.org
 
-Copies site/ and adds what depends on the address or on the events:
+Copies site/ and adds what depends on the address, the events or the board meetings:
+event pages and the board meeting list (see pages.py),
 calendar files (.ics), sitemap.xml, robots.txt, and the 404 page's base address.
 At a github.io test address every page is marked noindex, so the copy does not
 compete with the live site in Google. That stops once the real domain is set.
 """
 import argparse, datetime as dt, hashlib, html, json, os, re, shutil
 import urllib.parse as U
+import pages as made
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--out', default='_site')
@@ -85,6 +87,11 @@ for e in events:
     ics(f"{OUT}/event/{e['slug']}/{e['slug']}.ics", [e])
 ics(f'{OUT}/events/events.ics', events)
 
+made.write_events(OUT, events, url)
+made.write_meetings(OUT)
+# the update page watches this to know when a change is online
+json.dump({'version': os.environ.get('GITHUB_SHA', 'local')}, open(f'{OUT}/data/version.json', 'w'))
+
 # ---------- pages ----------
 VERSION = {f: hashlib.sha1(open(f'{OUT}/assets/{f}', 'rb').read()).hexdigest()[:8] for f in os.listdir(f'{OUT}/assets') if f.endswith('.js')}
 pages = []
@@ -103,7 +110,7 @@ for root, _, files in os.walk(OUT):
                 t = re.sub(r'<base href="[^"]*">', f'<base href="{url}/">', t)
             if t != t0:
                 open(p, 'w', encoding='utf-8').write(t)
-skip = re.compile(r'^(home/|search/|events/(list|month)/|tickets-|\d{4}/)')
+skip = re.compile(r'^(admin/|home/|search/|events/(list|month)/|tickets-|\d{4}/)')
 with open(f'{OUT}/sitemap.xml', 'w') as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
     f.writelines(f'<url><loc>{url}/{p}</loc></url>\n' for p in sorted(pages) if not skip.match(p))

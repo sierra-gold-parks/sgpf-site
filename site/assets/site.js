@@ -18,23 +18,6 @@
     });
   });
 
-  // Google refuses the foundation's map key on any address but the real one. There,
-  // show Google's plain map of the same place from the start. Google also calls
-  // gm_authFailure if it ever refuses the key on the real address.
-  function plainMaps() {
-    document.querySelectorAll('.avia-google-map-container').forEach(function (old) {
-      var map = (window.av_google_map || {})[old.getAttribute('data-mapid')], m = map && map.marker && map.marker[0];
-      if (!m) return;
-      var box = old.cloneNode(false), where = [m.address, m.city, m.state, m.postcode].join(' ').replace(/\s+/g, ' ').trim();
-      box.removeAttribute('id');
-      box.style.position = 'relative';
-      box.innerHTML = '<iframe title="Map of ' + esc(where) + '" src="https://www.google.com/maps?q=' + encodeURIComponent(where) + '&z=' + (map.zoom || 11) + '&output=embed" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;filter:saturate(.5)" allowfullscreen></iframe>';
-      old.replaceWith(box);
-    });
-  }
-  window.gm_authFailure = plainMaps;
-  if (!/(^|\.)sierragoldparksfoundation\.org$/.test(location.hostname)) plainMaps();
-
   // Weather box on the park pages. WordPress used to fetch this; now it comes
   // straight from the National Weather Service. data-weather is its grid square.
   document.querySelectorAll('[data-weather]').forEach(function (box) {

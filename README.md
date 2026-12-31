@@ -42,7 +42,7 @@ An event with `"generated": true` gets its page from the build. The update page 
 ## Services the site still uses
 - Donations and memberships: Square
 - Newsletter form: Mailchimp
-- Maps: Google. The maps on the About and park pages use the foundation's Google key, which only works on the real domain. Anywhere else `site/assets/site.js` shows Google's plain map instead.
+- Maps: Google. The About and park pages show Google's standard embedded map, which needs no key. WordPress used a Google key for a blue-tinted map; that key was taken out on purpose. Never put a key in this public repository.
 - Weather box on the park pages: National Weather Service (free, no key)
 - Facebook box in the footer
 

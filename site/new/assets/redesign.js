@@ -9,6 +9,38 @@
   // whole cards are links on the site, but not in the update page, which leaves this script out so words and photos can be clicked
   document.documentElement.classList.add('js');
 
+  // ---------- header photo or video: shown once it is loaded, in one soft fade ----------
+  (function () {
+    var photo = $('.head .pic img'), film = $('.hero video'), el = photo || film, pic = photo;
+    if (!el) return;
+    if (film && !photo) { pic = new Image(); pic.src = film.poster; }
+    var on = function (now) { if (now) el.classList.add('now'); el.classList.add('on'); };
+    if (pic.complete && pic.naturalWidth) on(true); // already here, for example from the browser's memory: no second fade
+    else pic.decode().then(function () { on(); }, function () { on(); });
+  })();
+
+  // Pointing at a link to another page of the site fetches that page and its header photo a moment early.
+  (function () {
+    var done = {};
+    if (navigator.connection && navigator.connection.saveData) return;
+    function warm(ev) {
+      var a = ev.target.closest && ev.target.closest('a[href]'); if (!a) return;
+      var u = a.href.split('#')[0];
+      if (done[u] || a.origin !== location.origin || u === location.href.split('#')[0] || !/\/$/.test(a.pathname)) return;
+      done[u] = 1;
+      fetch(u).then(function (x) { return x.text(); }).then(function (t) {
+        var d = new DOMParser().parseFromString(t, 'text/html'), im = d.querySelector('.head .pic img'), film = d.querySelector('.hero video');
+        var abs = function (s) { return new URL(s, u).href; }, n = new Image();
+        if (im) {
+          n.sizes = im.getAttribute('sizes') || '';
+          n.srcset = (im.getAttribute('srcset') || '').split(',').map(function (s) { var q = s.trim().split(/\s+/); return q[0] ? abs(q[0]) + ' ' + (q[1] || '') : ''; }).join(', ');
+          n.src = abs(im.getAttribute('src'));
+        } else if (film) n.src = abs(film.getAttribute('poster'));
+      }).catch(function () {});
+    }
+    ['pointerover', 'touchstart', 'focusin'].forEach(function (k) { document.addEventListener(k, warm, { passive: true }); });
+  })();
+
   // ---------- sections and cards fade in as they come into view ----------
   // Only parts below the first screen are ever hidden, and only here: without this script everything simply shows.
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

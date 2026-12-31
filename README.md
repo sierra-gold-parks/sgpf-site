@@ -28,7 +28,7 @@ An event's own page is a separate file in `site/event/`. Adding an event to `eve
 ## Services the site still uses
 - Donations and memberships: Square
 - Newsletter form: Mailchimp
-- Maps: Google. The maps on the About and park pages use the foundation's Google key, which only works on the real domain, so they show an error on the preview.
+- Maps: Google. The maps on the About and park pages use the foundation's Google key, which only works on the real domain. Anywhere else `site/assets/site.js` shows Google's plain map instead.
 - Weather box on the park pages: National Weather Service (free, no key)
 - Facebook box in the footer
 

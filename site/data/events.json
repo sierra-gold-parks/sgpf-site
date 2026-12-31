@@ -1,0 +1,2232 @@
+[
+ {
+  "id": 2198,
+  "slug": "discover-malakoff-series",
+  "title": "Discover Malakoff Series",
+  "start": "2019-12-14 00:00",
+  "end": "2019-12-14 23:59",
+  "allDay": true,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "malakoff-diggins",
+    "name": "Malakoff Diggins"
+   }
+  ],
+  "tags": [
+   {
+    "slug": "discover-malakoff-series",
+    "name": "Discover Malakoff Series"
+   }
+  ],
+  "venue": {
+   "name": "Malakoff Diggins State Historic Park",
+   "street": "23579 North Bloomfield Road",
+   "city": "Nevada City",
+   "region": "CA",
+   "postalCode": "95959",
+   "country": "United States",
+   "phone": "(530) 265-2740"
+  },
+  "organizer": [],
+  "image": null,
+  "excerpt": "The second Saturday of every month Malakoff hosts a series of events to discover what the park has to offer. Enjoy docent-led hikes, stargazing, volunteer work parties, craft making, and more!",
+  "description": "<p><span style=\"font-weight: 400;\">The second Saturday of every month Malakoff hosts a series of events to discover what the park has to offer. Enjoy docent-led hikes, stargazing, volunteer work parties, craft making, and more!  </span></p>"
+ },
+ {
+  "id": 2435,
+  "slug": "geology-walk-at-bridgeport",
+  "title": "Geology Walk at Bridgeport",
+  "start": "2020-03-07 13:00",
+  "end": "2020-03-07 15:30",
+  "allDay": false,
+  "featured": false,
+  "cost": "Free",
+  "website": "https://www.parks.ca.gov/?page_id=25636",
+  "categories": [
+   {
+    "slug": "bridgeport",
+    "name": "Bridgeport"
+   },
+   {
+    "slug": "south-yuba-river",
+    "name": "South Yuba River"
+   }
+  ],
+  "tags": [
+   {
+    "slug": "geology",
+    "name": "geology"
+   },
+   {
+    "slug": "hike",
+    "name": "hike"
+   },
+   {
+    "slug": "south-yuba-river",
+    "name": "south yuba river"
+   },
+   {
+    "slug": "south-yuba-river-state-park",
+    "name": "South Yuba River State Park"
+   },
+   {
+    "slug": "walk",
+    "name": "walk"
+   }
+  ],
+  "venue": {
+   "name": "South Yuba River State Park",
+   "street": "17660 Pleasant Valley Road",
+   "city": "Penn Valley",
+   "region": "CA",
+   "postalCode": "95946",
+   "country": "United States",
+   "phone": "(530) 432-2546"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2020/02/Screen-Shot-2020-02-11-at-12.40.57-PM.png",
+   "srcset": [
+    [
+     "wp-content/uploads/2020/02/Screen-Shot-2020-02-11-at-12.40.57-PM-640x477.png",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2020/02/Screen-Shot-2020-02-11-at-12.40.57-PM-768x572.png",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2020/02/Screen-Shot-2020-02-11-at-12.40.57-PM-705x525.png",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2020/02/Screen-Shot-2020-02-11-at-12.40.57-PM.png",
+     "1090w"
+    ]
+   ],
+   "width": 1090,
+   "height": 812,
+   "title": "Screen Shot 2020-02-11 at 12.40.57 PM"
+  },
+  "excerpt": "Join us at the SYRSP Bridgeport North Parking Lot entrance (near the front picnic table) for a short presentation about the geology of SYRSP; this will be followed by a 1.5-mile walk along the Buttermilk Bend Trail where we will discuss the geology and natural history of the park at selected stops. This walk will […]",
+  "description": "<div>\n<p><span style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif; font-size: 16px;\">Join us at the SYRSP Bridgeport North Parking Lot entrance (near the front picnic table) for a short presentation about the geology of SYRSP; this will be followed by a 1.5-mile walk along the Buttermilk Bend Trail where we will discuss the geology and natural history of the park at selected stops. </span></p>\n<p><span style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif; font-size: 16px;\">This walk will last approximately 2- 2.5 hours; please dress appropriately. Due to the narrow trail, space for this event is limited. </span></p>\n<p><span style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif; font-size: 16px;\">Please register online for one of the following dates at syubarivergeology@gmail.com; or contact the SYRSP at 530-432-2546 for additional information.</span></p>\n</div>\n<div>\n<div></div>\n</div>"
+ },
+ {
+  "id": 2203,
+  "slug": "humbug-day",
+  "title": "Humbug Day-Canceled this year, see you in 2021",
+  "start": "2020-06-13 11:00",
+  "end": "2020-06-13 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "Free",
+  "website": "",
+  "categories": [
+   {
+    "slug": "malakoff-diggins",
+    "name": "Malakoff Diggins"
+   }
+  ],
+  "tags": [
+   {
+    "slug": "event",
+    "name": "event"
+   },
+   {
+    "slug": "family",
+    "name": "family"
+   },
+   {
+    "slug": "historic",
+    "name": "historic"
+   },
+   {
+    "slug": "kids",
+    "name": "kids"
+   },
+   {
+    "slug": "live-music",
+    "name": "live music"
+   },
+   {
+    "slug": "malakoff",
+    "name": "malakoff"
+   },
+   {
+    "slug": "mining",
+    "name": "mining"
+   },
+   {
+    "slug": "nevada-city",
+    "name": "nevada city"
+   },
+   {
+    "slug": "north-bloomfield",
+    "name": "north bloomfield"
+   }
+  ],
+  "venue": {
+   "name": "Malakoff Diggins State Historic Park",
+   "street": "23579 North Bloomfield Road",
+   "city": "Nevada City",
+   "region": "CA",
+   "postalCode": "95959",
+   "country": "United States",
+   "phone": "(530) 265-2740"
+  },
+  "organizer": [],
+  "image": {
+   "src": "wp-content/uploads/2020/02/3-Malakoff-Diggins4-1030x686-1.jpeg",
+   "srcset": [
+    [
+     "wp-content/uploads/2020/02/3-Malakoff-Diggins4-1030x686-1-640x426.jpeg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2020/02/3-Malakoff-Diggins4-1030x686-1-768x512.jpeg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2020/02/3-Malakoff-Diggins4-1030x686-1-705x470.jpeg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2020/02/3-Malakoff-Diggins4-1030x686-1.jpeg",
+     "1030w"
+    ]
+   ],
+   "width": 1030,
+   "height": 686,
+   "title": "3-Malakoff-Diggins4-1030×686"
+  },
+  "excerpt": "Commemorate Malakoff Diggins’ Golden Olden Days as park staff and volunteers in period costume interpret our historic heritage at North Bloomfield, formerly Humbug, California. • Enjoy live music, games, crafts, food, and fun. • Tour the historic buildings and grounds, echoing with the ghosts of miners and early settlers or poke around the relics of by-gone horse & buggy days in the fascinating Ostrom Stable.",
+  "description": "<h3><span style=\"font-weight: 400;\">(Due to the Covid-19 situation, Humbug Day 2020 is canceled.)</span></h3>\n<h3></h3>\n<p>&nbsp;</p>"
+ },
+ {
+  "id": 2453,
+  "slug": "yuba-river-cleanup",
+  "title": "Yuba River Cleanup",
+  "start": "2020-09-16 09:00",
+  "end": "2020-09-27 15:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "https://yubariver.org/2020/07/protect-your-happy-place-the-23rd-annual-yuba-river-cleanup/",
+  "categories": [
+   {
+    "slug": "south-yuba-river",
+    "name": "South Yuba River"
+   }
+  ],
+  "tags": [
+   {
+    "slug": "clean-up",
+    "name": "clean up"
+   },
+   {
+    "slug": "river",
+    "name": "river"
+   },
+   {
+    "slug": "south-yuba-river",
+    "name": "south yuba river"
+   },
+   {
+    "slug": "syrcl",
+    "name": "syrcl"
+   }
+  ],
+  "venue": {
+   "name": "South Yuba River State Park",
+   "street": "17660 Pleasant Valley Road",
+   "city": "Penn Valley",
+   "region": "CA",
+   "postalCode": "95946",
+   "country": "United States",
+   "phone": "(530) 432-2546"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2020/03/Cleanup-Slider-2020.png",
+   "srcset": [
+    [
+     "wp-content/uploads/2020/03/Cleanup-Slider-2020-640x294.png",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2020/03/Cleanup-Slider-2020-768x352.png",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2020/03/Cleanup-Slider-2020-845x390.png",
+     "845w"
+    ],
+    [
+     "wp-content/uploads/2020/03/Cleanup-Slider-2020-705x323.png",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2020/03/Cleanup-Slider-2020.png",
+     "850w"
+    ]
+   ],
+   "width": 850,
+   "height": 390,
+   "title": "Cleanup-Slider-2020"
+  },
+  "excerpt": "Yuba River Cleanup – September 16-27, 2020 Sierra Gold Parks Foundation is pleased to join SYRCL in the 23rd annual Yuba River cleanup. This year will be a different event, due to the Covid-19 pandemic. Therefore, rather than one day of fun, this year’s cleanup will be spread across 12-days from September 16-27th. 2020. We […]",
+  "description": "<h1><strong>Yuba River Cleanup – September 16-27, 2020</strong></h1>\n<div class=\"elementor-element elementor-element-ceaa853 elementor-widget elementor-widget-text-editor\" data-id=\"ceaa853\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n<div class=\"elementor-widget-container\">\n<div class=\"elementor-text-editor elementor-clearfix\">\n<p dir=\"ltr\">Sierra Gold Parks Foundation is pleased to join SYRCL in the 23rd annual Yuba River cleanup. This year will be a different event, due to the Covid-19 pandemic. Therefore, rather than one day of fun, this year’s cleanup will be spread across <strong>12-days from September 16-27th. 2020.</strong> We will be adhering to social distancing guidelines with this cleanup model, protecting ourselves while we protect the Yuba River. Pre-registration for the event is required. You may preregister <a href=\"https://yubariver.volunteerlocal.com/volunteer/\" target=\"_blank\" rel=\"noopener noreferrer\">here</a>. Consult the SYRCL event <a href=\"https://yubariver.org/annual-events/yuba-river-cleanup-2020/\" target=\"_blank\" rel=\"noopener noreferrer\">website</a> for additional information.</p>\n<p dir=\"ltr\">Beginning August 3rd, volunteers can register <a href=\"https://yubariver.volunteerlocal.com/volunteer/\" target=\"_blank\" rel=\"noopener noreferrer\">online</a> for the cleanup, choose your cleanup site and choose a time to pick up trash between September 16-27th. Volunteers will be spread across 16+ sites over 12-days to minimize contact with visitors and volunteers.  Only 5-10 volunteers allowed per cleanup site each shift.  We need your help this year to <strong>bring your own garbage bags, masks and gloves to your cleanup spot.</strong> Pick up what trash and recycling you can, then report back to SYRCL what is left for the next volunteer shift. Cleanup supply pickup and trash drop-off will be available at the SYRCL office.</p>\n<p dir=\"ltr\">To avoid large gatherings, the Volunteer Appreciation Party will be cancelled this year, however we will still be awarding winners for the <strong>Best of Trash or Treasure Contest.</strong>  During the Cleanup keep on the lookout for unique trash that might give you a win! This year’s trash or treasure categories will be: <em><strong>Most Useful Find, Most Historical Find, Most Unusual Find</strong></em> and<em><strong> Most Fashionable Find.</strong></em></p>\n</div>\n</div>\n</div>\n<div class=\"elementor-element elementor-element-9001970 elementor-widget elementor-widget-text-editor\" data-id=\"9001970\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n<div class=\"elementor-widget-container\">\n<div class=\"elementor-text-editor elementor-clearfix\">\n<h3><strong>Concerned with social distancing at the river?<br />\n</strong><strong>Stay close-to-home by registering to cleanup your local neighborhood or natural area near you.</strong></h3>\n</div>\n</div>\n</div>"
+ },
+ {
+  "id": 3540,
+  "slug": "miners-picnic-2",
+  "title": "Miner’s Picnic–CANCELLED AUG. 28, 2021",
+  "start": "2021-08-28 11:00",
+  "end": "2021-08-28 16:00",
+  "allDay": false,
+  "featured": true,
+  "cost": "$5.00",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [],
+  "image": {
+   "src": "wp-content/uploads/2020/01/Empire-Mine-pre-01.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-640x640.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-320x320.jpg",
+     "320w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-768x768.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-36x36.jpg",
+     "36w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-180x180.jpg",
+     "180w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-705x705.jpg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01.jpg",
+     "840w"
+    ]
+   ],
+   "width": 840,
+   "height": 840,
+   "title": "Empire-Mine-pre-01"
+  },
+  "excerpt": "**Unfortunately this event has been cancelled** Welcome to Miner's Picnic--a picnic, a tradition, and tons of fun for everyone since 1895! All are invited to enjoy a picnic lunch on the beautiful grounds of Empire Mine State Historic Park. Cool green lawns, formal gardens, live music, costumed docents, games and activities await you. This is […]",
+  "description": "<p>**Unfortunately this event has been cancelled**</p>\n<p>Welcome to Miner&#8217;s Picnic&#8211;a picnic, a tradition, and tons of fun for everyone since 1895! All are invited to enjoy a picnic lunch on the beautiful grounds of Empire Mine State Historic Park. Cool green lawns, formal gardens, live music, costumed docents, games and activities await you. This is the one day a year you are welcome to bring your own picnic inside the historic core, which has been a tradition since the early days when the mine was in operation. This tradition originated as a benefit for miners&#8217; widows and orphans. Please consider bringing your re-usable utensils and plates, to keep trash and waste to a minimum.</p>\n<p><img decoding=\"async\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-src=\"/wp-content/uploads/2020/02/park-empire-mine-06-640x427.jpg\" class=\"wp-image-2502 alignright lazyload\" alt=\"\" width=\"368\" height=\"245\"><noscript><img decoding=\"async\" class=\"wp-image-2502 alignright\" src=\"/wp-content/uploads/2020/02/park-empire-mine-06-640x427.jpg\" alt=\"\" width=\"368\" height=\"245\" srcset=\"/wp-content/uploads/2020/02/park-empire-mine-06-640x427.jpg 640w, /wp-content/uploads/2020/02/park-empire-mine-06-768x512.jpg 768w, /wp-content/uploads/2020/02/park-empire-mine-06-1536x1024.jpg 1536w, /wp-content/uploads/2020/02/park-empire-mine-06-1500x1000.jpg 1500w, /wp-content/uploads/2020/02/park-empire-mine-06-705x470.jpg 705w, /wp-content/uploads/2020/02/park-empire-mine-06.jpg 1800w\" sizes=\"(max-width: 368px) 100vw, 368px\" /></noscript><br />\n<img decoding=\"async\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-src=\"/wp-content/uploads/2020/02/park-empire-mine-05-640x427.jpg\" class=\"wp-image-2504 alignnone lazyload\" alt=\"\" width=\"372\" height=\"249\"><noscript><img decoding=\"async\" class=\"wp-image-2504 alignnone\" src=\"/wp-content/uploads/2020/02/park-empire-mine-05-640x427.jpg\" alt=\"\" width=\"372\" height=\"249\" srcset=\"/wp-content/uploads/2020/02/park-empire-mine-05-640x427.jpg 640w, /wp-content/uploads/2020/02/park-empire-mine-05-768x512.jpg 768w, /wp-content/uploads/2020/02/park-empire-mine-05-1536x1024.jpg 1536w, /wp-content/uploads/2020/02/park-empire-mine-05-1500x1000.jpg 1500w, /wp-content/uploads/2020/02/park-empire-mine-05-705x470.jpg 705w, /wp-content/uploads/2020/02/park-empire-mine-05.jpg 1800w\" sizes=\"(max-width: 372px) 100vw, 372px\" /></noscript></p>"
+ },
+ {
+  "id": 3608,
+  "slug": "poetry-in-parks",
+  "title": "Poetry in Parks",
+  "start": "2022-04-02 13:30",
+  "end": "2022-04-02 15:00",
+  "allDay": false,
+  "featured": true,
+  "cost": "$5",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2022/03/86207377_100389338218309_1360009022140317696_n.jpeg",
+   "srcset": [
+    [
+     "wp-content/uploads/2022/03/86207377_100389338218309_1360009022140317696_n-640x426.jpeg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2022/03/86207377_100389338218309_1360009022140317696_n-1030x685.jpeg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2022/03/86207377_100389338218309_1360009022140317696_n-768x511.jpeg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2022/03/86207377_100389338218309_1360009022140317696_n-1536x1022.jpeg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2022/03/86207377_100389338218309_1360009022140317696_n-1500x998.jpeg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2022/03/86207377_100389338218309_1360009022140317696_n-705x469.jpeg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2022/03/86207377_100389338218309_1360009022140317696_n.jpeg",
+     "2048w"
+    ]
+   ],
+   "width": 2048,
+   "height": 1363,
+   "title": "86207377_100389338218309_1360009022140317696_n"
+  },
+  "excerpt": "KNOW & GO WHO: California State Parks, Sierra Gold Parks Foundation and Nevada County Arts Council present WHAT: Poetry in the Park WHEN: Saturday, April 2nd, 2022, 1:30-3pm WHERE: Empire Mine State Historic Park, 10791 E. Empire Street, Grass Valley INFO: $5 Admission Fee per person, www.sierragoldparksfoundation.org or www.parks.ca.gov History, nature, and poetry beautifully […]",
+  "description": "<p><img decoding=\"async\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-src=\"/wp-content/uploads/2022/03/Screen-Shot-2022-03-25-at-5.03.01-PM-640x496.png\" class=\"alignnone size-medium wp-image-3609 lazyload\" alt=\"\" width=\"640\" height=\"496\"><noscript><img decoding=\"async\" class=\"alignnone size-medium wp-image-3609\" src=\"/wp-content/uploads/2022/03/Screen-Shot-2022-03-25-at-5.03.01-PM-640x496.png\" alt=\"\" width=\"640\" height=\"496\" srcset=\"/wp-content/uploads/2022/03/Screen-Shot-2022-03-25-at-5.03.01-PM-640x496.png 640w, /wp-content/uploads/2022/03/Screen-Shot-2022-03-25-at-5.03.01-PM-1030x798.png 1030w, /wp-content/uploads/2022/03/Screen-Shot-2022-03-25-at-5.03.01-PM-768x595.png 768w, /wp-content/uploads/2022/03/Screen-Shot-2022-03-25-at-5.03.01-PM-1536x1190.png 1536w, /wp-content/uploads/2022/03/Screen-Shot-2022-03-25-at-5.03.01-PM-2048x1587.png 2048w, /wp-content/uploads/2022/03/Screen-Shot-2022-03-25-at-5.03.01-PM-1500x1162.png 1500w, /wp-content/uploads/2022/03/Screen-Shot-2022-03-25-at-5.03.01-PM-705x546.png 705w\" sizes=\"(max-width: 640px) 100vw, 640px\" /></noscript></p>\n<p>&nbsp;</p>\n<p>KNOW &amp; GO<br />\nWHO: California State Parks, Sierra Gold Parks Foundation and Nevada County Arts Council present<br />\nWHAT: Poetry in the Park<br />\nWHEN: Saturday, April 2nd, 2022, 1:30-3pm<br />\nWHERE: Empire Mine State Historic Park, 10791 E. Empire Street, Grass Valley<br />\nINFO: $5 Admission Fee per person, www.sierragoldparksfoundation.org or www.parks.ca.gov</p>\n<p>History, nature, and poetry beautifully collide this Saturday, April 2, for “Poetry in the Park” at Empire Mine State Historic Park in Grass Valley. Presented by California State Parks, Sierra Gold Parks Foundation, and Nevada County Arts Council, this is the first local event to kick off National Poetry Month and California’s Arts, Culture and Creativity Month, and features students and local poets reading poems that were inspired by the Empire Mine.</p>\n<p>Empire Mine State Historic Park is the site of one of the oldest, deepest, and richest gold mines in California. In operation for more than 100 years, the mine extracted 5.8 million ounces of gold before it closed in 1956. The park contains many of the mine’s buildings, the owner’s home and restored gardens, as well as the entrance to 367 miles of abandoned and flooded mine shafts. The park encompasses 856 acres of forested backcountry and fourteen miles of trails.</p>\n<p>Over the last few weeks, Nevada County Poet Laureate Kirsten Casey has been working with 90 Nevada County students ranging from 3rd graders to high schoolers. In just three short classes, students learned the basics of writing poetry, about local history, and the revision process – all with the goal to either read or have their poems read out loud publicly.</p>\n<p>“They definitely learned a lot in a short amount of time,” said Casey. “They were interested in the history of our area, and I think that engaged them. They tried really hard in their revisions to write using specifics and detail.”</p>\n<p>Many of the students wrote poems in the form of a letter to the mine &#8211; the working mules, the miners, and the land. Some wrote poems as a series of questions, but each were asked to address all five senses using similes.</p>\n<p>As the Nevada County Poet Laureate, Casey is involved in writing poems to commemorate county events, reading at the Sierra Poetry Festival, and developing projects &#8211; like Poetry in the Park &#8211; with the Nevada County Arts Council to boost community involvement in poetry.</p>\n<p>“History is vital in my poetry. In the last few years, I have been particularly inspired by historical characters and local history…I am captivated by the characters, the events, the physical places, the beauty of our landscape, and longstanding role of the arts in our area. All of these elements have shaped our community,” said Casey.</p>\n<p>Joining the student poets are a handful of local poets Molly Fisk, Judie Rae, Judy Crowe and Ingrid Keriotis, who will lend their voices to some of the poems.</p>\n<p>“It will be very special for the students to have their poems read aloud for so many people to hear,” said Casey. “And for those of us in the audience to hear how young people see and think about local history will be immensely powerful.”</p>"
+ },
+ {
+  "id": 3618,
+  "slug": "art-in-the-parks-watercolor-painting",
+  "title": "Art in Parks – Watercolor Painting",
+  "start": "2022-04-09 10:00",
+  "end": "2022-04-09 13:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2022/03/Surewest-GVU-062213.jpeg",
+   "srcset": [],
+   "width": 620,
+   "height": 299,
+   "title": "Surewest-GVU-062213"
+  },
+  "excerpt": "In honor of Arts, Culture and Creativity Month in California, we are hosting a series of “Art in Parks” events this April. On Saturday, April 9th, 10am-1pm, join celebrated local artist and illustrator Jerianne Van Dijk, along with other professional and amateur painters for painting at Empire Mine State Historic Park. Tour the amazing grounds of […]",
+  "description": "<p>In honor of <a href=\"https://www.californiansforthearts.org/about-accm\">Arts, Culture and Creativity Month in California</a>, we are hosting a series of “Art in Parks” events this April. On Saturday, April 9th, 10am-1pm, join celebrated local artist and illustrator <a href=\"https://www.jerianneillustration.com/\">Jerianne Van Dijk</a>, along with other professional and amateur painters for painting at Empire Mine State Historic Park. Tour the amazing grounds of California’s most successful hard rock mine while seeking inspiration to paint park attractions such as the Secret Room, Bourn Cottage, Rose Garden, Fountains, and more.</p>\n<p>Meet at Empire Mine Visitors Center, 10791 East Empire Street, Grass Valley.<br />\n$5 Park Fee<br />\nCapacity limited to 25. Email <a href=\"mailto:sierragoldparks@gmail.com\">sierragoldparks@gmail.com</a> to sign up.<br />\nBring your painting supplies, canvas, and sitting stool. Wear comfortable clothing and pack some water. If you forget, water is available at the Visitors Center.</p>\n<div class=\"g-group l-mar-bot-6 l-sm-mar-bot-4\">\n<div class=\"structured-content g-cell g-cell-10-12 g-cell-md-1-1\">\n<div class=\"has-user-generated-content\" data-automation=\"about-this-event-sc\">\n<div class=\"structured-content__module l-align-left l-mar-vert-6 l-sm-mar-vert-4 text-body-large\">\n<p><strong>Highlights include:</strong></p>\n<p>Empire Cottage, designed by famed architect Willis Polk – with its stately gardens and fountains</p>\n<p>The impressive Clubhouse, built in 1905 to entertain business magnates from all over the world</p>\n<p>The Mine yard where the ore from the mine was processed into gold bars</p>\n<p>The Mine Shaft, where visitors can sit on an actual man skip that transported the miners underground</p>\n<p>The Blacksmith Shop, Machine Shop, and other buildings were the “hubs” of Empire Mine’s success</p>\n</div>\n</div>\n</div>\n</div>"
+ },
+ {
+  "id": 3624,
+  "slug": "arts-in-parks-plein-air",
+  "title": "Art in Parks – Plein Air",
+  "start": "2022-04-23 08:30",
+  "end": "2022-04-23 10:30",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "bridgeport",
+    "name": "Bridgeport"
+   },
+   {
+    "slug": "south-yuba-river",
+    "name": "South Yuba River"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "South Yuba River State Park",
+   "street": "17660 Pleasant Valley Road",
+   "city": "Penn Valley",
+   "region": "CA",
+   "postalCode": "95946",
+   "country": "United States",
+   "phone": "(530) 432-2546"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2022/03/187655439_636518927746213_2654766350788338920_n.jpeg",
+   "srcset": [
+    [
+     "wp-content/uploads/2022/03/187655439_636518927746213_2654766350788338920_n-640x507.jpeg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2022/03/187655439_636518927746213_2654766350788338920_n-1030x816.jpeg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2022/03/187655439_636518927746213_2654766350788338920_n-768x608.jpeg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2022/03/187655439_636518927746213_2654766350788338920_n-1536x1217.jpeg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2022/03/187655439_636518927746213_2654766350788338920_n-1500x1188.jpeg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2022/03/187655439_636518927746213_2654766350788338920_n-705x559.jpeg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2022/03/187655439_636518927746213_2654766350788338920_n.jpeg",
+     "1863w"
+    ]
+   ],
+   "width": 1863,
+   "height": 1476,
+   "title": "187655439_636518927746213_2654766350788338920_n"
+  },
+  "excerpt": "In honor of Arts, Culture and Creativity Month in California, we are hosting a series of “Art in Parks” events this April. On Saturday, April 23rd, 8:30am, join the Nevada County Plein Air Painters at South Yuba River State Park at Bridgeport. Spring at Bridgeport on the South Yuba River is an amazing time of the […]",
+  "description": "<p>In honor of <a href=\"https://www.californiansforthearts.org/about-accm\">Arts, Culture and Creativity Month in California</a>, we are hosting a series of “Art in Parks” events this April. On Saturday, April 23rd, 8:30am, join the <a href=\"https://ncpap.wordpress.com/\">Nevada County Plein Air Painters</a> at South Yuba River State Park at Bridgeport. Spring at Bridgeport on the South Yuba River is an amazing time of the year &#8211; wildflowers are in blooms, the river is rushing, birds are in flight, and the newly restored historic Bridgeport Covered Bridge is open to visitors. We promise you will find artistic inspiration throughout the park.</p>\n<p>Meet at South Yuba River State Park Visitors Center, 17660 Pleasant Valley Rd, it can be accessed from Highway 20 west of Grass Valley or from Highway 49 north of Nevada City.<br />\n$5 Parking Fee &#8211; we encourage everyone to carpool if you can.<br />\nCapacity limited to 25. Email <a href=\"mailto:sierragoldparks@gmail.com\">sierragoldparks@gmail.com</a> to sign up.<br />\nBring your painting supplies, canvas, sitting stool, hat, sunscreen, etc. Wear comfortable clothing and pack some water. If you forget, water is available at the Visitors Center.</p>\n<div class=\"g-group l-mar-bot-6 l-sm-mar-bot-4\">\n<div class=\"structured-content g-cell g-cell-10-12 g-cell-md-1-1\">\n<div class=\"has-user-generated-content\" data-automation=\"about-this-event-sc\">\n<div class=\"structured-content__module l-align-left l-mar-vert-6 l-sm-mar-vert-4 text-body-large\">\n<p><strong>Highlights include:</strong></p>\n<p>Historic Bridgeport Covered Bridge</p>\n<p>Wildflowers on Buttermilk Bend Trail</p>\n<p>South Yuba River</p>\n</div>\n</div>\n</div>\n</div>"
+ },
+ {
+  "id": 3614,
+  "slug": "art-in-parks-photo-walk",
+  "title": "Art in Parks – Photo Walk",
+  "start": "2022-04-23 14:00",
+  "end": "2022-04-23 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "$5",
+  "website": "",
+  "categories": [],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2022/03/A41A3488-scaled.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2022/03/A41A3488-640x427.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2022/03/A41A3488-1030x687.jpg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2022/03/A41A3488-768x512.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2022/03/A41A3488-1536x1024.jpg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2022/03/A41A3488-2048x1365.jpg",
+     "2048w"
+    ],
+    [
+     "wp-content/uploads/2022/03/A41A3488-1500x1000.jpg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2022/03/A41A3488-705x470.jpg",
+     "705w"
+    ]
+   ],
+   "width": 2560,
+   "height": 1707,
+   "title": "A41A3488"
+  },
+  "excerpt": "In honor of Arts, Culture and Creativity Month in California, we are hosting a series of \"Art in Parks\" events this April. On Saturday, April 23rd, 2-4pm, join Erin Thiem (Visit Nevada City, Outside Inn and Inn Town Campground) for a 2-hour photo walk at Empire Mine State Historic Park. Tour the amazing grounds of […]",
+  "description": "<p>In honor of <a href=\"https://www.californiansforthearts.org/about-accm\">Arts, Culture and Creativity Month in California</a>, we are hosting a series of &#8220;Art in Parks&#8221; events this April. On Saturday, April 23rd, 2-4pm, join Erin Thiem (Visit Nevada City, Outside Inn and Inn Town Campground) for a 2-hour photo walk at Empire Mine State Historic Park. <span style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;\">Tour the amazing grounds of California’s most successful hard rock mine. The Secret Room, Bourn Cottage, Rose Garden, Fountains and more.</span></p>\n<p>Meet at Empire Mine Visitors Center, 10791 East Empire Street, Grass Valley.<br />\n$5 Park Fee<br />\nCapacity limited to 25. Email <a href=\"mailto:sierragoldparks@gmail.com\">sierragoldparks@gmail.com</a> to sign up.<br />\nBring your camera, wear comfortable walking shoes, and pack some water. If you forget, water is available at the Visitors Center.</p>\n<div class=\"g-group l-mar-bot-6 l-sm-mar-bot-4\">\n<div class=\"structured-content g-cell g-cell-10-12 g-cell-md-1-1\">\n<div class=\"has-user-generated-content\" data-automation=\"about-this-event-sc\">\n<div class=\"structured-content__module l-align-left l-mar-vert-6 l-sm-mar-vert-4 text-body-large\">\n<p><strong>Highlights include:</strong></p>\n<p>Empire Cottage, designed by famed architect Willis Polk – with its stately gardens and fountains</p>\n<p>The impressive Clubhouse, built in 1905 to entertain business magnates from all over the world</p>\n<p>The Mine yard where the ore from the mine was processed into gold bars</p>\n<p>The Mine Shaft, where visitors can sit on an actual man skip that transported the miners underground</p>\n<p>The Blacksmith Shop, Machine Shop, and other buildings were the “hubs” of Empire Mine’s success</p>\n</div>\n</div>\n</div>\n</div>"
+ },
+ {
+  "id": 3654,
+  "slug": "humbug-history-day",
+  "title": "Humbug History Day",
+  "start": "2022-06-11 11:00",
+  "end": "2022-06-11 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "$9 – $10",
+  "website": "",
+  "categories": [
+   {
+    "slug": "malakoff-diggins",
+    "name": "Malakoff Diggins"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Malakoff Diggins State Historic Park",
+   "street": "23579 North Bloomfield Road",
+   "city": "Nevada City",
+   "region": "CA",
+   "postalCode": "95959",
+   "country": "United States",
+   "phone": "(530) 265-2740"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2020/02/3-Malakoff-Diggins4-1030x686-1.jpeg",
+   "srcset": [
+    [
+     "wp-content/uploads/2020/02/3-Malakoff-Diggins4-1030x686-1-640x426.jpeg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2020/02/3-Malakoff-Diggins4-1030x686-1-768x512.jpeg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2020/02/3-Malakoff-Diggins4-1030x686-1-705x470.jpeg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2020/02/3-Malakoff-Diggins4-1030x686-1.jpeg",
+     "1030w"
+    ]
+   ],
+   "width": 1030,
+   "height": 686,
+   "title": "3-Malakoff-Diggins4-1030×686"
+  },
+  "excerpt": "California State Parks and Sierra Gold Parks Foundation are hosting the 57th anniversary of the establishment of Malakoff Diggins State Historic Park on Saturday, June 11th, 2022, 11am-4pm. $10/vehicle for parking; $9 for seniors. After a 2-year hiatus due to the epidemic, this annual celebration known as Humbug History Day is returning to commemorate California’s […]",
+  "description": "<p>California State Parks and Sierra Gold Parks Foundation are hosting the 57th anniversary of the establishment of Malakoff Diggins State Historic Park on Saturday, June 11th, 2022, 11am-4pm. $10/vehicle for parking; $9 for seniors.</p>\n<p>After a 2-year hiatus due to the epidemic, this annual celebration known as Humbug History Day is returning to commemorate California’s golden olden days with volunteers in period costume interpreting the historic heritage at North Bloomfield (formerly Humbug) California, the State Park’s semi-ghost town.</p>\n<p>The furnished historic buildings include a residence built in 1852, drug store, barbershop, general store, saloon, blacksmith, stable and the Park Museum/visitor center.</p>\n<p>Special attractions include the world’s shortest parade, the Carmichael Jug Band, Chris Crockett and his guitar, square dancing demonstrations, story-telling by Chris Enss in the Museum, ECV Chapter 10 Clampers Barbecue, Lazy Dog ice cream treats, root beer floats, popcorn, historic crafts, face painting, and kid’s games, as well as the ceremonial demonstration of the “monitor” water cannon.</p>\n<p>This event is made possible by a collaboration between California State Parks and the Sierra Gold Parks Foundation, a nonprofit organization that supports the educational and interpretive programs of Nevada County’s State Parks</p>"
+ },
+ {
+  "id": 2205,
+  "slug": "mine-wine-dine",
+  "title": "Mine, Wine & Dine–SOLD OUT!",
+  "start": "2022-07-29 18:00",
+  "end": "2022-07-29 22:00",
+  "allDay": false,
+  "featured": true,
+  "cost": "$125",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [
+   {
+    "slug": "dining",
+    "name": "dining"
+   },
+   {
+    "slug": "empire-mine",
+    "name": "empire mine"
+   },
+   {
+    "slug": "food",
+    "name": "food"
+   },
+   {
+    "slug": "fundraiser",
+    "name": "fundraiser"
+   },
+   {
+    "slug": "grass-valley",
+    "name": "grass valley"
+   },
+   {
+    "slug": "historic",
+    "name": "historic"
+   },
+   {
+    "slug": "outdoor",
+    "name": "outdoor"
+   },
+   {
+    "slug": "summer",
+    "name": "summer"
+   },
+   {
+    "slug": "wine",
+    "name": "wine"
+   }
+  ],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [],
+  "image": {
+   "src": "wp-content/uploads/2019/11/DSC_0272-scaled.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2019/11/DSC_0272-640x425.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2019/11/DSC_0272-1030x684.jpg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2019/11/DSC_0272-768x510.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2019/11/DSC_0272-1536x1020.jpg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2019/11/DSC_0272-2048x1360.jpg",
+     "2048w"
+    ],
+    [
+     "wp-content/uploads/2019/11/DSC_0272-1500x996.jpg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2019/11/DSC_0272-705x468.jpg",
+     "705w"
+    ]
+   ],
+   "width": 2560,
+   "height": 1700,
+   "title": "DSC_0272"
+  },
+  "excerpt": "“Mine, Wine & Dine” 2022 Friday, July 29th, 6:00 – 10:00 p.m. (doors open at 5:45 p.m.) Empire Mine State Historic Park Fine Wines • Sumptuous Dining • Living History • Music & Dancing Hosted by Sierra Gold Parks Foundation (SGPF) to support our three State Parks at Empire Mine, Malakoff Diggins and […]",
+  "description": "<p><strong>“Mine, Wine &amp; Dine” 2022</strong></p>\n<p><strong>Friday, July 29<sup>th</sup>, 6:00 – 10:00 p.m. (doors open at 5:45 p.m.)</strong></p>\n<p><strong>Empire Mine State Historic Park</strong></p>\n<p>&nbsp;</p>\n<p><strong>Fine Wines • Sumptuous Dining • Living History • Music &amp; Dancing</strong></p>\n<p>&nbsp;</p>\n<p><strong>Hosted by Sierra Gold Parks Foundation (SGPF) to support our three State Parks at </strong><strong>Empire Mine, Malakoff Diggins and South Yuba River</strong></p>\n<p>&nbsp;</p>\n<p>These three parks are an essential part of our Nevada County lifestyle, attracting around 300,000 people from all over America and all over the world each year. Each one is a treasure we want to safeguard.</p>\n<p>Sierra Gold Parks Foundation provides support in ways the State does not. Will you, your company or organization help keep them a source of pride for everyone to enjoy?</p>\n<p>Besides their history and beauty, these parks enhance our local business’ prosperity. Funds raised at “Mine, Wine &amp; Dine” and all donations will support park-related educational activities, as well as help preserve the natural and cultural resources of these three treasured parks.</p>\n<p>Proceeds from this event will go towards park-related educational activities, as well as help preserve their natural and cultural resources.</p>\n<p>Many levels of sponsorships are available. For further information, phone Sponsorship Lead, Steve Sanchez, (510) 673-3741, or email <a href=\"mailto:stevenrsanchez044@gmail.com\">stevenrsanchez044@gmail.com</a></p>\n<p>Thank you to our generous 2022 sponsors!</p>\n<p><em><strong>Motherlode &#8211; Sponsors of the Year!</strong></em></p>\n<p><a href=\"https://www.theeventhelper.com/\">Event Helper</a><br />\nAnne Petronave<br />\nDamon Scholl</p>\n<p><em><strong>Bonanza Level </strong></em></p>\n<p><a href=\"https://geosolve-inc.com/\">GeoSolve, Inc</a><br />\nComsites West</p>\n<p><em><strong>Eureka Level </strong></em></p>\n<p><a href=\"https://budgetblinds.com/grassvalley/?utm_source=Internet&amp;utm_medium=Directory&amp;utm_campaign=GOOGLE-PLACES\">Budget Blinds</a><br />\n<a href=\"https://www.donadamsgv.com/\">Don Adams Antenna Satellite Services</a><br />\n<a href=\"http://petersdrilling.com/\">Peter’s Drilling </a><br />\n<a href=\"http://allphasecomfort.com/\">All Phase Heating &amp; Air Conditioning</a><br />\n<a href=\"https://www.evsmoving.com/\">Ernie’s Van and Storage</a><br />\n60/40 Group<br />\nChevron<br />\n<a href=\"https://www.mikebrattonagency.com/\">Mike Bratton State Farm</a><br />\n<a href=\"https://ministoragepennvalley.com/\">Penn Valley Mini Storage</a><br />\n<a href=\"https://scopelandscape.com/\">Scope Landscaping</a><br />\n<a href=\"https://www.owensestateandwealth.com/\">Owens Estate &amp; Wealth Strategies Group</a><br />\n<a href=\"https://www.goldminersinngrassvalley.com/\">Gold Miners Inn</a><br />\n<a href=\"https://www.nstractor.com/\">N &amp; S Tractor</a></p>\n<p><em><strong>Nugget Level </strong></em></p>\n<p><a href=\"https://filoli.org/\">Filoli Historic House and Garden</a><br />\n<a href=\"https://www.edwardjones.com/financial-advisor/index.html?CIRN=4WGFRfJqFvA1SnWoVKEb3ADSdZ9nsfKX6mlnqPB34MWb3tzw3D78pFF4b5zT3X%2BU\">Edward Jones – Ryan Meacher</a><br />\n<a href=\"https://www.rivervalleycommunitybank.com/\">River Valley Community Bank</a><br />\n<a href=\"https://www.thewillo.com/\">The Willo Steakhouse</a><br />\n<a href=\"https://www.elanclinic.com/\">Elan Clinic Plastic Surgery &amp; Medspa</a><br />\n<a href=\"https://www.facebook.com/buehlerenterprises/\">Buehler Enterprises</a><br />\n<a href=\"https://debbiedejesus.remax.com/\">RE/MAX Debbie DeJesus</a><br />\n<a href=\"https://www.latedagirls.com/\">LaTeDa</a><br />\n<a href=\"https://www.facebook.com/profile.php?id=100063519552262\">Gary&#8217;s Place</a><br />\n<a href=\"https://volzbros.com/\">Volz Brothers Automotive</a><br />\n<a href=\"https://incredpets.com/\">Incredible Pets</a><br />\n<a href=\"https://www.jernigansgrill.com/\">Jernigan&#8217;s Tap House &amp; Grill</a><br />\nSupervisor Hardy Bullock</p>\n<p><em><strong>Quartz Level </strong></em></p>\n<p><a href=\"https://www.acehardware.com/store-details/16809\">B &amp; C Ace Home Center</a></p>\n<p><a href=\"https://www.backporchmarket.com/\">Backporch Market</a><br />\n<a href=\"https://www.facebook.com/pages/category/Local-Business/Bouchier-Pritchett-Family-Medicine-148858349062299/\">Bouchier Pritchett Family Medicine</a><br />\n<a href=\"https://www.gvcourtyardsuites.com/\">Courtyard Suites</a><br />\n<a href=\"https://www.thirstybarrel.com/\">Thirsty Barrel</a><br />\n<a href=\"https://nevadacountytreeservices.com/\">Trees Unlimited</a><br />\n<a href=\"https://www.mydreamsmile.com/\">Dr. Paul Evans, DDS</a><br />\nBrighton Greens Business Center<br />\n<a href=\"https://www.5starroofing-ca.com/\">5-Star Roofing</a><br />\n<a href=\"http://www.sierraderm.com/\">Sierraderm</a><br />\n<a href=\"https://mercurycleaners.net/\">Mercury Cleaners</a><br />\n<a href=\"https://economypestcontrol.com/\">Economy Pest Control</a><br />\n<a href=\"https://www.wm.com/\">Waste Management</a><br />\n<a href=\"https://www.newwestwine.com/\">New West Wine Co.</a><br />\n<a href=\"http://www.cork49gv.com/\">Cork 49</a></p>\n<p><em><strong>Prospector Level </strong></em></p>\n<p><a href=\"https://cherylr.com/\">Cheryl Rellstab</a><br />\n<a href=\"https://grassvalleyplumbing.com/\">Craig Johnson Plumbing</a><br />\n<a href=\"https://www.prmihome.com/\">PRMI</a><br />\n<a href=\"https://www.facebook.com/pages/category/Farm/Pearsons-Feed-438484459630209/\">Pearson Feed</a><br />\n<a href=\"http://motherlodevet.com/\">Mother Lode Veterinary Clinic</a><br />\nCasa Farms<br />\n<a href=\"https://www.afternoondeli.com/\">Afternoon Deli</a><br />\nBobbie Pin Hair &amp; Nail Studio<br />\n<a href=\"https://www.facebook.com/Marshalls-Pasties-109307695775916/\">Marshal&#8217;s Pasties</a></p>\n<p>&nbsp;</p>\n<p><em><strong>Thank you to this year&#8217;s donor&#8217;s to the raffle and silent auction</strong></em></p>\n<div>Maria&#8217;s Restaurant</div>\n<div>Cirino&#8217;s Restaurant</div>\n<div>Casa Farm</div>\n<div>Carol Stambuck, artist</div>\n<div>New Life Nursery</div>\n<div>InConcert Sierra</div>\n<div>Miners Foundry Cultural Center</div>\n<div>The Onyx Theatre</div>\n<div>Center for the Arts</div>\n<div>Alta Sierra Country Club</div>\n<div>Atlantis Casino Resort</div>\n<div>Katie Wolff, artist</div>\n<div>Wild &amp; Scenic Film Festival</div>\n<div>Empire Mine Gift Store</div>\n<div></div>"
+ },
+ {
+  "id": 3562,
+  "slug": "heritage-rose-sale",
+  "title": "Heritage Rose Sale",
+  "start": "2022-08-20 10:00",
+  "end": "2022-08-20 12:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2021/08/Empire.Heirloom.blooms-scaled.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-640x480.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-1030x773.jpg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-768x576.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-1536x1152.jpg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-2048x1536.jpg",
+     "2048w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-1500x1125.jpg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-705x529.jpg",
+     "705w"
+    ]
+   ],
+   "width": 2560,
+   "height": 1920,
+   "title": "Empire.Heirloom.blooms"
+  },
+  "excerpt": "Everything’s \"Coming Up Roses\" at Empire Mine State Historic Park What: Heritage Rose Sale from Estate Gardens, Empire Mine State Historic Park Where: Empire Mine State Historic Park, 10791 East Empire Street, Grass Valley, CA 95945 When: Saturday August 20, 2022 from 10 am until all sold Who: Sierra Gold Parks Foundation and park docent […]",
+  "description": "<p><strong>Everything’s &#8220;Coming Up Roses&#8221; at Empire Mine State Historic Park</strong><br />\n<strong>What</strong>: Heritage Rose Sale from Estate Gardens, Empire Mine State Historic Park<br />\n<strong>Where</strong>: Empire Mine State Historic Park, 10791 East Empire Street, Grass Valley, CA 95945<br />\n<strong>When</strong>: Saturday August 20, 2022 from 10 am until all sold<br />\n<strong>Who</strong>: Sierra Gold Parks Foundation and park docent volunteers<br />\n<strong>Cost</strong>: $20 per 1-gallon container</p>\n<p>Visitors to Empire Mine State Historic Park will have a special opportunity to take home a living piece of history on Saturday, August 20. Fledgling heritage rose bushes have been propagated and nurtured for two years by dedicated park volunteer docent Marsha Lewis. They are now ready to find their “forever home” and adorn the gardens of the first 49 fortunate park visitors to secure these enduring symbols of beauty and hope. Twenty different varieties are in the lineup from Cecil Brunner to Baronne Prevost and Reine des Violettes.</p>\n<p>A mature specimen of the exuberant Fortuniana bush (introduced in 1850) can be observed atop the New Rich Hill Shaft stone and iron structure as you enter the park grounds, and one can purchase its relative for just $20.</p>\n<p>The roses for sale were selected from the formal gardens at Empire Mine. The plantings represent a virtual timeline of rose history from the oldest cultivars that predate 1300 to the nineteenth century. Ten groupings are represented on the estate garden grounds: Gallica, Damask, Alba, Centifolia, Moss, Bourbon, Hybrid Perpetual, Hybrid Musk, Hybrid Tea, and Hybrid Rufosa.</p>\n<p>The roses will be on display at the park entrance area Saturday, August 20 from 10 am until all are sold, and the transactions will be performed with cash only, to facilitate smooth and efficient processing. Purchases will be limited to one rose plant per family, since the demand far exceeds the supply. Last year, would-be rose tenders lined up well before the opening of the sale, and unfortunately, many rose aficionados left empty handed.</p>\n<p>The roses are ready to plant, and will need frequent watering to become established in their new location according to Marsha Lewis, Program Lead for the Garden Tours and Rose Propagation Program. Each rose bush purchased comes with an information sheet describing the formal Latin name, parentage, introduction date, environmental preferences, and recommendations for planting locations, and comments specific to the individual variety.</p>\n<p>All proceeds from the sale will go to Sierra Gold Parks Foundation, the non-profit park cooperative association supporting Empire Mine State Historic Park, South Yuba River State Park, and Malakoff Diggins State Historic Park. <a href=\"/\">/</a></p>\n<p>&nbsp;</p>"
+ },
+ {
+  "id": 3703,
+  "slug": "holidays-at-the-park",
+  "title": "Holidays at the Park",
+  "start": "2022-11-25 11:00",
+  "end": "2022-11-25 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "$5",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2022/11/Screen-Shot-2022-11-15-at-10.40.56-AM.png",
+   "srcset": [
+    [
+     "wp-content/uploads/2022/11/Screen-Shot-2022-11-15-at-10.40.56-AM-640x293.png",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2022/11/Screen-Shot-2022-11-15-at-10.40.56-AM-1030x471.png",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2022/11/Screen-Shot-2022-11-15-at-10.40.56-AM-768x351.png",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2022/11/Screen-Shot-2022-11-15-at-10.40.56-AM-705x323.png",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2022/11/Screen-Shot-2022-11-15-at-10.40.56-AM.png",
+     "1036w"
+    ]
+   ],
+   "width": 1036,
+   "height": 474,
+   "title": "Screen Shot 2022-11-15 at 10.40.56 AM"
+  },
+  "excerpt": "Holidays at the Park returns to Empire Mine State Historic Park, Friday, November 25, from 11am-4pm. Celebrate the holidays early 1900s’ style with a full day of family-friendly activities including candle dipping, tin punching, historic lawn games, chestnut roasting, tasty confections, elf scavenger hunt, live music, holiday photo booth, and you guessed it…a visit from […]",
+  "description": "<p>Holidays at the Park returns to Empire Mine State Historic Park, Friday, November 25, from 11am-4pm. Celebrate the holidays early 1900s’ style with a full day of family-friendly activities including candle dipping, tin punching, historic lawn games, chestnut roasting, tasty confections, elf scavenger hunt, live music, holiday photo booth, and you guessed it…a visit from Santa!</p>\n<p>Located four miles southeast of downtown Grass Valley, Empire Mine State Historic Park is the site of one of the oldest, deepest, and richest gold mines in California. In operation for more than 100 years, the mine extracted 5.8 million ounces of gold before it closed in 1956. The park contains many of the mine’s buildings, the owner’s summer home and restored gardens, as well as the entrance to 367 miles of abandoned and flooded mineshafts.</p>\n<p>Every year the park is beautifully decorated for the holidays, including the Empire Cottage. Step into the historic cottage and get a special peek inside the life and home of the Bourn Family, owners of the mine. Built in 1897, this English manor-style home sits amid thirteen acres of expertly landscaped grounds that include lush lawns, a duo of sparkling fountains, a reflecting pond, a heritage rose garden, and more.</p>\n<p>The Mineyard will also be buzzing with activity-take a peek in the Mine Shaft, the Machine, Wood, and Blacksmith Shops – and learn about the Cornish Miners. A visit to the Gift Shop is a must–especially at this time of year. Besides a fascinating selection of unusual geological gifts, jewelry, and mementos, items handmade by the volunteer blacksmiths will be available for purchase.</p>\n<p>For those wanting to work off the Thanksgiving dinner and work up to leftovers, the park encompasses 856 acres of forested backcountry and fourteen miles of trails perfect for easy to moderate hiking or mountain biking. This time of the year, visitors usually can enjoy a final showing of fall color from the native oaks and big leaf maples, mushroom hunting and birdwatching. Download the iNaturalist app before hitting the trail to help inform your discoveries.</p>\n<p>Activity Schedule</p>\n<p>11am-1pm: Candle Dipping Activity</p>\n<p>1-2pm: Visit from Santa</p>\n<p>2-4pm: Tin Punching Activity</p>\n<p><img decoding=\"async\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-src=\"/wp-content/uploads/2022/11/HolidaysEmpireMine2-493x640.png\" class=\"alignnone size-medium wp-image-3705 lazyload\" alt=\"\" width=\"493\" height=\"640\"><noscript><img decoding=\"async\" class=\"alignnone size-medium wp-image-3705\" src=\"/wp-content/uploads/2022/11/HolidaysEmpireMine2-493x640.png\" alt=\"\" width=\"493\" height=\"640\" srcset=\"/wp-content/uploads/2022/11/HolidaysEmpireMine2-493x640.png 493w, /wp-content/uploads/2022/11/HolidaysEmpireMine2-794x1030.png 794w, /wp-content/uploads/2022/11/HolidaysEmpireMine2-768x997.png 768w, /wp-content/uploads/2022/11/HolidaysEmpireMine2-543x705.png 543w, /wp-content/uploads/2022/11/HolidaysEmpireMine2.png 1088w\" sizes=\"(max-width: 493px) 100vw, 493px\" /></noscript></p>\n<p><img decoding=\"async\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-src=\"/wp-content/uploads/2022/11/HolidaysEmpireMine1-496x640.png\" class=\"alignnone size-medium wp-image-3704 lazyload\" alt=\"\" width=\"496\" height=\"640\"><noscript><img decoding=\"async\" class=\"alignnone size-medium wp-image-3704\" src=\"/wp-content/uploads/2022/11/HolidaysEmpireMine1-496x640.png\" alt=\"\" width=\"496\" height=\"640\" srcset=\"/wp-content/uploads/2022/11/HolidaysEmpireMine1-496x640.png 496w, /wp-content/uploads/2022/11/HolidaysEmpireMine1-798x1030.png 798w, /wp-content/uploads/2022/11/HolidaysEmpireMine1-768x992.png 768w, /wp-content/uploads/2022/11/HolidaysEmpireMine1-546x705.png 546w, /wp-content/uploads/2022/11/HolidaysEmpireMine1.png 1092w\" sizes=\"(max-width: 496px) 100vw, 496px\" /></noscript></p>"
+ },
+ {
+  "id": 3729,
+  "slug": "california-state-parks-volunteer-program-open-house",
+  "title": "California State Parks Volunteer Program Open House",
+  "start": "2023-02-25 11:00",
+  "end": "2023-02-25 15:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "bridgeport",
+    "name": "Bridgeport"
+   },
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   },
+   {
+    "slug": "malakoff-diggins",
+    "name": "Malakoff Diggins"
+   },
+   {
+    "slug": "south-yuba-river",
+    "name": "South Yuba River"
+   }
+  ],
+  "tags": [],
+  "venue": null,
+  "organizer": [],
+  "image": {
+   "src": "wp-content/uploads/2023/02/Dentons-2.jpg",
+   "srcset": [],
+   "width": 593,
+   "height": 395,
+   "title": "Dentons 2"
+  },
+  "excerpt": "Volunteer Program Information Day WHEN: Saturday February 25, 11 a.m. – 3 p.m. WHERE: Empire Mine State Historic Park, 10791 E. Empire St, Grass Valley South Yuba River State Park, 17660 Pleasant Valley Rd, Penn Valley (Bridgeport) Malakoff Diggins State Historic Park, 23579 N Bloomfield Rd, Nevada City COST: Free entrance for event attendees FOR […]",
+  "description": "<p>Volunteer Program Information Day<br />\nWHEN: Saturday February 25, 11 a.m. – 3 p.m.<br />\nWHERE: Empire Mine State Historic Park, 10791 E. Empire St, Grass Valley<br />\nSouth Yuba River State Park, 17660 Pleasant Valley Rd, Penn Valley (Bridgeport)<br />\nMalakoff Diggins State Historic Park, 23579 N Bloomfield Rd, Nevada City<br />\nCOST: Free entrance for event attendees<br />\nFOR INFO: Volunteer Coordinator: (530) 273-7714</p>\n<p>Are you wondering if there’s a volunteer activity that you would enjoy doing in the California State Parks<br />\nof the Sierra foothills?</p>\n<p>Sierra Gold Sector is hosting an informational Volunteer Program Open House on Saturday, February<br />\n25th, 11am -3pm, at Empire Mine State Historic Park, South Yuba River State Park and Malakoff Diggins State<br />\nHistoric Park, for those interested in learning more about the wide variety of volunteer opportunities<br />\navailable.</p>\n<p>Volunteer docents will be staffing tables at all three parks to talk with visitors about the activities they<br />\ndo, and answer questions about the volunteer program. Entrance fees are waived for event attendees.<br />\nFor more information about the parks and a list of the volunteer opportunities available, visit the parks’<br />\nwebpages and their “Volunteer Programs” page:</p>\n<p><a href=\"http://www.parks.ca.gov/EmpireMine\">www.parks.ca.gov/EmpireMine</a><br />\n<a href=\"http://www.parks.ca.gov/SouthYubaRiver\">www.parks.ca.gov/SouthYubaRiver</a><br />\n<a href=\"http://www.parks.ca.gov/MalakoffDiggins\">www.parks.ca.gov/MalakoffDiggins</a></p>\n<p>A multi-day volunteer training for the three parks will begin March 3rd . Visitors may sign up for the<br />\ntraining at the Open House event, or by contacting Sierra Gold Sector Volunteer Coordinator Jean<br />\nRhyne at (530) 273-7714 or Jean.Rhyne@parks.ca.gov.</p>"
+ },
+ {
+  "id": 3725,
+  "slug": "california-state-parks-volunteer-training",
+  "title": "California State Parks Volunteer Training",
+  "start": "2023-03-03 09:00",
+  "end": "2023-04-01 15:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "bridgeport",
+    "name": "Bridgeport"
+   },
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   },
+   {
+    "slug": "malakoff-diggins",
+    "name": "Malakoff Diggins"
+   },
+   {
+    "slug": "south-yuba-river",
+    "name": "South Yuba River"
+   }
+  ],
+  "tags": [],
+  "venue": null,
+  "organizer": [],
+  "image": {
+   "src": "wp-content/uploads/2023/02/Dentons-2.jpg",
+   "srcset": [],
+   "width": 593,
+   "height": 395,
+   "title": "Dentons 2"
+  },
+  "excerpt": "***PLEASE NOTE TODAY'S VOLUNTEER OPEN HOUSE IS STILL HAPPENING AT BRIDGEPORT, SOUTH YUBA RIVER SP. ALL OTHER LOCATIONS HAVE BEEN CANCELLED DUE TO WEATHER** Volunteer in the beautiful California State Parks of the Sierra foothills! The Sierra Gold Sector is hosting a training for volunteering at Empire Mine State Historic Park, South Yuba River State […]",
+  "description": "<p>***PLEASE NOTE TODAY&#8217;S VOLUNTEER OPEN HOUSE IS STILL HAPPENING AT BRIDGEPORT, SOUTH YUBA RIVER SP. ALL OTHER LOCATIONS HAVE BEEN CANCELLED DUE TO WEATHER**</p>\n<p>Volunteer in the beautiful California State Parks of the Sierra foothills! The Sierra Gold Sector is hosting<br />\na training for volunteering at Empire Mine State Historic Park, South Yuba River State Park, and<br />\nMalakoff Diggins State Historic Park. There is a wide variety of opportunities available at each park to<br />\nmatch any interest!</p>\n<p>After a 2-day orientation, applicants can attend the on-site activity training days for any of the three<br />\nparks they are interested in volunteering at. All training days will be offered on both Fridays and<br />\nSaturdays (trainees only need to attend one of the days each week).</p>\n<p>Required Orientation Training dates are:<br />\nFriday March 3rd or Saturday March 4th, AND Friday March 10th or Saturday March 11th. 9am to 3pm</p>\n<p>Empire Mine SHP activity training: Friday March 17th or Saturday March 18th<br />\nSouth Yuba River SP activity training: Friday March 24th or Saturday March 25th<br />\nMalakoff Diggins SHP activity training: Friday March 31st or Saturday April 1st</p>\n<p>For more information about the three parks and a list of the volunteer opportunities available, visit the<br />\nparks’ webpages and their “Volunteer Programs” page:<br />\n<a href=\"http://www.parks.ca.gov/EmpireMine\">www.parks.ca.gov/EmpireMine</a><br />\n<a href=\"http://www.parks.ca.gov/SouthYubaRiver\">www.parks.ca.gov/SouthYubaRiver</a><br />\n<a href=\"http://www.parks.ca.gov/MalakoffDiggins\">www.parks.ca.gov/MalakoffDiggins</a></p>\n<p>An optional, informational Open House for the public to learn about the volunteer programs will held<br />\nSaturday, February 25 th at each park.<br />\nVisitors may sign up for the training at the Open House event, on the Volunteer Programs webpage, or<br />\nby contacting Sierra Gold Sector Volunteer Coordinator Jean Rhyne at (530) 273-7714 or<br />\nJean.Rhyne@parks.ca.gov.</p>"
+ },
+ {
+  "id": 3789,
+  "slug": "poetry-in-the-park",
+  "title": "Poetry in the Park",
+  "start": "2023-04-29 14:00",
+  "end": "2023-04-29 15:30",
+  "allDay": false,
+  "featured": false,
+  "cost": "$5",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2023/04/Image-3-scaled.jpeg",
+   "srcset": [
+    [
+     "wp-content/uploads/2023/04/Image-3-640x360.jpeg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-1030x579.jpeg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-768x432.jpeg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-1536x864.jpeg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-2048x1152.jpeg",
+     "2048w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-1500x844.jpeg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-705x397.jpeg",
+     "705w"
+    ]
+   ],
+   "width": 2560,
+   "height": 1440,
+   "title": "Image (3)"
+  },
+  "excerpt": "History, nature, and poetry beautifully collide this Saturday, April 29th, 2-3:30pm for “Poetry in the Park” at Empire Mine State Historic Park, near downtown Grass Valley. Presented by California State Parks, Sierra Gold Parks Foundation, and Nevada County Arts Council, this event celebrates National Poetry Month and California’s Arts, Culture and Creativity Month, and features […]",
+  "description": "<p>History, nature, and poetry beautifully collide this Saturday, April 29th, 2-3:30pm for “Poetry in the Park” at Empire Mine State Historic Park, near downtown Grass Valley. Presented by California State Parks, Sierra Gold Parks Foundation, and Nevada County Arts Council, this event celebrates National Poetry Month and California’s Arts, Culture and Creativity Month, and features students and local poets reading poems that were inspired by the Empire Mine.</p>"
+ },
+ {
+  "id": 3795,
+  "slug": "adventure-pass-park-days-art-in-the-park",
+  "title": "Adventure Pass Park Days – Art in the Park",
+  "start": "2023-05-06 11:00",
+  "end": "2023-05-06 15:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n-389x640.jpg",
+     "389w"
+    ],
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n-626x1030.jpg",
+     "626w"
+    ],
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n-429x705.jpg",
+     "429w"
+    ],
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n.jpg",
+     "738w"
+    ]
+   ],
+   "width": 738,
+   "height": 1214,
+   "title": "344762839_150779041116093_4053748568365270497_n"
+  },
+  "excerpt": "Empire Mine State Historic Park is hosting three family focused events to promote the Adventure Pass program. Empire Mine is one of nineteen state parks who are participating in this pilot program which allows fourth graders and their families to get into the park for free. The park is hosting themed events designed to encourage […]",
+  "description": "<p>Empire Mine State Historic Park is hosting three family focused events to promote the Adventure Pass program. Empire Mine is one of nineteen state parks who are participating in this pilot program which allows fourth graders and their families to get into the park for free. The park is hosting themed events designed to encourage families to come to the park and learn something new together through hands-on activities. Parents are required to obtain their Adventure Pass prior to coming into the park.  During these events, visitors are welcome to bring a picnic lunch to enjoy in the park.</p>\n<ul>\n<li>Art in the Park\n<ul>\n<li>When: May 6, 2023 11:00am-3:00pm</li>\n<li>Where: Empire Mine</li>\n<li>What: Kicking off Art Month in Nevada County, come learn different art techniques with our hands-on activities. Enjoy the first days of spring with a picnic in the park, take a tour through our historic buildings, and learn what it takes to become a park ranger.</li>\n</ul>\n</li>\n</ul>\n<p>SAVE THE DATE!</p>\n<ul>\n<li>Outside Science\n<ul>\n<li>When: June 3, 2023 11:00am-3:00pm</li>\n<li>Where: Empire Mine</li>\n<li>What: What better place to learn about outdoor science like your local state park?<br />\nSee the park through a different lens with nature tours, hands-on science activities, and learn about the different ways our environmental scientists monitor the Park.</li>\n</ul>\n</li>\n<li>Innovation and Consequences at Empire Mine\n<ul>\n<li>When: September 9, 2023 11:00am-3:00pm</li>\n<li>Where: Empire Mine</li>\n<li>What: Nevada County has a rich history in hard rock mining with technological innovations and environmental consequences. Bring your thought provoking questions as we dive deep into the long-term effects of hard rock mining.</li>\n</ul>\n</li>\n</ul>"
+ },
+ {
+  "id": 3800,
+  "slug": "adventure-park-pass-days-outside-science",
+  "title": "Adventure Park Pass Days – Outside Science",
+  "start": "2023-06-03 11:00",
+  "end": "2023-06-03 15:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n-389x640.jpg",
+     "389w"
+    ],
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n-626x1030.jpg",
+     "626w"
+    ],
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n-429x705.jpg",
+     "429w"
+    ],
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n.jpg",
+     "738w"
+    ]
+   ],
+   "width": 738,
+   "height": 1214,
+   "title": "344762839_150779041116093_4053748568365270497_n"
+  },
+  "excerpt": "Empire Mine State Historic Park is hosting three family focused events to promote the Adventure Pass program. Empire Mine is one of nineteen state parks who are participating in this pilot program which allows fourth graders and their families to get into the park for free. The park is hosting themed events designed to encourage […]",
+  "description": "<p>Empire Mine State Historic Park is hosting three family focused events to promote the Adventure Pass program. Empire Mine is one of nineteen state parks who are participating in this pilot program which allows fourth graders and their families to get into the park for free. The park is hosting themed events designed to encourage families to come to the park and learn something new together through hands-on activities. Parents are required to obtain their Adventure Pass prior to coming into the park.  During these events, visitors are welcome to bring a picnic lunch to enjoy in the park.</p>\n<ul>\n<li>Outside Science\n<ul>\n<li>When: June 3, 2023 11:00am-3:00pm</li>\n<li>Where: Empire Mine</li>\n<li>What: What better place to learn about outdoor science like your local state park?<br />\nSee the park through a different lens with nature tours, hands-on science activities, and learn about the different ways our environmental scientists monitor the Park.</li>\n</ul>\n</li>\n</ul>\n<p>SAVE THE DATE!</p>\n<ul>\n<li>Innovation and Consequences at Empire Mine\n<ul>\n<li>When: September 9, 2023 11:00am-3:00pm</li>\n<li>Where: Empire Mine</li>\n<li>What: Nevada County has a rich history in hard rock mining with technological innovations and environmental consequences. Bring your thought provoking questions as we dive deep into the long-term effects of hard rock mining.</li>\n</ul>\n</li>\n</ul>"
+ },
+ {
+  "id": 3806,
+  "slug": "humbug-day-2",
+  "title": "Humbug Day",
+  "start": "2023-06-10 11:00",
+  "end": "2023-06-10 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "$10",
+  "website": "",
+  "categories": [],
+  "tags": [],
+  "venue": {
+   "name": "Malakoff Diggins State Historic Park",
+   "street": "23579 North Bloomfield Road",
+   "city": "Nevada City",
+   "region": "CA",
+   "postalCode": "95959",
+   "country": "United States",
+   "phone": "(530) 265-2740"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2023/05/Screenshot-2023-05-28-at-9.21.00-AM.png",
+   "srcset": [
+    [
+     "wp-content/uploads/2023/05/Screenshot-2023-05-28-at-9.21.00-AM-640x363.png",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2023/05/Screenshot-2023-05-28-at-9.21.00-AM-1030x584.png",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2023/05/Screenshot-2023-05-28-at-9.21.00-AM-768x435.png",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2023/05/Screenshot-2023-05-28-at-9.21.00-AM-1536x871.png",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2023/05/Screenshot-2023-05-28-at-9.21.00-AM-1500x850.png",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2023/05/Screenshot-2023-05-28-at-9.21.00-AM-705x400.png",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2023/05/Screenshot-2023-05-28-at-9.21.00-AM.png",
+     "1570w"
+    ]
+   ],
+   "width": 1570,
+   "height": 890,
+   "title": "Screenshot 2023-05-28 at 9.21.00 AM"
+  },
+  "excerpt": "Malakoff Diggins State Historic Park will be hosting the 55th annual Humbug Day, on June 10th from 11 a.m. to 4 p.m. The annual “hometown homecoming” celebration commemorates the establishment of the park, and brings its gold mining history to life with volunteers in period costume interpreting the historic heritage of the semi-ghost town of […]",
+  "description": "<p>Malakoff Diggins State Historic Park will be hosting the 55th annual Humbug Day, on June 10th from 11 a.m. to 4 p.m.</p>\n<p>The annual “hometown homecoming” celebration commemorates the establishment of the park, and brings its gold mining history to life with volunteers in period costume interpreting the historic heritage of the semi-ghost town of North Bloomfield (formerly Humbug).</p>\n<p>Other festivities include the “world’s shortest parade,” the Carmichael Jug Band, Chris Crockett and his guitar, blacksmithing demonstrations, root beer floats, popcorn, historic crafts kid’s games, and other special guests and activities. Park staff will also send a stream of water down the street with the ceremonial annual demonstration of the “monitor” water cannon.</p>\n<p>This annual event is organized in cooperation with the Sierra Gold Parks Foundation, a nonprofit organization that supports the educational and interpretive programs of the park.</p>\n<p>Visit Malakoff Diggins State Historic Park year-round with family and friends to discover the idyllic splendor of one of California’s most enchanting state parks. The furnished historic buildings include a residence built in 1852, drug store, barbershop, general store, saloon, blacksmith, stable and the park museum/visitor center.</p>\n<p>Entrance fee is $10/vehicle (cash only). Be aware there is very little Wi-Fi or cell reception, and no ATM at the park so please plan accordingly.</p>\n<p>Directions: DO NOT follow instructions to take N. Bloomfield Rd. unless you have a high clearance vehicle and spare time. For the paved entrance to the park, stay on Hwy 49 to Tyler Foote Rd. and carry on from there.</p>"
+ },
+ {
+  "id": 3828,
+  "slug": "miners-picnic-3",
+  "title": "Miner’s Picnic",
+  "start": "2023-08-26 11:00",
+  "end": "2023-08-26 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "$5",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2020/01/Empire-Mine-pre-01.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-640x640.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-320x320.jpg",
+     "320w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-768x768.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-36x36.jpg",
+     "36w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-180x180.jpg",
+     "180w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01-705x705.jpg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2020/01/Empire-Mine-pre-01.jpg",
+     "840w"
+    ]
+   ],
+   "width": 840,
+   "height": 840,
+   "title": "Empire-Mine-pre-01"
+  },
+  "excerpt": "On Saturday, August 26th from 11 a.m. to 4 p.m., visitors are invited to bring a picnic lunch to enjoy on the Empire Mine State Historic Park grounds, accompanied by live music and performances just like the original Miner’s Picnics over 100 years ago! The event, which began in 1895 as a benefit for the […]",
+  "description": "<p>On Saturday, August 26th from 11 a.m. to 4 p.m., visitors are invited to bring a picnic lunch to enjoy on the Empire Mine State Historic Park grounds, accompanied by live music and performances just like the original Miner’s Picnics over 100 years ago! The event, which began in 1895 as a benefit for the families of deceased miners, will also have historic children’s<br />\ngames, hard rock mining activities to try your hand at, and docents in period attire demonstrating the mining equipment. The mine owner’s “cottage” mansion and clubhouse on<br />\nthe lush estate grounds will be open for viewing for the duration of the event, with knowledgeable docents in attendance.</p>\n<p>The park opens at 10:00 a.m., and the activities and entertainment begin at 11:00 a.m. Ice cream and hot dog vendors will be on site.</p>\n<p>Entrance fee is $5 per person; age 5 and under are free. Fourth graders and their families get in free with the California State Parks Adventure Pass (please obtain pass prior to arrival; visit<br />\nwww.parks.ca.gov/AdventurePass for information)</p>"
+ },
+ {
+  "id": 3803,
+  "slug": "adventure-pass-park-days-innovation-and-consequences",
+  "title": "Adventure Pass Park Days – Innovation and Consequences",
+  "start": "2023-09-09 11:00",
+  "end": "2023-09-09 15:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n-389x640.jpg",
+     "389w"
+    ],
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n-626x1030.jpg",
+     "626w"
+    ],
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n-429x705.jpg",
+     "429w"
+    ],
+    [
+     "wp-content/uploads/2023/05/344762839_150779041116093_4053748568365270497_n.jpg",
+     "738w"
+    ]
+   ],
+   "width": 738,
+   "height": 1214,
+   "title": "344762839_150779041116093_4053748568365270497_n"
+  },
+  "excerpt": "Empire Mine State Historic Park is hosting three family focused events to promote the Adventure Pass program. Empire Mine is one of nineteen state parks who are participating in this pilot program which allows fourth graders and their families to get into the park for free. The park is hosting themed events designed to encourage […]",
+  "description": "<p>Empire Mine State Historic Park is hosting three family focused events to promote the Adventure Pass program. Empire Mine is one of nineteen state parks who are participating in this pilot program which allows fourth graders and their families to get into the park for free. The park is hosting themed events designed to encourage families to come to the park and learn something new together through hands-on activities. Parents are required to obtain their Adventure Pass prior to coming into the park.  During these events, visitors are welcome to bring a picnic lunch to enjoy in the park. Please see additional information below:</p>\n<ul>\n<li>Innovation and Consequences at Empire Mine\n<ul>\n<li>When: September 9, 2023 11:00am-3:00pm</li>\n<li>Where: Empire Mine</li>\n<li>What: Nevada County has a rich history in hard rock mining with technological innovations and environmental consequences. Bring your thought provoking questions as we dive deep into the long-term effects of hard rock mining.</li>\n</ul>\n</li>\n</ul>"
+ },
+ {
+  "id": 3837,
+  "slug": "bridgeport-bridge-harvest-dinner-fundraiser",
+  "title": "Bridgeport Bridge Harvest Dinner & Fundraiser",
+  "start": "2023-10-07 17:00",
+  "end": "2023-10-07 20:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "$150",
+  "website": "",
+  "categories": [
+   {
+    "slug": "bridgeport",
+    "name": "Bridgeport"
+   },
+   {
+    "slug": "south-yuba-river",
+    "name": "South Yuba River"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "South Yuba River State Park",
+   "street": "17660 Pleasant Valley Road",
+   "city": "Penn Valley",
+   "region": "CA",
+   "postalCode": "95946",
+   "country": "United States",
+   "phone": "(530) 432-2546"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2023/09/211029.12.East-side-view-Finished-roof-rendering-the-Restoration-and-Rehabilitation-of-the-Bridgeport-Covered-Bridge-completed-as-of-this-date-October-29-2021.John-Field-scaled.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2023/09/211029.12.East-side-view-Finished-roof-rendering-the-Restoration-and-Rehabilitation-of-the-Bridgeport-Covered-Bridge-completed-as-of-this-date-October-29-2021.John-Field-640x360.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2023/09/211029.12.East-side-view-Finished-roof-rendering-the-Restoration-and-Rehabilitation-of-the-Bridgeport-Covered-Bridge-completed-as-of-this-date-October-29-2021.John-Field-1030x579.jpg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2023/09/211029.12.East-side-view-Finished-roof-rendering-the-Restoration-and-Rehabilitation-of-the-Bridgeport-Covered-Bridge-completed-as-of-this-date-October-29-2021.John-Field-768x432.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2023/09/211029.12.East-side-view-Finished-roof-rendering-the-Restoration-and-Rehabilitation-of-the-Bridgeport-Covered-Bridge-completed-as-of-this-date-October-29-2021.John-Field-1536x864.jpg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2023/09/211029.12.East-side-view-Finished-roof-rendering-the-Restoration-and-Rehabilitation-of-the-Bridgeport-Covered-Bridge-completed-as-of-this-date-October-29-2021.John-Field-2048x1152.jpg",
+     "2048w"
+    ],
+    [
+     "wp-content/uploads/2023/09/211029.12.East-side-view-Finished-roof-rendering-the-Restoration-and-Rehabilitation-of-the-Bridgeport-Covered-Bridge-completed-as-of-this-date-October-29-2021.John-Field-1500x844.jpg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2023/09/211029.12.East-side-view-Finished-roof-rendering-the-Restoration-and-Rehabilitation-of-the-Bridgeport-Covered-Bridge-completed-as-of-this-date-October-29-2021.John-Field-705x397.jpg",
+     "705w"
+    ]
+   ],
+   "width": 2560,
+   "height": 1440,
+   "title": "211029.12.East side view- Finished roof- rendering the Restoration and Rehabilitation of the Bridgeport ‘Covered’ Bridge completed as of this date- October 29, 2021.John Field"
+  },
+  "excerpt": "BUY TICKETS HERE Don't miss this unique event to support our local State Parks. Join Sierra Gold Parks Foundation (SGPF) on Saturday, October 7th, 5-8pm, Dinner 5:30-7pm, for an evening of food, music and celebration at the historic Bridgeport covered bridge located at the South Yuba River State Park. Constructed in 1862, the Bridgeport covered […]",
+  "description": "<p><a href=\"https://www.eventbrite.com/e/bridgeport-bridge-harvest-dinner-fundraiser-tickets-717299581357?aff=oddtdtcreator\">BUY TICKETS HERE</a></p>\n<p>Don&#8217;t miss this unique event to support our local State Parks. Join Sierra Gold Parks Foundation (SGPF) on Saturday, October 7th, 5-8pm, Dinner 5:30-7pm, for an evening of food, music and celebration at the historic Bridgeport covered bridge located at the South Yuba River State Park.</p>\n<p>Constructed in 1862, the Bridgeport covered bridge is the longest single-span covered wooden bridge in the world. It is listed as a California Historical Landmark, an entry in the National Register of Historic Places, and a National Historic Civil Engineering Landmark. Closed in 2011 due to safety concerns, and after an extensive and careful restoration effort, this landmark was finally reopened to the public on Nov. 4, 2021 for generations of visitors to continue to enjoy. Today, it is one of the most visited landmarks in Nevada County.</p>\n<p>Guests will be treated to a mouth-watering three-course farm-to-table dinner prepared by Chef Antonio Ayestaran complimented by local wines and beers, plus live music, all on the historic bridge.</p>\n<p>Own a piece of history. For $35 purchase one of the shakes removed from the bridge as part of the restoration, with the event and date engraved on a small plaque.</p>\n<p>Proceeds from this event will go towards park-related educational activities, as well as help preserve their natural and cultural resources, including the ongoing maintenance and preservation of the Bridgeport covered bridge and nearby historic barn. Additional donations will be gratefully appreciated.</p>"
+ },
+ {
+  "id": 3859,
+  "slug": "holidays-in-the-park",
+  "title": "Holidays in the Park",
+  "start": "2023-12-02 11:00",
+  "end": "2023-12-02 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "$5",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2023/10/Santas_cottage.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2023/10/Santas_cottage-640x413.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2023/10/Santas_cottage-705x455.jpg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2023/10/Santas_cottage.jpg",
+     "708w"
+    ]
+   ],
+   "width": 708,
+   "height": 457,
+   "title": "Santas_cottage"
+  },
+  "excerpt": "Celebrate the holiday season at Empire Mine State Historic Park! On Saturday, December 2nd from 11 a.m. to 4 p.m., enjoy festive music and activities in the beautifully decorated historic grounds and buildings. Candle dipping, tin punching, chestnut roasting, historic children's games, and blacksmithing demonstrations will be available for all. Tell Santa what's on your […]",
+  "description": "<p>Celebrate the holiday season at Empire Mine State Historic Park! On Saturday, December 2nd from 11 a.m. to 4 p.m., enjoy festive music and activities in the beautifully decorated historic grounds and buildings.</p>\n<p>Candle dipping, tin punching, chestnut roasting, historic children&#8217;s games, and blacksmithing demonstrations will be available for all. Tell Santa what&#8217;s on your wish list in the warmly decorated Clubhouse, tour the Bourn Cottage, and listen to the Cornish Choir and other live holiday music while you snack on Christmas cookies. See if you can find all of the pesky Cornish Piskies hidden around the grounds!</p>\n<p>Doors open at 10 a.m., and event begins at 11 a.m. Entrance fee is $5 per person; age 5 and under are free. Fourth Graders and their families get in free with the California State Parks Adventure Pass (please obtain pass prior to arrival; visit <a href=\"http://www.parks.ca.gov/AdventurePass\">www.parks.ca.gov/AdventurePass</a> for information)</p>\n<p>This annual event is organized in cooperation with the Sierra Gold Parks Foundation, a nonprofit organization that supports educational and interpretive programs for the three California State Parks in Western Nevada County.</p>"
+ },
+ {
+  "id": 3920,
+  "slug": "springfest-at-bridgeport",
+  "title": "Springfest at Bridgeport",
+  "start": "2024-04-06 10:00",
+  "end": "2024-04-06 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "http://parks.ca.gov/?page_id=31543",
+  "categories": [
+   {
+    "slug": "bridgeport",
+    "name": "Bridgeport"
+   },
+   {
+    "slug": "south-yuba-river",
+    "name": "South Yuba River"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "South Yuba River State Park",
+   "street": "17660 Pleasant Valley Road",
+   "city": "Penn Valley",
+   "region": "CA",
+   "postalCode": "95946",
+   "country": "United States",
+   "phone": "(530) 432-2546"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2024/03/IMG_8122.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2024/03/IMG_8122-515x640.jpg",
+     "515w"
+    ],
+    [
+     "wp-content/uploads/2024/03/IMG_8122-829x1030.jpg",
+     "829w"
+    ],
+    [
+     "wp-content/uploads/2024/03/IMG_8122-768x955.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2024/03/IMG_8122-1236x1536.jpg",
+     "1236w"
+    ],
+    [
+     "wp-content/uploads/2024/03/IMG_8122-1207x1500.jpg",
+     "1207w"
+    ],
+    [
+     "wp-content/uploads/2024/03/IMG_8122-567x705.jpg",
+     "567w"
+    ],
+    [
+     "wp-content/uploads/2024/03/IMG_8122.jpg",
+     "1242w"
+    ]
+   ],
+   "width": 1242,
+   "height": 1544,
+   "title": "IMG_8122"
+  },
+  "excerpt": "Join us for the SpringFest Annual Event at South Yuba River State Park on Saturday, April 6, from 10am to 4pm. Delve into the vibrant world of native wildflowers and their crucial role in the local ecosystem. Explore the impact of nonnative plants and learn methods of invasive species removal in the region. Shelly Covert […]",
+  "description": "<p>Join us for the SpringFest Annual Event at South Yuba River State Park on Saturday, April 6, from 10am to 4pm. Delve into the vibrant world of native wildflowers and their crucial role in the local ecosystem. Explore the impact of nonnative plants and learn methods of invasive species removal in the region. Shelly Covert from the Rancheria Nisenan Tribe will provide an insightful presentation shedding light on the historical and cultural significance of native plants. Live music and a variety of family-friendly activities and presentations will be offered throughout the day.</p>\n<p><img decoding=\"async\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-src=\"/wp-content/uploads/2024/03/SpringFest-Flyer-495x640.jpg\" class=\"alignnone size-medium wp-image-3935 lazyload\" alt=\"\" width=\"495\" height=\"640\"><noscript><img decoding=\"async\" class=\"alignnone size-medium wp-image-3935\" src=\"/wp-content/uploads/2024/03/SpringFest-Flyer-495x640.jpg\" alt=\"\" width=\"495\" height=\"640\" srcset=\"/wp-content/uploads/2024/03/SpringFest-Flyer-495x640.jpg 495w, /wp-content/uploads/2024/03/SpringFest-Flyer-796x1030.jpg 796w, /wp-content/uploads/2024/03/SpringFest-Flyer-768x994.jpg 768w, /wp-content/uploads/2024/03/SpringFest-Flyer-1187x1536.jpg 1187w, /wp-content/uploads/2024/03/SpringFest-Flyer-1583x2048.jpg 1583w, /wp-content/uploads/2024/03/SpringFest-Flyer-1159x1500.jpg 1159w, /wp-content/uploads/2024/03/SpringFest-Flyer-545x705.jpg 545w, /wp-content/uploads/2024/03/SpringFest-Flyer-scaled.jpg 1978w\" sizes=\"(max-width: 495px) 100vw, 495px\" /></noscript></p>"
+ },
+ {
+  "id": 3913,
+  "slug": "spring-volunteer-training-for-all-3-parks",
+  "title": "Spring Volunteer Training for All 3 Parks!",
+  "start": "2024-04-12 09:00",
+  "end": "2024-04-13 15:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "http://parks.ca.gov/Events/Details/15601",
+  "categories": [
+   {
+    "slug": "bridgeport",
+    "name": "Bridgeport"
+   },
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   },
+   {
+    "slug": "malakoff-diggins",
+    "name": "Malakoff Diggins"
+   },
+   {
+    "slug": "south-yuba-river",
+    "name": "South Yuba River"
+   }
+  ],
+  "tags": [],
+  "venue": null,
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2024/03/428336841_434861052206120_6922446498180619614_n.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2024/03/428336841_434861052206120_6922446498180619614_n-640x480.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2024/03/428336841_434861052206120_6922446498180619614_n-1030x772.jpg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2024/03/428336841_434861052206120_6922446498180619614_n-768x576.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2024/03/428336841_434861052206120_6922446498180619614_n-1536x1151.jpg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2024/03/428336841_434861052206120_6922446498180619614_n-1500x1124.jpg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2024/03/428336841_434861052206120_6922446498180619614_n-705x528.jpg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2024/03/428336841_434861052206120_6922446498180619614_n.jpg",
+     "2048w"
+    ]
+   ],
+   "width": 2048,
+   "height": 1535,
+   "title": "428336841_434861052206120_6922446498180619614_n"
+  },
+  "excerpt": "Volunteer in the beautiful California State Parks of the Sierra foothills! There are a wide variety of volunteer opportunities at Empire Mine State Historic Park, South Yuba River State Park, and Malakoff Diggins State Historic Park to match any interest. Volunteers can participate in any or all of the following activities after completing comprehensive training. Empire Mine SHP: […]",
+  "description": "<p>Volunteer in the beautiful California State Parks of the Sierra foothills!</p>\n<p>There are a wide variety of volunteer opportunities at Empire Mine State Historic Park, South Yuba River State Park, and Malakoff Diggins State Historic Park to match any interest. Volunteers can participate in any or all of the following activities after completing comprehensive training.</p>\n<h4>Empire Mine SHP:</h4>\n<p>• Tour Leaders/Assistants: Lead or assist with Estate &amp; Mine Yard Tours, Garden Tours, and/or Nature Trail Tours</p>\n<p>• Trail Rovers: Answer visitors&#8217; questions and keep trails clean while you hike through the beautiful forest</p>\n<p>• Blacksmiths: Interact with visitors while you demonstrate making period ironwork to sell in our gift shop</p>\n<p>• Gift shop: Meet people from around the world and financially benefit our park&#8217;s non-profit association</p>\n<p>• School Tours: Lead tours and/or assist with 3rd-5th grade school programs</p>\n<p>• Garden maintenance: help with gardening and maintenance of our Rose Garden and other Estate landscaping</p>\n<p>• Living History: Wear Living History period attire while giving Tours and/or staffing Special Events</p>\n<p>• Special Events: Staff and/or assist with event setup and takedown for interpretive park events such as Miner&#8217;s Picnic or Holidays at the Park.</p>\n<h4>South Yuba River SP:</h4>\n<p>• Visitor Center/Gift Shop: Greet and assist visitors to the historical community of Bridgeport</p>\n<p>• Gold panning: Teach visitors and/or students how to pan for gold at our gold troughs</p>\n<p>• School programs: Lead tours and/or assist with 3rd &#8211; 5th grade school programs</p>\n<p>• Trail Rovers: Answer visitors&#8217; questions and keep trails clean while you hike</p>\n<p>• Nature tours: Lead or assist with wildflower, geology, and other natural history hikes</p>\n<h4>Malakoff Diggins SHP:</h4>\n<p>• Town Tours: Lead or assist with tours to share the colorful history of North Bloomfield</p>\n<p>• School programs: Lead tours and/or assist with 3rd-5th grade school programs</p>\n<p>• Gold panning: Teach visitors and students how to pan for gold at our gold troughs</p>\n<p>• Living History Special Events: Help bring the town to life by staffing and/or assisting with annual events such as Humbug Day.</p>\n<p>• Visitor Center: assist park staff with the gift shop and addressing visitors’ questions.</p>\n<h3>Spring 2024 Training Dates</h3>\n<p>Beginning April 12th, California State Parks is hosting a multi-day training for volunteering at Empire Mine State Historic Park, South Yuba River State Park, and/or Malakoff Diggins State Historic Park.</p>\n<p>Training begins with a required 2-day Orientation held at Empire Mine SHP. Applicants can then attend the following on-site Activity Training days for any of the three parks that they are interested in volunteering at.</p>\n<p>Orientation sessions are from 9 a.m. to 3 p.m., and will be offered on both Fridays and Saturdays. Trainees only need to attend one of the days each week; the Friday and Saturday trainings have the same content, except school program training is only included on Fridays.</p>\n<p>RSVP is required to attend the training: <a href=\"mailto:Jean.Rhyne@parks.ca.gov\">Jean.Rhyne@parks.ca.gov</a> or call (530) 686-7110 with the dates you plan to attend.</p>\n<p><strong>Required Orientation Training dates </strong>(held at Empire Mine SHP):<br />\nDay 1: Friday April 12th <em>or</em> Saturday April 13th AND<br />\nDay 2: Friday April 19th <em>or</em> Saturday April 20th</p>\n<h2>Apply Now!</h2>\n<p>&nbsp;</p>\n<p>Start by setting up an applicant profile on our Better Impact volunteer program webpage. Go to <a href=\"http://www.myimpactpage.com/\">www.myimpactpage.com</a> and in the &#8220;Keyword&#8221; box, type Empire, Yuba or Malakoff (if you want to volunteer at multiple parks, they can be added to your profile after training). You will then be on the contact list for the next scheduled training.</p>\n<p>For more information about the program or if you have trouble setting up a profile, <a href=\"mailto:Jean.Rhyne@parks.ca.gov\">email </a>or call Volunteer Coordinator Jean Rhyne at (530) 686-7110.</p>"
+ },
+ {
+  "id": 3925,
+  "slug": "poetry-in-the-park-2",
+  "title": "Poetry in the Park",
+  "start": "2024-04-27 13:00",
+  "end": "2024-04-27 15:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2023/04/Image-3-scaled.jpeg",
+   "srcset": [
+    [
+     "wp-content/uploads/2023/04/Image-3-640x360.jpeg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-1030x579.jpeg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-768x432.jpeg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-1536x864.jpeg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-2048x1152.jpeg",
+     "2048w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-1500x844.jpeg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2023/04/Image-3-705x397.jpeg",
+     "705w"
+    ]
+   ],
+   "width": 2560,
+   "height": 1440,
+   "title": "Image (3)"
+  },
+  "excerpt": "History, nature, and poetry beautifully collide for “Poetry in the Park” at Empire Mine. For the second year, Nevada County Poet Laureate Kirsten Casey worked with local students on the basics of writing poetry and the revision process, using the history of Empire Mine as a source of inspiration for their poems. On a beautiful sunny […]",
+  "description": "<p>History, nature, and poetry beautifully collide for “Poetry in the Park” at Empire Mine. For the second year, Nevada County Poet Laureate Kirsten Casey worked with local students on the basics of writing poetry and the revision process, using the history of Empire Mine as a source of inspiration for their poems. On a beautiful sunny day in April, student poets were joined by a handful of local poets to read their poems about the park for visitors, friends and family.</p>"
+ },
+ {
+  "id": 3960,
+  "slug": "heritage-rose-sale-2",
+  "title": "Heritage Rose Sale",
+  "start": "2024-08-17 10:00",
+  "end": "2024-08-17 12:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2021/08/Empire.Heirloom.blooms-scaled.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-640x480.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-1030x773.jpg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-768x576.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-1536x1152.jpg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-2048x1536.jpg",
+     "2048w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-1500x1125.jpg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2021/08/Empire.Heirloom.blooms-705x529.jpg",
+     "705w"
+    ]
+   ],
+   "width": 2560,
+   "height": 1920,
+   "title": "Empire.Heirloom.blooms"
+  },
+  "excerpt": "Visitors to Empire Mine State Historic Park will have a special opportunity to take home a living piece of history on Saturday August 17, 2024. Fledgling heritage rose bushes have been propagated and nurtured by dedicated park volunteer docent Marsha Lewis. They are now ready to find their “forever home” and adorn the gardens of […]",
+  "description": "<p>Visitors to Empire Mine State Historic Park will have a special opportunity to take home a living piece of history on Saturday August 17, 2024. Fledgling heritage rose bushes have been propagated and nurtured by dedicated park volunteer docent Marsha Lewis. They are now ready to find their “forever home” and adorn the gardens of the first 50 fortunate park visitors to secure these enduring symbols of beauty and hope.</p>\n<p>The roses for sale were selected from the formal gardens at Empire Mine. The plantings represent a virtual timeline of rose history from the oldest cultivars that predate 1300 to the nineteenth century. Ten groupings are represented on the estate garden grounds: Gallica, Damask, Alba, Centifolia, Moss, Bourbon, Hybrid Perpetual, Hybrid Musk, Hybrid Tea, and Hybrid Rugosa.</p>\n<p>The roses will be on display at the park entrance area Saturday August 17, 2024. In the past, the roses have sold out quickly, so we have instituted a limit of one rose per family for the first hour of the sale from 10:00 am until 11:00. If roses are still available after 11, the limit per purchaser will be lifted. The transactions will be performed with cash only, to facilitate smooth and efficient processing.</p>\n<p>The roses are ready to plant, and will need frequent watering to become established in their new location according to Marsha Lewis, Program Lead for the Garden Tours and Rose Propagation Program.</p>\n<p>Each rose bush purchased comes with an information sheet and planting guide.</p>\n<p>All proceeds from the sale will go to Sierra Gold Parks Foundation, the non-profit park cooperative association supporting Empire Mine State Historic Park, South Yuba River State Park, and Malakoff Diggins State Historic Park.</p>\n<p>Additional information: For garden enthusiasts, knowledgeable docents lead garden tours every Saturday and Wednesday at 10:10 a.m. through October. The tours are included with the price of admission to the park’s historic core ($5/person, age 6 and above).</p>\n<p>&nbsp;</p>"
+ },
+ {
+  "id": 3963,
+  "slug": "miners-picnic-4",
+  "title": "Miner’s Picnic",
+  "start": "2024-08-24 11:00",
+  "end": "2024-08-24 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2024/07/449468513_515240257501532_4354358486465350085_n.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2024/07/449468513_515240257501532_4354358486465350085_n-640x513.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2024/07/449468513_515240257501532_4354358486465350085_n-705x565.jpg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2024/07/449468513_515240257501532_4354358486465350085_n.jpg",
+     "754w"
+    ]
+   ],
+   "width": 754,
+   "height": 604,
+   "title": "449468513_515240257501532_4354358486465350085_n"
+  },
+  "excerpt": "On Saturday, August 24th, participate in a treasured local tradition at Empire Mine State Historic Park! From 11 a.m. to 4 p.m., visitors are invited to enjoy a picnic lunch on the lush estate grounds, accompanied by live music and performances just like the original Miner’s Picnics over 100 years ago. The event, which began […]",
+  "description": "<p>On Saturday, August 24th, participate in a treasured local tradition at Empire Mine State Historic Park! From 11 a.m. to 4 p.m., visitors are invited to enjoy a picnic lunch on the lush estate grounds, accompanied by live music and performances just like the original Miner’s Picnics over 100 years ago.</p>\n<p>The event, which began in 1895 as a benefit for the families of deceased miners, will also have historic children’s games, hard rock mining activities to try your hand at, vintage Model-A cars, and docents in period attire demonstrating the mining equipment. The mine owner’s “cottage” mansion and clubhouse will be open with knowledgeable docents in attendance.<br />\nThe park opens at 10:00 a.m., and the activities and entertainment begin at 11:00 a.m. Ice cream, hot dogs and more will be available for purchase, or bring your own lunch. Don’t forget the picnic banket!</p>\n<p>Entrance fee is $5 per person; age 5 and under are free. Fourth graders and their families get in free with the California State Parks Adventure Pass (please obtain pass prior to arrival; visit <a href=\"http://www.parks.ca.gov/AdventurePass\">www.parks.ca.gov/AdventurePass</a> for information)</p>"
+ },
+ {
+  "id": 4028,
+  "slug": "miners-picnic-5",
+  "title": "Miner’s Picnic",
+  "start": "2025-08-23 11:00",
+  "end": "2025-08-23 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": null,
+  "excerpt": "Celebrate the Hard Rock Mining Life at Miner’s Picnic! On Saturday, August 23rd, participate in a treasured local tradition at Empire Mine State Historic Park! From 11 a.m. to 4 p.m., visitors are invited to enjoy a picnic lunch on the lush estate grounds, accompanied by live music and performances just like the original Miner’s […]",
+  "description": "<h4>Celebrate the Hard Rock Mining Life at Miner’s Picnic!</h4>\n<p>On Saturday, August 23rd, participate in a treasured local tradition at Empire Mine State Historic Park! From 11 a.m. to 4 p.m., visitors are invited to enjoy a picnic lunch on the lush estate grounds, accompanied by live music and performances just like the original Miner’s Picnics over 100 years ago.</p>\n<p>The event, which began in 1895 as a benefit for the families of deceased miners, will also have historic children’s games, hard rock mining activities to try your hand at, vintage Model-A cars, and docents in period attire demonstrating the mining equipment. The mine owner’s “cottage” mansion and clubhouse will be open with knowledgeable docents in attendance, and don&#8217;t miss the Mine Disaster Rescue Reenactment!</p>\n<p>The park opens at 10:00 a.m., and activities and entertainment begin at 11:00 a.m. Ice cream, pasties, hot dogs and more will be available for purchase, or bring your own lunch. Don’t forget the picnic banket!</p>\n<p>Entrance fee is $5 per person; age 5 and under are free. Fourth graders and their families get in free with the California State Parks Adventure Pass.</p>\n<p><img decoding=\"async\" src=\"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7\" data-src=\"/wp-content/uploads/2025/07/Screenshot-2025-07-15-at-11.59.50 AM-640x512.png\" class=\"alignnone size-medium wp-image-4029 lazyload\" alt=\"\" width=\"640\" height=\"512\"><noscript><img decoding=\"async\" class=\"alignnone size-medium wp-image-4029\" src=\"/wp-content/uploads/2025/07/Screenshot-2025-07-15-at-11.59.50 AM-640x512.png\" alt=\"\" width=\"640\" height=\"512\" srcset=\"/wp-content/uploads/2025/07/Screenshot-2025-07-15-at-11.59.50 AM-640x512.png 640w, /wp-content/uploads/2025/07/Screenshot-2025-07-15-at-11.59.50 AM-1030x824.png 1030w, /wp-content/uploads/2025/07/Screenshot-2025-07-15-at-11.59.50 AM-768x614.png 768w, /wp-content/uploads/2025/07/Screenshot-2025-07-15-at-11.59.50 AM-1500x1200.png 1500w, /wp-content/uploads/2025/07/Screenshot-2025-07-15-at-11.59.50 AM-705x564.png 705w, /wp-content/uploads/2025/07/Screenshot-2025-07-15-at-11.59.50 AM.png 1510w\" sizes=\"(max-width: 640px) 100vw, 640px\" /></noscript></p>"
+ },
+ {
+  "id": 4057,
+  "slug": "holidays-at-empire-mine-2",
+  "title": "Holidays at Empire Mine",
+  "start": "2025-12-06 11:00",
+  "end": "2025-12-06 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": null,
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2023/10/Santas_cottage.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2023/10/Santas_cottage-640x413.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2023/10/Santas_cottage-705x455.jpg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2023/10/Santas_cottage.jpg",
+     "708w"
+    ]
+   ],
+   "width": 708,
+   "height": 457,
+   "title": "Santas_cottage"
+  },
+  "excerpt": "Celebrate the season at Holidays at Empire Mine, on Saturday December 6th from 11 a.m. to 4 p.m.! Tour the warmly decorated Bourn cottage with docents in festive Edwardian attire, and watch mining equipment demonstrated in the mine yard. Savor warm pasties, Christmas cookies, hot drinks, and freshly roasted chestnuts around the fire. Don’t miss […]",
+  "description": "<div class=\"xdj266r x14z9mp xat24cr x1lziwak x1vvkbs\">Celebrate the season at Holidays at Empire Mine, on Saturday December 6th from 11 a.m. to 4 p.m.!</div>\n<div></div>\n<div class=\"x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s\">Tour the warmly decorated Bourn cottage with docents in festive Edwardian attire, and watch mining equipment demonstrated in the mine yard. Savor warm pasties, Christmas cookies, hot drinks, and freshly roasted chestnuts around the fire.</div>\n<div></div>\n<div class=\"x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s\">Don’t miss your chance to tell Victorian Santa and Mrs. Claus what you want for Christmas! There will also be historic children’s games, candle dipping and tin punching for young and old alike. Musicians and performers will entertain visitors with vintage holiday classics. See if you can find the Cornish mythical creatures hidden around the grounds!</div>\n<div class=\"x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s\">The park opens at 10:00 a.m., and the activities and entertainment begin at 11:00 a.m. Entrance fee is $5 per person; age 5 and under are free. Fourth Graders and their families get in free with the California State Parks Adventure Pass (please obtain pass prior to arrival; visit <a class=\"x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f\" tabindex=\"0\" role=\"link\" href=\"https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.parks.ca.gov%2FAdventurePass%3Ffbclid%3DIwZXh0bgNhZW0CMTAAYnJpZBExbFJab2hTMkhRbjBmWlFScwEe_11r5yX2i8tqoyCMKi9c6fFpbjvXI0jyWppdP9qwLBWrRg45uvCx-vGdCFM_aem_9CdFUgOnYNRjuhTPaibFTg&amp;h=AT3b1GCuEHxUgNUY-s5mnuW6-T4ZfW2o_aipDgjSs7aTkiv_ynbQhXBpTwvrJjWqOROw9zAphV9cQxEF1meHl5Invv3snxWYiWN10TToW0qSXYO9GjE2b90KMpoT304hqPV3G-gpc3b7YOTKRl0oM0BkSBkeuaM9tlw&amp;__tn__=q&amp;c[0]=AT0E4ZSmcp1lZ3-KB3wtetHy3akrAyFc2Cxl2T_k35vfgBZfrKEqdzt7otT76RD27D68MFHMei1e5VA7KPL1ji8LWK_FNse4iCeyUdC-NccfuZqjQLoPSdfwFQ-ZT8lR-k1AGM2QHz_vhX8td78z2bBvwq5CDG86MV0\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">www.parks.ca.gov/AdventurePass</a> for information)</div>\n<div></div>\n<div class=\"x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s\">This annual event is presented in cooperation between California State Parks and the Sierra Gold Parks Foundation, a nonprofit organization that supports educational and interpretive programs for the three California State Parks in Western Nevada County.</div>"
+ },
+ {
+  "id": 4122,
+  "slug": "springfest-2026",
+  "title": "Springfest 2026",
+  "start": "2026-04-11 11:00",
+  "end": "2026-04-11 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "bridgeport",
+    "name": "Bridgeport"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "South Yuba River State Park",
+   "street": "17660 Pleasant Valley Road",
+   "city": "Penn Valley",
+   "region": "CA",
+   "postalCode": "95946",
+   "country": "United States",
+   "phone": "(530) 432-2546"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2026/01/2.-Buttermilk-Bend-Trail-in-Spring-scaled-1.webp",
+   "srcset": [
+    [
+     "wp-content/uploads/2026/01/2.-Buttermilk-Bend-Trail-in-Spring-scaled-1-640x360.webp",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2026/01/2.-Buttermilk-Bend-Trail-in-Spring-scaled-1-1030x580.webp",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2026/01/2.-Buttermilk-Bend-Trail-in-Spring-scaled-1-768x432.webp",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2026/01/2.-Buttermilk-Bend-Trail-in-Spring-scaled-1-1536x865.webp",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2026/01/2.-Buttermilk-Bend-Trail-in-Spring-scaled-1-1500x845.webp",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2026/01/2.-Buttermilk-Bend-Trail-in-Spring-scaled-1-705x397.webp",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2026/01/2.-Buttermilk-Bend-Trail-in-Spring-scaled-1.webp",
+     "1568w"
+    ]
+   ],
+   "width": 1568,
+   "height": 883,
+   "title": "2.-Buttermilk-Bend-Trail-in-Spring-scaled"
+  },
+  "excerpt": "Celebrate Bridgeport’s flora and fauna with wildflower walks along the Buttermilk Bend trail, family activities, musical entertainment and more.",
+  "description": "<p>Celebrate Bridgeport’s flora and fauna with wildflower walks along the Buttermilk Bend trail, family activities, musical entertainment and more.</p>"
+ },
+ {
+  "id": 4162,
+  "slug": "poetry-in-parks-2",
+  "title": "Poetry in Parks",
+  "start": "2026-04-25 13:00",
+  "end": "2026-04-25 15:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "State Parks"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2026/01/LeeHerrick_PIP-Empire-Mine.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2026/01/LeeHerrick_PIP-Empire-Mine-640x295.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2026/01/LeeHerrick_PIP-Empire-Mine-1030x475.jpg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2026/01/LeeHerrick_PIP-Empire-Mine-768x354.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2026/01/LeeHerrick_PIP-Empire-Mine-705x325.jpg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2026/01/LeeHerrick_PIP-Empire-Mine.jpg",
+     "1430w"
+    ]
+   ],
+   "width": 1430,
+   "height": 660,
+   "title": "LeeHerrick_PIP-Empire-Mine"
+  },
+  "excerpt": "History, nature, and poetry beautifully collide this Saturday, April 25, for “Poetry in Parks” 1-3pm at Empire Mine State Historic Park in Grass Valley. Presented by California State Parks, Sierra Gold Parks Foundation, and Nevada County Arts Council, this is the first local event to celebrate National Poetry Month and California’s Arts, Culture and Creativity […]",
+  "description": "<p>History, nature, and poetry beautifully collide this Saturday, April 25, for “Poetry in Parks” 1-3pm at Empire Mine State Historic Park in Grass Valley. Presented by California State Parks, Sierra Gold Parks Foundation, and Nevada County Arts Council, this is the first local event to celebrate National Poetry Month and California’s Arts, Culture and Creativity Month, and features students and local poets reading poems that were inspired by the Empire Mine.</p>\n<p>Empire Mine State Historic Park is the site of one of the oldest, deepest, and richest gold mines in California. In operation for more than 100 years, the mine extracted 5.8 million ounces of gold before it closed in 1956. The park contains many of the mine’s buildings, the owner’s home and restored gardens, as well as the entrance to 367 miles of abandoned and flooded mine shafts. The park encompasses 856 acres of forested backcountry and fourteen miles of trails.</p>"
+ },
+ {
+  "id": 4148,
+  "slug": "humbug-day-3",
+  "title": "Humbug Day",
+  "start": "2026-06-13 11:00",
+  "end": "2026-06-13 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "malakoff-diggins",
+    "name": "Malakoff Diggins"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Malakoff Diggins State Historic Park",
+   "street": "23579 North Bloomfield Road",
+   "city": "Nevada City",
+   "region": "CA",
+   "postalCode": "95959",
+   "country": "United States",
+   "phone": "(530) 265-2740"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2026/01/c-2024-California-State-Parks-090-P117978a.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2026/01/c-2024-California-State-Parks-090-P117978a-640x480.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2026/01/c-2024-California-State-Parks-090-P117978a-1030x773.jpg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2026/01/c-2024-California-State-Parks-090-P117978a-768x576.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2026/01/c-2024-California-State-Parks-090-P117978a-1536x1152.jpg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2026/01/c-2024-California-State-Parks-090-P117978a-1500x1125.jpg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2026/01/c-2024-California-State-Parks-090-P117978a-705x529.jpg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2026/01/c-2024-California-State-Parks-090-P117978a.jpg",
+     "2048w"
+    ]
+   ],
+   "width": 2048,
+   "height": 1536,
+   "title": "c-2024-California-State-Parks-090-P117978a"
+  },
+  "excerpt": "Malakoff Diggins State Historic Park will be hosting the 58th annual Humbug Day, on June 13th from 11:00 a.m. to 4:00 p.m. This annual “hometown homecoming” celebration brings North Bloomfield’s history to life, with volunteers in period costume interpreting the buildings and cultural heritage of the gold rush semi-ghost town that was first called Humbug. […]",
+  "description": "<p>Malakoff Diggins State Historic Park will be hosting the 58th annual Humbug Day, on June 13th from 11:00 a.m. to 4:00 p.m.</p>\n<p>This annual “hometown homecoming” celebration brings North Bloomfield’s history to life, with volunteers in period costume interpreting the buildings and cultural heritage of the gold rush semi-ghost town that was first called Humbug.</p>\n<p>Festivities include: live entertainment, historical kid’s games, demonstrations of blacksmithing and antique engines, lace making demonstrations, and the hydraulic water cannon shooting a stream of water down the street!  Try your hand at: gold panning, candle dipping, tin punching, and other activities for visitors of all ages.</p>\n<p>Live music plus the Nevada County Tommyknocker Cloggers, and others will be performing throughout the day.  Entertainers and visitors in 1800s costumes are invited to participate in the “World’s Shortest Parade”!</p>\n<p>Enjoy barbecue from E Clampus Vitus Chapter 10, and sweet treats from Coco’s Ice Cream in the shaded picnic area, or belly up to the bar in the saloon for a root beer float and ragtime piano.  Please note that food purchases are cash-only.</p>\n<p>This annual event is organized in cooperation with the Sierra Gold Parks Foundation, a non-profit organization that supports educational and interpretive programs for the three California State Parks in Western Nevada County. Entrance fee is per vehicle and is cash only.</p>\n<p>Be aware there is very little cell reception, and no WiFi or nearby ATM – so please plan accordingly.  For more information, please click here: <a href=\"https://www.parks.ca.gov/?page_id=494\">https://www.parks.ca.gov/?page_id=494</a></p>"
+ },
+ {
+  "id": 4261,
+  "slug": "heritage-rose-sale-3",
+  "title": "Heritage Rose Sale",
+  "start": "2026-08-22 09:30",
+  "end": "2026-08-22 12:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2026/08/Empire.Heirloom.blooms-scaled.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2026/08/Empire.Heirloom.blooms-640x480.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2026/08/Empire.Heirloom.blooms-1030x773.jpg",
+     "1030w"
+    ],
+    [
+     "wp-content/uploads/2026/08/Empire.Heirloom.blooms-768x576.jpg",
+     "768w"
+    ],
+    [
+     "wp-content/uploads/2026/08/Empire.Heirloom.blooms-1536x1152.jpg",
+     "1536w"
+    ],
+    [
+     "wp-content/uploads/2026/08/Empire.Heirloom.blooms-2048x1536.jpg",
+     "2048w"
+    ],
+    [
+     "wp-content/uploads/2026/08/Empire.Heirloom.blooms-1500x1125.jpg",
+     "1500w"
+    ],
+    [
+     "wp-content/uploads/2026/08/Empire.Heirloom.blooms-705x529.jpg",
+     "705w"
+    ]
+   ],
+   "width": 2560,
+   "height": 1920,
+   "title": "Empire.Heirloom.blooms"
+  },
+  "excerpt": "What: Angie Slicker Memorial Heritage Rose Sale Where: Empire Mine State Historic Park, 10791 East Empire Street, Grass Valley, CA 95945 When: Saturday August 22, 2026 from 9:30 a.m. until all sold Cost: $20 per 1-gallon container Angie Slicker Memorial Rose Sale Returns to Empire Mine State Historic Park Visitors to Empire Mine State Historic […]",
+  "description": "<p><strong>What</strong>: Angie Slicker Memorial Heritage Rose Sale<br />\n<strong>Where</strong>: Empire Mine State Historic Park, 10791 East Empire Street, Grass Valley, CA 95945<br />\n<strong>When</strong>: Saturday August 22, 2026 from 9:30 a.m. until all sold<br />\n<strong>Cost</strong>: $20 per 1-gallon container</p>\n<p>Angie Slicker Memorial Rose Sale Returns to Empire Mine State Historic Park</p>\n<p>Visitors to Empire Mine State Historic Park will have a special opportunity to take home a living piece of history on Saturday, August 22, 2026. Heritage rose plants have been propagated and nurtured by dedicated park volunteers. They are ready to be sold to adorn the gardens of the first 50 park visitors to secure these enduring symbols of history and beauty.</p>\n<p>The cuttings for these roses were selected from the formal gardens at Empire Mine. Ten groupings are represented on the estate grounds: Gallica, Damask, Alba, Centifolia, Moss, Bourbon, Hybrid Perpetual, Hybrid Musk, Hybrid Tea, and Hybrid Rugosa. A selection of 50 plants from these groupings will be available for purchase.</p>\n<p>The roses will be on display and available for purchase at the park entrance area Saturday morning, August 22, 2026. In the past, the roses have sold out quickly. There will be a limit of one rose per person for the first hour and then no limit after that. The transactions will be in cash only.</p>\n<p>Each rose plant purchased comes with an information sheet and a planting guide. All proceeds from the sale will go to the <a href=\"/\">Sierra Gold Parks Foundation</a>, the non-profit park cooperative association supporting Empire Mine State Historic Park, South Yuba River State Park and Malakoff Diggins State Historic Park.</p>\n<p>Angie Slicker was a State Park volunteer for 35 years in our Rose Garden and the rose sale is named to honor her memory and the many years she devoted to securing, propagating and nurturing the heritage roses at Empire Mine State Historic Park.</p>\n<p>The Rose Sale will begin at 9:30 a.m. Remember&#8211;$20 per plant, cash only.</p>\n<p><strong>Additional information</strong>&#8211;Garden tours (including the rose garden) are held on Wednesdays, Fridays, and Saturdays from May through October at 10:15am. Please join us for a slow, meandering shady tour of the beautiful grounds at Empire Mine State Historic Park.</p>\n<p>Sierra Gold Parks Foundation is a non-profit organization that supports park-related educational activities and helps to preserve the natural and cultural resources of western Nevada County’s State Parks. Visit our <a href=\"/about/\">website</a> to learn more.</p>"
+ },
+ {
+  "id": 4152,
+  "slug": "miners-picnic-6",
+  "title": "Miner’s Picnic",
+  "start": "2026-08-29 11:00",
+  "end": "2026-08-29 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2024/07/449468513_515240257501532_4354358486465350085_n.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2024/07/449468513_515240257501532_4354358486465350085_n-640x513.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2024/07/449468513_515240257501532_4354358486465350085_n-705x565.jpg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2024/07/449468513_515240257501532_4354358486465350085_n.jpg",
+     "754w"
+    ]
+   ],
+   "width": 754,
+   "height": 604,
+   "title": "449468513_515240257501532_4354358486465350085_n"
+  },
+  "excerpt": "Celebrate the Hard Rock Mining Life at Miner’s Picnic! On Saturday, August 29th, participate in a treasured local tradition at Empire Mine State Historic Park! From 11:00 a.m. to 4:00 p.m., visitors are invited to enjoy a picnic lunch on the lush estate grounds, accompanied by live music and performances just like the original Miner’s […]",
+  "description": "<p>Celebrate the Hard Rock Mining Life at Miner’s Picnic!</p>\n<p>On Saturday, August 29th, participate in a treasured local tradition at Empire Mine State Historic Park!  From 11:00 a.m. to 4:00 p.m., visitors are invited to enjoy a picnic lunch on the lush estate grounds, accompanied by live music and performances just like the original Miner’s Picnics over 100 years ago.</p>\n<p>The event, which began in 1895 as a benefit for the families of deceased miners, will also have historic children’s games, hard rock mining activities at which to try your hand, vintage Model-A cars, and docents in period attire demonstrating the mining equipment.  The mine owner’s “cottage” mansion and clubhouse will be open with knowledgeable docents in attendance, and don’t miss the Mine Disaster Rescue Reenactment!</p>\n<p>The park opens at 10:00 a.m., and activities/entertainment begin at 11:00 a.m.  Ice cream, pasties, hot dogs and more will be available for purchase, or bring your own lunch.  Don’t forget the picnic blanket!</p>"
+ },
+ {
+  "id": 4156,
+  "slug": "holidays-at-empire-mine-3",
+  "title": "Holidays at Empire Mine",
+  "start": "2026-12-05 11:00",
+  "end": "2026-12-05 16:00",
+  "allDay": false,
+  "featured": false,
+  "cost": "",
+  "website": "",
+  "categories": [
+   {
+    "slug": "empire-mine",
+    "name": "Empire Mine"
+   }
+  ],
+  "tags": [],
+  "venue": {
+   "name": "Empire Mine State Historic Park",
+   "street": "10791 Empire Street",
+   "city": "Grass Valley",
+   "region": "CA",
+   "postalCode": "95945",
+   "country": "United States",
+   "phone": "(530) 273-8522"
+  },
+  "organizer": [
+   "Sierra Gold Parks Foundation"
+  ],
+  "image": {
+   "src": "wp-content/uploads/2023/10/Santas_cottage.jpg",
+   "srcset": [
+    [
+     "wp-content/uploads/2023/10/Santas_cottage-640x413.jpg",
+     "640w"
+    ],
+    [
+     "wp-content/uploads/2023/10/Santas_cottage-705x455.jpg",
+     "705w"
+    ],
+    [
+     "wp-content/uploads/2023/10/Santas_cottage.jpg",
+     "708w"
+    ]
+   ],
+   "width": 708,
+   "height": 457,
+   "title": "Santas_cottage"
+  },
+  "excerpt": "Celebrate the season at Holidays at Empire Mine, on Saturday December 5th from 11 a.m. to 4 p.m.! Tour the warmly decorated Bourn cottage with docents in festive Edwardian attire, and watch mining equipment demonstrated in the mine yard. Savor warm pasties, Christmas cookies, hot drinks, and freshly roasted chestnuts around the fire. Don’t miss […]",
+  "description": "<p>Celebrate the season at Holidays at Empire Mine, on Saturday December 5th from 11 a.m. to 4 p.m.!</p>\n<p>Tour the warmly decorated Bourn cottage with docents in festive Edwardian attire, and watch mining equipment demonstrated in the mine yard. Savor warm pasties, Christmas cookies, hot drinks, and freshly roasted chestnuts around the fire.</p>\n<p>Don’t miss your chance to tell Victorian Santa and Mrs. Claus what you want for Christmas! There will also be historic children’s games, candle dipping and tin punching for young and old alike. Musicians and performers will entertain visitors with vintage holiday classics. See if you can find the Cornish mythical creatures hidden around the grounds!<br />\nThe park opens at 10:00 a.m., and the activities and entertainment begin at 11:00 a.m. Entrance fee is $5 per person; age 5 and under are free. Fourth Graders and their families get in free with the California State Parks Adventure Pass (please obtain pass prior to arrival; visit www.parks.ca.gov/AdventurePass for information)</p>\n<p>This annual event is presented in cooperation between California State Parks and the Sierra Gold Parks Foundation, a nonprofit organization that supports educational and interpretive programs for the three California State Parks in Western Nevada County.</p>"
+ }
+]

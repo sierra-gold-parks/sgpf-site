@@ -1,0 +1,1 @@
+!function(){const e=window.navigator.userAgent;Object.entries({android:/android/i,iphone:/iPhone/i,ipad:/iPad/i}).forEach(([t,n])=>{e.match(n)&&document.body.classList.add(`tec-is-${t}`)})}(),window.tec=window.tec||{},window.tec.common=window.tec.common||{},window.tec.common.userAgent={}
